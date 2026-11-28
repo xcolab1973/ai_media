@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T06:29:01+09:00",
+ "generated_at": "2026-11-29T06:28:43+09:00",
  "valid_until": "2026-12-12T06:27:16+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
@@ -9,13 +9,43 @@
  "merge": {
   "parent": "mgmt",
   "from_current": 21,
-  "from_new": 2,
-  "expired_pruned": 0,
-  "retention_dropped": 2,
+  "from_new": 1,
+  "expired_pruned": 1,
+  "retention_dropped": 0,
   "genres": 3,
   "retention_per_genre": 8
  },
  "candidates": [
+  {
+   "source_category": "news_web",
+   "raw_title": "金利上昇時代の借入コスト増と資金繰り対策",
+   "url": "https://dosai.jp/news/%E9%87%91%E5%88%A9%E4%B8%8A%E6%98%87%E6%99%82%E4%BB%A3%E3%81%AE%E5%80%9F%E5%85%A5%E3%82%B3%E3%82%B9%E3%83%88%E5%A2%97%E3%81%A8%E8%B3%87%E9%87%91%E7%B9%B0%E3%82%8A%E5%AF%BE%E7%AD%96/",
+   "summary": "金利上昇局面で借入コストが増える中小企業向けに、資金繰り対策を会計事務所の視点で解説する記事。年末の賞与・納税が重なる時期に、借換えや返済計画をどう見直すかの角度に使える。",
+   "signal_type": "evergreen",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "opinion",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "mgmt-finance",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "道濟会計事務所",
+    "expert_origin": true,
+    "search_query": "中小企業 年末 資金繰り 賞与 納税 決算前 借入 金利上昇 銀行 交渉 2026",
+    "freshness": "evergreen",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-06T06:28:01+09:00",
+   "validity_days": 7
+  },
   {
    "source_category": "news_web",
    "raw_title": "【2026年12月改正】企業型DCで会社がやること｜掛金6.2万円への変更・規約・社内規程の手順とFAQ",
@@ -134,36 +164,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-01T06:26:34+09:00",
-   "validity_days": 7
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "iDeCoは2026年12月1日に改正｜拠出限度額が月6.2万円へ・70歳まで加入できる｜法改正ナビ",
-   "url": "https://houkaisei.jp/laws/kakutei-kyoshutsu-nenkin/",
-   "summary": "2026年12月1日施行。会社員のiDeCoは月2.3万円から6.2万円、自営業等は共通枠6.8万円から7.5万円、企業型DCは5.5万円から6.2万円に。加入可能年齢は一定要件で70歳未満へ拡大（本文確認済）",
-   "signal_type": "trend",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "hard_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "mgmt-finance",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "法改正ナビ",
-    "expert_origin": false,
-    "search_query": "企業型DC iDeCo 拠出限度額 2026年12月 改正 中小企業 規約変更 間に合わない",
-    "freshness": "fresh",
-    "integrity_warning": "claim_hard_but_source_not_expert: 出版前に一次情報で裏取り必須",
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-11-29T06:27:20+09:00",
    "validity_days": 7
   },
   {
