@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:27:00+09:00",
+  "generated_at": "2026-11-29T01:25:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,32 +16,31 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 7,
-    "dedup_excluded": 11,
-    "passed_total": 114,
+    "neg_excluded": 13,
+    "dedup_excluded": 10,
+    "passed_total": 109,
     "b2b_category_counts": {
-      "yahoo_realtime": 37,
+      "yahoo_realtime": 36,
       "google_trends": 10,
-      "news_web": 16,
       "x_realtime": 6,
-      "yahoo_news_ranking": 1
+      "news_web": 18
     }
   },
   "note_category_counts": {
-    "personal_story": 3,
-    "social_reaction": 32,
+    "personal_story": 2,
+    "social_reaction": 31,
     "opinion": 10,
-    "policy": 4,
-    "medical_science": 4,
+    "policy": 7,
+    "medical_science": 3,
     "hard_fact": 17
   },
   "b2b_topic_category_counts": {
-    "policy": 4,
-    "social_reaction": 32,
-    "personal_story": 3,
+    "policy": 7,
+    "social_reaction": 31,
+    "personal_story": 2,
     "opinion": 10,
-    "hard_fact": 17,
-    "medical_science": 4
+    "hard_fact": 18,
+    "medical_science": 2
   },
   "b2b_top10": [
     {
@@ -63,43 +62,43 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "角煮販売をしているインフルエンサー、無許可販売疑惑を指摘され炎上？→本人による事",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "千葉百音",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
       "title": "「お前の家族も殺す」前橋市のクマ駆除に「抗議電話」殺到…800件超の問い合わせで",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "木南晴夏",
+      "title": "ジャパンカップ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "29日にかけ急な強い雨や落雷注意",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_domestic",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "コナン",
+      "title": "安保瑠輝也",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "シン・ジア",
+      "title": "中目黒にあるメキシコ料理店で出された「味はブリトーだがトルティーヤの中に崩れた柔",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ブレントフォード",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ユナイテッド",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "mu",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -113,7 +112,7 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "角煮販売をしているインフルエンサー、無許可販売疑惑を指摘され炎上？→本人による事",
+      "title": "「お前の家族も殺す」前橋市のクマ駆除に「抗議電話」殺到…800件超の問い合わせで",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -125,7 +124,19 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "「お前の家族も殺す」前橋市のクマ駆除に「抗議電話」殺到…800件超の問い合わせで",
+      "title": "中目黒にあるメキシコ料理店で出された「味はブリトーだがトルティーヤの中に崩れた柔",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "お気に入りのパン屋にある、明らかに様子のおかしい商品「もうほぼ肉なのよ」「パンが",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ドカ食いダイスキ！ もちづきさん・第26話 | ヤングアニマルWeb",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -137,31 +148,19 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "プロジェクト・ヘイル・メアリーにおいて1番役に立った科学知識は「酸素は本来猛毒だ",
+      "title": "「甘やかした責任取ってよぉ！」最新の車の装備に慣れた結果、車検中の代車の運転に怯",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「ツイッターでレシピ見て実際に作ってみた料理」ランキング1位が更新されました…『",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "空いているはずのコインロッカーを開けたら、他人の荷物が…勝手に取り出してもいいの",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「昼休み中に読んで大鬱になっちゃった」はてな匿名ダイアリーの「これから高齢独身男",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "職場にとんでもない頻度で体調不良を理由に欠勤を繰り返す若手がおり、仮病ではないと",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "小学5年生で初めて聖飢魔IIのミサに行き、2階席の1番前で親父と2人だけだった私",
+      "title": "抱っこすると赤ちゃんすぎるポメラニアン、「犬界では厳しい」と感じるほどにかよわく",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
