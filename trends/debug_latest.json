@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:28:00+09:00",
+  "generated_at": "2026-11-30T01:31:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,90 +16,90 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 9,
-    "dedup_excluded": 10,
-    "passed_total": 113,
+    "neg_excluded": 15,
+    "dedup_excluded": 14,
+    "passed_total": 103,
     "b2b_category_counts": {
-      "x_realtime": 6,
-      "yahoo_realtime": 37,
+      "yahoo_realtime": 26,
       "google_trends": 10,
-      "news_web": 15,
-      "yahoo_news_ranking": 2
+      "x_realtime": 5,
+      "news_web": 22,
+      "yahoo_news_ranking": 7
     }
   },
   "note_category_counts": {
-    "social_reaction": 33,
-    "opinion": 10,
+    "social_reaction": 24,
     "personal_story": 5,
-    "policy": 3,
-    "medical_science": 2,
-    "hard_fact": 17
+    "opinion": 10,
+    "medical_science": 4,
+    "policy": 2,
+    "hard_fact": 25
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 33,
-    "policy": 3,
+    "social_reaction": 24,
     "opinion": 10,
-    "hard_fact": 18,
     "personal_story": 5,
-    "medical_science": 1
+    "policy": 4,
+    "hard_fact": 25,
+    "medical_science": 2
   },
   "b2b_top10": [
     {
       "title": "救急車が来ているのに歩行者信号が青で渡ろうとする社会人がおり、救急車やパトカーが",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "TVアニメ『チー付与』実写版暗殺の母「ボクシング」",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "温泉旅館に行ったら『たぬきに注意』の張り紙が…窓の外を見るとたぬきが立っていた「",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "あひるをペットホテルに預けたら「今こんな感じで過ごしてますよ〜」って動画が送られ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "食品値上げ、来年1～3月相次ぐ　消費減税効果相殺する10％超も | NEWSjp",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "「体力がないのは運動をサボっているから動けば改善される」と信じ、食事のバランスを",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "t岡田",
+      "title": "cdtvライブ!ライブ!",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ラジオ",
+      "title": "「お金がなくても治安に守られるのが日本の強み」ロサンゼルスでの衝撃体験に共感や議",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "コスプレしてること言ってないのに、結婚式の前撮りでカメラマンさんに「コスプレされ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "スーパーで品出しの時にめっちゃ声出していたら、客のおじいちゃんに「もうちょい静か",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "プレミアリーグ 試合",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ボートレース大村",
+      "title": "fod",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "浜野謙太",
+      "title": "福留光帆",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "乃木坂",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ベルギーリーグ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -108,62 +108,62 @@
   "note_top10": [
     {
       "title": "救急車が来ているのに歩行者信号が青で渡ろうとする社会人がおり、救急車やパトカーが",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「お金がなくても治安に守られるのが日本の強み」ロサンゼルスでの衝撃体験に共感や議",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "とうとう娘から『お母さんの生姜焼きの味付けを教えてください』と言われたので、私は",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "topic_category": "personal_story"
     },
     {
-      "title": "TVアニメ『チー付与』実写版暗殺の母「ボクシング」",
+      "title": "コスプレしてること言ってないのに、結婚式の前撮りでカメラマンさんに「コスプレされ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "温泉旅館に行ったら『たぬきに注意』の張り紙が…窓の外を見るとたぬきが立っていた「",
+      "title": "スーパーで品出しの時にめっちゃ声出していたら、客のおじいちゃんに「もうちょい静か",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "あひるをペットホテルに預けたら「今こんな感じで過ごしてますよ〜」って動画が送られ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「体力がないのは運動をサボっているから動けば改善される」と信じ、食事のバランスを",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "海外旅行者が「日本旅行は宿に入ってからが本当の始まり」とコンビニ飯の写真を投稿→",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "HTTPの更なる高速化を支える新しい輻輳制御技術",
+      "title": "金沢→新宿の夜行バスに乗ったが、バスがぶっ壊れて「始発の新幹線で帰ってください」",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
       "title": "田舎の家で鉛筆デッサンをずっと練習していて、あるとき都会の美術予備校の講習会に参",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
       "title": "「岐阜県から京都まで35分で行けることを未だに信じてもらえない」岐阜在住の女子高",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "10月下旬の凍結祭りでXのアカウントが永久凍結、異議申し立てを7回行うも返事なし",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "岡山戦（11/28）での鹿島サポーター違反行為に関する処分について",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "本当の田舎では「ユニクロの出張販売」が一大イベントになるらしい→「もはや社会イン",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     }
   ]
