@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:31:00+09:00",
+  "generated_at": "2026-11-30T05:58:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,32 +16,32 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 15,
-    "dedup_excluded": 14,
-    "passed_total": 103,
+    "neg_excluded": 16,
+    "dedup_excluded": 12,
+    "passed_total": 104,
     "b2b_category_counts": {
-      "yahoo_realtime": 26,
+      "yahoo_realtime": 27,
       "google_trends": 10,
       "x_realtime": 5,
       "news_web": 22,
-      "yahoo_news_ranking": 7
+      "yahoo_news_ranking": 6
     }
   },
   "note_category_counts": {
     "social_reaction": 24,
-    "personal_story": 5,
+    "personal_story": 6,
     "opinion": 10,
     "medical_science": 4,
     "policy": 2,
-    "hard_fact": 25
+    "hard_fact": 24
   },
   "b2b_topic_category_counts": {
     "social_reaction": 24,
     "opinion": 10,
-    "personal_story": 5,
+    "personal_story": 6,
+    "medical_science": 3,
     "policy": 4,
-    "hard_fact": 25,
-    "medical_science": 2
+    "hard_fact": 23
   },
   "b2b_top10": [
     {
@@ -51,55 +51,55 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "cdtvライブ!ライブ!",
+      "title": "千葉百音",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "「お金がなくても治安に守られるのが日本の強み」ロサンゼルスでの衝撃体験に共感や議",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "コスプレしてること言ってないのに、結婚式の前撮りでカメラマンさんに「コスプレされ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "スーパーで品出しの時にめっちゃ声出していたら、客のおじいちゃんに「もうちょい静か",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "プレミアリーグ 試合",
+      "title": "給付金",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "fod",
+      "title": "コモ 対 ユヴェントス",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "福留光帆",
+      "title": "清原和博",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "乃木坂",
+      "title": "イリア・マリニン",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ベルギーリーグ",
+      "title": "目黒蓮",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "木村 索",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "配当",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "絢香",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -131,7 +131,7 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "スーパーで品出しの時にめっちゃ声出していたら、客のおじいちゃんに「もうちょい静か",
+      "title": "「こんなことして許されるんやろか」人間に例えたら頭蓋骨を剥がして皿にしてそこで臓",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -143,27 +143,27 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "田舎の家で鉛筆デッサンをずっと練習していて、あるとき都会の美術予備校の講習会に参",
+      "title": "あすけんで100点しか取れなくなった私の今年買ってよかった食べもの11選｜おぼゆ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "先日亡くなった某漫画家さん、10年くらい前に前金を取っていた同人誌はついぞ発送さ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「岐阜県から京都まで35分で行けることを未だに信じてもらえない」岐阜在住の女子高",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "「すき家に期待した僕が悪かったよ」ねぎ塩豚タン丼を注文したら肉の量が異常に少なか",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "岡山戦（11/28）での鹿島サポーター違反行為に関する処分について",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "本当の田舎では「ユニクロの出張販売」が一大イベントになるらしい→「もはや社会イン",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "四ツ谷駅前にいた1ヶ月限定の除草ヤギを覗きに行ったら保守点検に入る職員と仲良くし",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
