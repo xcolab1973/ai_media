@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-11-30T21:04:28+0900",
-    "record_count": 29,
-    "source_total_in_db": 1795,
+    "generated_at": "2026-12-01T05:28:14+0900",
+    "record_count": 28,
+    "source_total_in_db": 1796,
     "provenance_breakdown": {
       "evidence": 1163,
-      "pain_seed": 632
+      "pain_seed": 633
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_7cfb0c4948ed",
+      "trend_term": "ボトックス副作用体験談",
+      "raw_title": "プンジャ、ボトックス副作用告白「唇がゆがみ…6カ月間苦労」 - 조선일보",
+      "summary": "芸能人が実際に経験したボトックス注射の副作用（唇のゆがみ、6カ月間の苦労）についての告白。消費者の不安・リスク認識の種",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQW45d3NxRTVyUDZobXZFbmhJeXJub0lMQWdvd1g5ZTBIS01lMGR6amJMSUpLb3Q4THBGZXB5cmNySXhvNXdNZkU4TktEdGlOc3JEYjBITFZUeEhNdS1VNkZESWlPajV4ZWhKMjZYN1NxZWQ2azBGLUhXeFhHdU1nVGRuZ3l2eHc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQW45d3NxRTVyUDZobXZFbmhJeXJub0lMQWdvd1g5ZTBIS01lMGR6amJMSUpLb3Q4THBGZXB5cmNySXhvNXdNZkU4TktEdGlOc3JEYjBITFZUeEhNdS1VNkZESWlPajV4ZWhKMjZYN1NxZWQ2azBGLUhXeFhHdU1nVGRuZ3l2eHc?oc=5",
+      "source_name": "조선일보",
+      "monitor_id": "bm-injection-trend",
+      "provenance_kind": "pain_seed",
+      "claim_type_hint": "soft_fact",
+      "freshness": "evergreen",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-15T05:27:55+0900",
+      "status": "candidate",
+      "created_at": "2026-12-01T05:27:55+0900"
+    },
     {
       "seed_id": "seed_c44b42941ae0",
       "trend_term": "美容クリニック閉院急増",
@@ -479,42 +497,6 @@
       "valid_until": "2026-12-01T12:43:05+0900",
       "status": "candidate",
       "created_at": "2026-11-26T12:43:05+0900"
-    },
-    {
-      "seed_id": "seed_8f85c4d343e7",
-      "trend_term": "美容整形ドラマ",
-      "raw_title": "Netflixドラマ「ダウンタイム」考察・感想｜グロい？怖い美容整形の闇と光！ - chiboo-horror.com",
-      "summary": "Netflixドラマ『ダウンタイム』が美容整形の倫理的課題を描写。視聴者の不安感と業界への疑問を喚起するコンテンツ。",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QNGNKbXNBVEFxME11S0NUOGNOcFBUYzJ1YkRwWVVUN3lIanNZN1Q5TjFHZ1BDWlZqYldWcEhzYXBCUWFrdDMxNHQtb3R4cV9ZZkZ0b1pjandWMkpKYkE?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QNGNKbXNBVEFxME11S0NUOGNOcFBUYzJ1YkRwWVVUN3lIanNZN1Q5TjFHZ1BDWlZqYldWcEhzYXBCUWFrdDMxNHQtb3R4cV9ZZkZ0b1pjandWMkpKYkE?oc=5",
-      "source_name": "chiboo-horror.com",
-      "monitor_id": "bm-safety-news",
-      "provenance_kind": "pain_seed",
-      "claim_type_hint": "opinion",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-01T03:07:52+0900",
-      "status": "candidate",
-      "created_at": "2026-11-26T03:07:52+0900"
-    },
-    {
-      "seed_id": "seed_e384efbcfb27",
-      "trend_term": "ECMスキンブースター",
-      "raw_title": "韓国のDongkuk Pharmaceutical、CGBioと提携しECMスキンブースター市場に参入 - BigGo ファイナンス",
-      "summary": "韓国Dongkuk PharmaceuticalがCGBioと提携し、ECMスキンブースター市場に参入。企業の新規事業展開を示す公式発表",
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZLWRTTUQ2WmNmaTBvazNycllOaFRBZDNfU1hmemViWno0WlBSY1BUSGFGZ2FKXzdNWFpRbVlkdWpZMS04TTd6elRvTnFtZ0pzakRYMC0ySWNzWEROcmFvbFlLczVZdWxyRUtFU3d0LWQxUlJL?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZLWRTTUQ2WmNmaTBvazNycllOaFRBZDNfU1hmemViWno0WlBSY1BUSGFGZ2FKXzdNWFpRbVlkdWpZMS04TTd6elRvTnFtZ0pzakRYMC0ySWNzWEROcmFvbFlLczVZdWxyRUtFU3d0LWQxUlJL?oc=5",
-      "source_name": "BigGo ファイナンス",
-      "monitor_id": "bm-injection-trend",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-01T03:07:42+0900",
-      "status": "candidate",
-      "created_at": "2026-11-26T03:07:42+0900"
     },
     {
       "seed_id": "seed_01fb7e13fe5b",
