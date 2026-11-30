@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T05:58:00+09:00",
+  "generated_at": "2026-11-30T11:55:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,99 +7,98 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 16,
-    "dedup_excluded": 12,
-    "passed_total": 104,
+    "neg_excluded": 10,
+    "dedup_excluded": 10,
+    "passed_total": 102,
     "b2b_category_counts": {
-      "yahoo_realtime": 27,
+      "yahoo_realtime": 19,
       "google_trends": 10,
-      "x_realtime": 5,
-      "news_web": 22,
-      "yahoo_news_ranking": 6
+      "yahoo_news_ranking": 5,
+      "x_realtime": 9,
+      "news_web": 27
     }
   },
   "note_category_counts": {
-    "social_reaction": 24,
-    "personal_story": 6,
+    "social_reaction": 21,
+    "personal_story": 3,
     "opinion": 10,
-    "medical_science": 4,
-    "policy": 2,
-    "hard_fact": 24
+    "hard_fact": 30,
+    "policy": 3,
+    "medical_science": 3
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 24,
+    "social_reaction": 21,
     "opinion": 10,
-    "personal_story": 6,
-    "medical_science": 3,
+    "hard_fact": 32,
     "policy": 4,
-    "hard_fact": 23
+    "personal_story": 3
   },
   "b2b_top10": [
     {
-      "title": "救急車が来ているのに歩行者信号が青で渡ろうとする社会人がおり、救急車やパトカーが",
+      "title": "今の子どもの世界は「怒られない代わりに無言で見捨てられる」という→子ども社会の「",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "千葉百音",
+      "title": "＜主張＞防衛費の「縮減」　抑止力低下を危惧する　眼前の脅威に備える規模を　社説",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "イーロン・マスク",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "給付金",
+      "title": "google play",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "コモ 対 ユヴェントス",
+      "title": "飲食料品 春にかけ値上げラッシュ",
+      "source_category": "yahoo_news_ranking",
+      "raw_source_key": "yahoo_news_business",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "「信じられないくらい寝てしまった」「普通にここ数年のベストバイ」今更だけどやっぱ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "パドレス",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "清原和博",
+      "title": "薩摩川内警察署",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "イリア・マリニン",
+      "title": "広末涼子",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "目黒蓮",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "木村 索",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "配当",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "絢香",
+      "title": "麻生セメント",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,61 +106,61 @@
   ],
   "note_top10": [
     {
-      "title": "救急車が来ているのに歩行者信号が青で渡ろうとする社会人がおり、救急車やパトカーが",
+      "title": "今の子どもの世界は「怒られない代わりに無言で見捨てられる」という→子ども社会の「",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「お金がなくても治安に守られるのが日本の強み」ロサンゼルスでの衝撃体験に共感や議",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "とうとう娘から『お母さんの生姜焼きの味付けを教えてください』と言われたので、私は",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "コスプレしてること言ってないのに、結婚式の前撮りでカメラマンさんに「コスプレされ",
+      "title": "＜主張＞防衛費の「縮減」　抑止力低下を危惧する　眼前の脅威に備える規模を　社説",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「こんなことして許されるんやろか」人間に例えたら頭蓋骨を剥がして皿にしてそこで臓",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "金沢→新宿の夜行バスに乗ったが、バスがぶっ壊れて「始発の新幹線で帰ってください」",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "あすけんで100点しか取れなくなった私の今年買ってよかった食べもの11選｜おぼゆ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "先日亡くなった某漫画家さん、10年くらい前に前金を取っていた同人誌はついぞ発送さ",
+      "title": "「信じられないくらい寝てしまった」「普通にここ数年のベストバイ」今更だけどやっぱ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「すき家に期待した僕が悪かったよ」ねぎ塩豚タン丼を注文したら肉の量が異常に少なか",
+      "title": "店長がAIポップ好きなので、プロンプトをギチギチにやって作った1枚目と、ポン出し",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "四ツ谷駅前にいた1ヶ月限定の除草ヤギを覗きに行ったら保守点検に入る職員と仲良くし",
+      "title": "小児科での研修時、喘息発作で何度も入院してくる3歳くらいの男の子を担当、指導医が",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「何が起きた？」駅や雑踏で迷惑なぶつかり族、警察への相談は４％どまり…海外メディ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "大浴場のベンチで寝るような姿勢になった女性が突然大きないびき、男性店長がAEDを",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "母の最期を看取るつもりで我が家に引っ越しさせたら、見知らぬ土地にテンション爆上が",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "『アンパンマンショーは予定通り実施いたします』霧に包まれた野外ステージの様子に「",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "子供の頃、弟をハジケリストにしようと毎日ボーボボの読み聞かせをしていた人の話、初",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
