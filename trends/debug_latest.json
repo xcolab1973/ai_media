@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:55:00+09:00",
+  "generated_at": "2026-11-30T19:36:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,42 +7,67 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 122,
+  "raw_pool_total": 132,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 30,
+      "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 10,
-    "dedup_excluded": 10,
-    "passed_total": 102,
+    "neg_excluded": 11,
+    "dedup_excluded": 11,
+    "passed_total": 110,
     "b2b_category_counts": {
-      "yahoo_realtime": 19,
+      "yahoo_realtime": 33,
+      "x_realtime": 6,
       "google_trends": 10,
-      "yahoo_news_ranking": 5,
-      "x_realtime": 9,
-      "news_web": 27
+      "yahoo_news_ranking": 4,
+      "news_web": 17
     }
   },
   "note_category_counts": {
-    "social_reaction": 21,
-    "personal_story": 3,
+    "social_reaction": 27,
+    "personal_story": 5,
     "opinion": 10,
-    "hard_fact": 30,
-    "policy": 3,
-    "medical_science": 3
+    "medical_science": 6,
+    "hard_fact": 19,
+    "policy": 3
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 21,
+    "social_reaction": 27,
+    "personal_story": 5,
     "opinion": 10,
-    "hard_fact": 32,
-    "policy": 4,
-    "personal_story": 3
+    "hard_fact": 22,
+    "medical_science": 3,
+    "policy": 3
   },
   "b2b_top10": [
+    {
+      "title": "【閲覧注意】レンタカーが返ってきたが、臭い→掃除したら椅子の下に衝撃の原因が「特",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "空いてるコインロッカーを使おうとしたら、後ろから親子が走ってきて「このロッカーは",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "築40年の家の玄関の高い上がり框から高齢の母が落下して怪我をした→何かいい対策は",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "じゃあAED男性店長の正解って何だったの？？？？",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
     {
       "title": "今の子どもの世界は「怒られない代わりに無言で見捨てられる」という→子ども社会の「",
       "source_category": "yahoo_realtime",
@@ -50,119 +75,95 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "＜主張＞防衛費の「縮減」　抑止力低下を危惧する　眼前の脅威に備える規模を　社説",
+      "title": "アメリカニキ「日本のカツは主に鶏肉だって知ってるけど、豚バラで作ってみるつもり…",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "イーロン・マスク",
+      "title": "ちょっと前に「人と会話が続かない」というお悩み相談を受けた、なぜなのか話を聞いて",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "松島輝空",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "google play",
+      "title": "ワイルドカード",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "飲食料品 春にかけ値上げラッシュ",
-      "source_category": "yahoo_news_ranking",
-      "raw_source_key": "yahoo_news_business",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "「信じられないくらい寝てしまった」「普通にここ数年のベストバイ」今更だけどやっぱ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "駅ナカの四角いクレープ『コロット』、全店閉店へ。値上げで「最近は手が出せない」の",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
-    },
-    {
-      "title": "パドレス",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "薩摩川内警察署",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "広末涼子",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "麻生セメント",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
     }
   ],
   "note_top10": [
     {
+      "title": "【閲覧注意】レンタカーが返ってきたが、臭い→掃除したら椅子の下に衝撃の原因が「特",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "築40年の家の玄関の高い上がり框から高齢の母が落下して怪我をした→何かいい対策は",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "空いてるコインロッカーを使おうとしたら、後ろから親子が走ってきて「このロッカーは",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "じゃあAED男性店長の正解って何だったの？？？？",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "今の子どもの世界は「怒られない代わりに無言で見捨てられる」という→子ども社会の「",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "＜主張＞防衛費の「縮減」　抑止力低下を危惧する　眼前の脅威に備える規模を　社説",
+      "title": "アメリカニキ「日本のカツは主に鶏肉だって知ってるけど、豚バラで作ってみるつもり…",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「信じられないくらい寝てしまった」「普通にここ数年のベストバイ」今更だけどやっぱ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "店長がAIポップ好きなので、プロンプトをギチギチにやって作った1枚目と、ポン出し",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "小児科での研修時、喘息発作で何度も入院してくる3歳くらいの男の子を担当、指導医が",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「何が起きた？」駅や雑踏で迷惑なぶつかり族、警察への相談は４％どまり…海外メディ",
+      "title": "ちょっと前に「人と会話が続かない」というお悩み相談を受けた、なぜなのか話を聞いて",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "大浴場のベンチで寝るような姿勢になった女性が突然大きないびき、男性店長がAEDを",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "母の最期を看取るつもりで我が家に引っ越しさせたら、見知らぬ土地にテンション爆上が",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
       "topic_category": "personal_story"
     },
     {
-      "title": "『アンパンマンショーは予定通り実施いたします』霧に包まれた野外ステージの様子に「",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "駅ナカの四角いクレープ『コロット』、全店閉店へ。値上げで「最近は手が出せない」の",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "子供の頃、弟をハジケリストにしようと毎日ボーボボの読み聞かせをしていた人の話、初",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "【厳選】サウンドハウスでFENDERがとてつもない特価でセール中！数量限定、予定",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "『12月の店舗従業員』というタイトルで投稿された一枚の画像、日本にウォルマートは",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     }
   ]
