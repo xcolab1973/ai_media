@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-11-30T16:39:25+09:00",
- "valid_until": "2026-12-14T16:38:56+09:00",
+ "generated_at": "2026-12-01T06:28:41+09:00",
+ "valid_until": "2026-12-15T06:28:12+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
  "account_id": "default",
  "parent": "work",
- "total_count": 32,
+ "total_count": 31,
  "merge": {
   "parent": "work",
   "from_current": 32,
-  "from_new": 2,
+  "from_new": 1,
   "expired_pruned": 0,
-  "retention_dropped": 2,
+  "retention_dropped": 1,
   "genres": 4,
   "retention_per_genre": 8
  },
@@ -44,36 +44,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-13T16:38:32+09:00",
-   "validity_days": 14
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "転職はボーナスをもらってから？最適な退職スケジュールと後悔しない方法",
-   "url": "https://www.miraif.co.jp/column/20260707",
-   "summary": "冬のボーナス（12月上旬〜中旬支給）狙いなら9月頃に活動開始、10〜11月に内定、支給後に申し出て1月末退職・2月1日入社が目安。支給日在籍要件や査定期間は就業規則で確認すること。（本文確認済）",
-   "signal_type": "trend",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "soft_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "work-jobhunt",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "miraif",
-    "expert_origin": true,
-    "search_query": "冬のボーナス後 転職 退職 タイミング 在籍中 転職活動 年内 2026",
-    "freshness": "fresh",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-11T16:38:23+09:00",
    "validity_days": 14
   },
   {
@@ -254,6 +224,36 @@
     "rescued": false
    },
    "valid_until": "2026-12-09T16:38:51+09:00",
+   "validity_days": 14
+  },
+  {
+   "source_category": "news_web",
+   "raw_title": "転職はボーナスをもらってから？最適な退職スケジュールと後悔しない方法",
+   "url": "https://www.miraif.co.jp/column/20260707",
+   "summary": "ボーナスは多くの会社で支給日在籍が条件で、就業規則次第。冬賞与なら退職を1月末・入社2月1日とする逆算例が紹介され、申し出は入金確認後が安全とされる。転職先の初回賞与は寸志や無しになりやすい点にも触れる。（本文確認済）",
+   "signal_type": "trend",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "soft_fact",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "work-career-change",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "miraif",
+    "expert_origin": true,
+    "search_query": "転職 内定後 退職交渉 引き止められた 年末 ボーナス 退職時期 2026",
+    "freshness": "fresh",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-15T06:28:12+09:00",
    "validity_days": 14
   },
   {
@@ -455,36 +455,6 @@
    "provenance": {
     "source_name": "弁護士ドットコムニュース",
     "expert_origin": true,
-    "search_query": "2026 令和8年 雇用保険 改正 施行 教育訓練休暇給付金 自己都合退職 給付制限 転職",
-    "freshness": "fresh",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-09T06:29:20+09:00",
-   "validity_days": 14
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "転職でもらえる給付金・支援金まとめ【2026年】｜転職先が決まっている人・無職の人の違いも解説",
-   "url": "https://hojyokin-portal.jp/columns/job_change_support",
-   "summary": "転職時にもらえる給付金・支援金を、転職先が決まっている人と無職の人で分けて整理した2026年版のまとめ。",
-   "signal_type": "trend",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "soft_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "work-career-change",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "補助金ポータル",
-    "expert_origin": false,
     "search_query": "2026 令和8年 雇用保険 改正 施行 教育訓練休暇給付金 自己都合退職 給付制限 転職",
     "freshness": "fresh",
     "integrity_warning": null,

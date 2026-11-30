@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T16:39:25+09:00",
- "valid_until": "2026-12-14T16:37:04+09:00",
+ "generated_at": "2026-12-01T06:28:41+09:00",
+ "valid_until": "2026-12-15T06:26:42+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
  "account_id": "default",
@@ -9,13 +9,43 @@
  "merge": {
   "parent": "beauty",
   "from_current": 32,
-  "from_new": 4,
+  "from_new": 1,
   "expired_pruned": 0,
-  "retention_dropped": 4,
+  "retention_dropped": 1,
   "genres": 4,
   "retention_per_genre": 8
  },
  "candidates": [
+  {
+   "source_category": "news_web",
+   "raw_title": "医療脱毛クリニック突然閉鎖、医療ローン返金不可に（国民生活センターのトラブル詳細）",
+   "url": "https://biyouhifuko.com/news/japan/8287/",
+   "summary": "2024年7月公表の事例。8回コース契約後、3回施術でクリニックが休院し、既払い分の返金交渉が難航。契約前に閉院リスクと支払い方法を確認する角度の種。（本文確認済・2024年の情報）",
+   "signal_type": "evergreen",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "soft_fact",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "beauty-bodycare",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "美容皮膚科ニュース",
+    "expert_origin": false,
+    "search_query": "医療脱毛 冬 契約 中途解約 クリニック 閉院 トラブル 2026 国民生活センター",
+    "freshness": "evergreen",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-15T06:26:42+09:00",
+   "validity_days": 14
+  },
   {
    "source_category": "news_web",
    "raw_title": "美容医療契約、クーリング・オフが可能になる場合も？",
@@ -224,36 +254,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-09T06:27:02+09:00",
-   "validity_days": 14
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "乾燥肌でやってはいけないスキンケア・保湿方法について皮膚科専門医が教えます",
-   "url": "https://hifuka.or.jp/blog/dry-skin/",
-   "summary": "皮膚科専門医による乾燥肌のNGケア解説。皮脂欠乏性皮膚炎・セラミド・かゆみ・粉ふきを扱う記事。",
-   "signal_type": "evergreen",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "opinion",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "beauty-bodycare",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "皮膚科クリニック",
-    "expert_origin": true,
-    "search_query": "冬 ボディの乾燥 かゆみ 粉吹き 入浴後 保湿 タイミング 皮膚科医 解説",
-    "freshness": "evergreen",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-03T06:27:08+09:00",
    "validity_days": 14
   },
   {
