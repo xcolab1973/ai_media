@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T16:39:09+09:00",
- "valid_until": "2026-12-15T16:36:44+09:00",
+ "generated_at": "2026-12-02T06:28:30+09:00",
+ "valid_until": "2026-12-16T06:26:27+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
  "account_id": "default",
@@ -9,9 +9,9 @@
  "merge": {
   "parent": "health",
   "from_current": 40,
-  "from_new": 3,
+  "from_new": 1,
   "expired_pruned": 0,
-  "retention_dropped": 3,
+  "retention_dropped": 1,
   "genres": 5,
   "retention_per_genre": 8
  },
@@ -738,6 +738,36 @@
   },
   {
    "source_category": "news_web",
+   "raw_title": "スポーツジム退会したはずが手続きされていなかった場合どうすれば良いですか？キャンペーンで安かったので入会したけど行かなくな... - Yahoo!知恵袋",
+   "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q11289323191",
+   "summary": "キャンペーンで安く入会したが行かなくなり、退会したつもりが手続きされていなかった、という相談。幽霊会員と解約手続きのつまずきの種。",
+   "signal_type": "evergreen",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "opinion",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "health-fitness",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "Yahoo!知恵袋",
+    "expert_origin": false,
+    "search_query": "知恵袋 ジム 入会したけど 続かない 行かなくなった 年明け 解約",
+    "freshness": "evergreen",
+    "integrity_warning": null,
+    "provenance_kind": "pain_seed",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-16T06:26:27+09:00",
+   "validity_days": 14
+  },
+  {
+   "source_category": "news_web",
    "raw_title": "【2026年度】健康増進施設一覧",
    "url": "https://kenko-undo.jp/shisetsu-list-2026/",
    "summary": "厚労大臣認定の健康増進施設406件を都道府県別に掲載。医療費控除の対象は追加基準を満たし「指定運動療法施設」に指定された施設のみで、一覧の医療費控除欄が〇の施設が該当。（本文確認済）",
@@ -944,36 +974,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-08T06:26:23+09:00",
-   "validity_days": 14
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "「個人の予防・健康づくりに向けたインセンティブを提供する取組に係るガイドライン」の一部改正について",
-   "url": "https://www.mhlw.go.jp/stf/newpage_72034.html",
-   "summary": "厚生労働省が2026年3月27日付で、保険者等が加入者に健康づくりのインセンティブを提供する取組のガイドラインを一部改正。施行時期は本文に記載なし。（本文確認済）",
-   "signal_type": "trend",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "official_instruction",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "health-fitness",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "厚生労働省",
-    "expert_origin": true,
-    "search_query": "フィットネス 令和8年 厚生労働省 健康づくりのための身体活動・運動ガイド 改正 2026",
-    "freshness": "fresh",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-06T06:27:04+09:00",
    "validity_days": 14
   },
   {
