@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T06:28:41+09:00",
- "valid_until": "2026-12-15T06:26:42+09:00",
+ "generated_at": "2026-12-01T16:39:09+09:00",
+ "valid_until": "2026-12-15T16:36:36+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
  "account_id": "default",
@@ -9,9 +9,9 @@
  "merge": {
   "parent": "beauty",
   "from_current": 32,
-  "from_new": 1,
+  "from_new": 2,
   "expired_pruned": 0,
-  "retention_dropped": 1,
+  "retention_dropped": 2,
   "genres": 4,
   "retention_per_genre": 8
  },
@@ -498,6 +498,36 @@
   },
   {
    "source_category": "news_web",
+   "raw_title": "冬のベースメイクの大敵！粉吹き、カサつきを防止するメイクのコツ",
+   "url": "https://front-row.jp/_ct/17663463/",
+   "summary": "冬のベースメイクで粉吹きやカサつきを防ぐコツを紹介する記事。タイトルベースの要約。",
+   "signal_type": "evergreen",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "opinion",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "beauty-makeup",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "FRONTROW",
+    "expert_origin": false,
+    "search_query": "忘年会 メイク 崩れない 乾燥 粉ふき ベースメイク 冬 対策",
+    "freshness": "evergreen",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-08T16:36:36+09:00",
+   "validity_days": 7
+  },
+  {
+   "source_category": "news_web",
    "raw_title": "乾燥肌のベースメイクのやり方は？メイクの直し方や落とし方も！",
    "url": "https://www.dr-recella.com/recellaterrace/journal/beautiful-skin/dry-skin-base-makeup-method",
    "summary": "乾燥肌向けのベースメイク手順と直し方・落とし方をまとめた記事（タイトルベース）",
@@ -708,24 +738,24 @@
   },
   {
    "source_category": "news_web",
-   "raw_title": "乾燥でファンデが浮く！？乾燥肌が若見えするメイク術",
-   "url": "https://tsuyaplus.jp/archives/443120",
-   "summary": "乾燥肌のファンデ浮きと若見えメイクの工夫を扱う記事。",
+   "raw_title": "皮膚科女医がチェック！ 間違いだらけの冬の肌ケア",
+   "url": "https://www.nikkei.com/nstyle-article/DGXMZO26375470R30C18A1000000/",
+   "summary": "日本経済新聞による皮膚科医の冬の肌ケア解説。タイトルベースの要約。",
    "signal_type": "evergreen",
    "engagement_signal": false,
    "approx_traffic": "100+",
-   "preliminary_claim_type": "opinion",
+   "preliminary_claim_type": "soft_fact",
    "relevance_to_niche": "high",
    "topic_category": null,
-   "primary_genre": "beauty-makeup",
+   "primary_genre": "beauty-skincare",
    "karte_matched_category": null,
    "karte_aligned": false,
    "account_id": "default",
    "origin": "pre_collector_extended",
    "provenance": {
-    "source_name": "tsuyaplus",
-    "expert_origin": false,
-    "search_query": "冬 乾燥 ファンデ 粉浮き 40代 メイク 原因 対処",
+    "source_name": "日本経済新聞",
+    "expert_origin": true,
+    "search_query": "冬 乾燥肌 スキンケア 夜の保湿 つけすぎ 逆効果 皮膚科医 解説",
     "freshness": "evergreen",
     "integrity_warning": null,
     "provenance_kind": "evidence",
@@ -733,8 +763,8 @@
     "discovered_angle": null,
     "rescued": false
    },
-   "valid_until": "2026-12-03T16:37:27+09:00",
-   "validity_days": 7
+   "valid_until": "2026-12-15T16:36:36+09:00",
+   "validity_days": 14
   },
   {
    "source_category": "news_web",
@@ -944,36 +974,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-09T16:37:25+09:00",
-   "validity_days": 14
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "【インナードライ肌とは？】スキンケア方法を改善して「べたつくのに乾く...」をケア！",
-   "url": "https://www.shiseido.co.jp/sw/beautyinfo/archive/BJ010586.html",
-   "summary": "べたつくのに乾くインナードライ肌の見分け方とケアの考え方を解説する資生堂の美容情報記事。乾燥が進む季節に増える『保湿しているのに粘つく』悩みの下流の問いに使える。",
-   "signal_type": "evergreen",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "soft_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "beauty-skincare",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "資生堂",
-    "expert_origin": true,
-    "search_query": "冬 乾燥 スキンケア 化粧水 つけても粘つく 乾燥肌 インナードライ 11月",
-    "freshness": "evergreen",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-07T16:36:47+09:00",
    "validity_days": 14
   }
  ]
