@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-01T19:07:24+0900",
+    "generated_at": "2026-12-02T04:45:21+0900",
     "record_count": 29,
-    "source_total_in_db": 1799,
+    "source_total_in_db": 1800,
     "provenance_breakdown": {
-      "evidence": 1165,
+      "evidence": 1166,
       "pain_seed": 634
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_7876dbd44087",
+      "trend_term": "スキンブースター市場規模2026-32",
+      "raw_title": "スキンブースターインジェクターの世界市場（2026年～2032年）、市場規模（負圧式マルチニードルインジェクター、電子メソセラピーガン）・分析レポートを発表 - Newscast.jp",
+      "summary": "スキンブースターインジェクターの世界市場規模分析レポート発表。負圧式マルチニードルインジェクター・電子メソセラピーガンの市場動向を2026-2032年で予測。",
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BcFEtUGtPRS1fN2xMZzNpMUZhTFpWOF9pVUF2Z1NuelhyLUtGY0oxcmV1X1A3RFFIcWdMTHZ6Q29pRWhENi1F?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BcFEtUGtPRS1fN2xMZzNpMUZhTFpWOF9pVUF2Z1NuelhyLUtGY0oxcmV1X1A3RFFIcWdMTHZ6Q29pRWhENi1F?oc=5",
+      "source_name": "Newscast.jp",
+      "monitor_id": "bm-injection-trend",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-07T04:45:02+0900",
+      "status": "candidate",
+      "created_at": "2026-12-02T04:45:02+0900"
+    },
     {
       "seed_id": "seed_5c59647c4319",
       "trend_term": "美容医療トレンド",
@@ -479,24 +497,6 @@
       "valid_until": "2026-12-11T12:43:59+0900",
       "status": "candidate",
       "created_at": "2026-11-27T12:43:59+0900"
-    },
-    {
-      "seed_id": "seed_2b5a05bf0899",
-      "trend_term": "美容再生医療の合併症訴訟",
-      "raw_title": "「美容目的の再生医療で合併症」 男女11人が4医療法人を提訴 - 朝日新聞",
-      "summary": "美容目的の再生医療で合併症が発生したとして、男女11人が4医療法人を提訴。朝日新聞報道による公開情報。",
-      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZZWxLU1V6UmdPYmppT004bXZ5LXN0ZmM0dVRRcEs5WG5KN0ZiWW5UVTNCSUJNd1piYjdsRW9GN1FoMWFCeEFINXFuVV9GX2tRajd4Yy1yOEphR25kTUNjanNlbi1FSTg?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZZWxLU1V6UmdPYmppT004bXZ5LXN0ZmM0dVRRcEs5WG5KN0ZiWW5UVTNCSUJNd1piYjdsRW9GN1FoMWFCeEFINXFuVV9GX2tRajd4Yy1yOEphR25kTUNjanNlbi1FSTg?oc=5",
-      "source_name": "朝日新聞",
-      "monitor_id": "bm-regen-news",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-02T02:51:26+0900",
-      "status": "candidate",
-      "created_at": "2026-11-27T02:51:26+0900"
     },
     {
       "seed_id": "seed_ad546208fd68",
