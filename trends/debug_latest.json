@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:09:00+09:00",
+  "generated_at": "2026-12-02T03:05:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,99 +7,99 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 12,
-    "dedup_excluded": 12,
-    "passed_total": 108,
+    "neg_excluded": 15,
+    "dedup_excluded": 7,
+    "passed_total": 100,
     "b2b_category_counts": {
-      "x_realtime": 5,
-      "yahoo_realtime": 33,
+      "yahoo_realtime": 24,
+      "x_realtime": 10,
       "google_trends": 10,
-      "yahoo_news_ranking": 2,
-      "news_web": 20
+      "yahoo_news_ranking": 9,
+      "news_web": 17
     }
   },
   "note_category_counts": {
-    "personal_story": 7,
+    "personal_story": 3,
     "social_reaction": 21,
     "opinion": 10,
-    "medical_science": 3,
-    "policy": 9,
-    "hard_fact": 20
+    "medical_science": 7,
+    "policy": 5,
+    "hard_fact": 24
   },
   "b2b_topic_category_counts": {
-    "personal_story": 7,
-    "policy": 9,
+    "personal_story": 3,
     "social_reaction": 21,
     "opinion": 10,
-    "hard_fact": 21,
-    "medical_science": 2
+    "hard_fact": 24,
+    "medical_science": 6,
+    "policy": 6
   },
   "b2b_top10": [
     {
       "title": "「外国人に憤慨してバズらせたあなたは外国人の稼ぎの餌になってるの」海外のSNSア",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "高市首相に“転売ヤー”と非難殺到。日本のLNG戦略がオーストラリアで大問題になっ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
+      "title": "勤務先の駐車場に動物の餌が撒かれ、監視カメラで毎朝見知らぬおっさんが侵入している",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     },
     {
-      "title": "50代以上が増えつつある現代、ガチで老眼対策を考えなきゃいけない気がする→文庫の",
+      "title": "iDeCo60歳以上「ボーナス期間」が開始　掛け金上限引き上げも - 日本経済新",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「イスラム教徒に子供を見守らせるな！」善意のパトロールが大炎上...しかし、近隣",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "自分の実家の『水炊き』の作り方で夫に作ってあげたら、「出汁に味がない、鶏肉のほか",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「カウントダウン始まったかも」高市早苗首相がいい肉の日に合わせてSNSで投稿した",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "iss 国際宇宙ステーション",
+      "title": "michael caine",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "セブン ちいかわコラボ",
+      "title": "プードル",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "コメ値下がり でもモチ値上げなぜ",
-      "source_category": "yahoo_news_ranking",
-      "raw_source_key": "yahoo_news_business",
-      "topic_category": "hard_fact"
+      "title": "ネトフリ",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     },
     {
-      "title": "川田将 雅",
+      "title": "miss",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "黒島結菜",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ラヴィット!",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "青木真也",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -108,62 +108,62 @@
   "note_top10": [
     {
       "title": "「外国人に憤慨してバズらせたあなたは外国人の稼ぎの餌になってるの」海外のSNSア",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "50代以上が増えつつある現代、ガチで老眼対策を考えなきゃいけない気がする→文庫の",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "自分の実家の『水炊き』の作り方で夫に作ってあげたら、「出汁に味がない、鶏肉のほか",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「イスラム教徒に子供を見守らせるな！」善意のパトロールが大炎上...しかし、近隣",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "夜な夜な手作りしたものをひっそり売って扶養内パートくらい稼いでいるが父がそれを知",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "高速道路のゴミ箱 撤去進む 一部のパーキングエリアなど | NHKニュース",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "全国通訳案内士の試験で「観光客が陛下に会いたいと希望したら？」という問題が登場→",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「ビールの縁側」情報漏洩報告（最終報）",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ライブハウスのドリンク代は700円時代へ、工夫する店舗やサブスク構想も - 音楽",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "長年「株やってるやつは頭がおかしい人」と言っていた姉がオルカンの積立を開始…理由",
+      "title": "勤務先の駐車場に動物の餌が撒かれ、監視カメラで毎朝見知らぬおっさんが侵入している",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "iDeCo60歳以上「ボーナス期間」が開始　掛け金上限引き上げも - 日本経済新",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "訪問営業に来た感じのいいお兄さん「冬から電気代上がるので、うちに変えてお安くしま",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "海外アカウントで日本人装う体験談投稿が大量に 外国人差別も | NHKニュース",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "michael caine",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "「マンジャロ」 韓国人が日本で大量購入 対馬でなぜ？ | NHKニュース",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "medical_science"
+    },
+    {
+      "title": "園子温氏「性加害報道」名誉毀損訴訟の知られざるてん末、「映画配給会社幹部」の正体",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "イスラエル人入植者が西岸の教会に放火 米大使「テロリスト」と非難",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "【独自】V6冠番組『学校へ行こう！』出演の伝説のピン芸人・尾崎豆さんが孤独死して",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     }
   ]
