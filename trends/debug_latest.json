@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:15:00+09:00",
+  "generated_at": "2026-12-01T19:09:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,33 +16,40 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 11,
-    "dedup_excluded": 13,
+    "neg_excluded": 12,
+    "dedup_excluded": 12,
     "passed_total": 108,
     "b2b_category_counts": {
-      "yahoo_realtime": 31,
-      "news_web": 21,
-      "google_trends": 10,
       "x_realtime": 5,
-      "yahoo_news_ranking": 3
+      "yahoo_realtime": 33,
+      "google_trends": 10,
+      "yahoo_news_ranking": 2,
+      "news_web": 20
     }
   },
   "note_category_counts": {
+    "personal_story": 7,
     "social_reaction": 21,
-    "personal_story": 4,
     "opinion": 10,
+    "medical_science": 3,
     "policy": 9,
-    "hard_fact": 24,
-    "medical_science": 2
+    "hard_fact": 20
   },
   "b2b_topic_category_counts": {
+    "personal_story": 7,
     "policy": 9,
     "social_reaction": 21,
-    "hard_fact": 26,
-    "personal_story": 4,
-    "opinion": 10
+    "opinion": 10,
+    "hard_fact": 21,
+    "medical_science": 2
   },
   "b2b_top10": [
+    {
+      "title": "「外国人に憤慨してバズらせたあなたは外国人の稼ぎの餌になってるの」海外のSNSア",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "personal_story"
+    },
     {
       "title": "高市首相に“転売ヤー”と非難殺到。日本のLNG戦略がオーストラリアで大問題になっ",
       "source_category": "yahoo_realtime",
@@ -50,10 +57,10 @@
       "topic_category": "policy"
     },
     {
-      "title": "防衛費巡る攻防が最終局面に…防衛省と財務省「６０兆円」で綱引き、首相意向は「増税",
+      "title": "50代以上が増えつつある現代、ガチで老眼対策を考えなきゃいけない気がする→文庫の",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
+      "topic_category": "social_reaction"
     },
     {
       "title": "「イスラム教徒に子供を見守らせるな！」善意のパトロールが大炎上...しかし、近隣",
@@ -62,43 +69,37 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "会社のおっちゃんに「どんな女の子が好きやねん」と聞かれ、5つの条件を出したら「当",
+      "title": "自分の実家の『水炊き』の作り方で夫に作ってあげたら、「出汁に味がない、鶏肉のほか",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "2027年1〜3月の食品値上げ、前年の2.5倍に　消費税減税前に集中 - 日本経",
+      "title": "「カウントダウン始まったかも」高市早苗首相がいい肉の日に合わせてSNSで投稿した",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "policy"
     },
     {
-      "title": "知事の公邸 廃止の動きが広がる",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_topics",
+      "title": "iss 国際宇宙ステーション",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "セブン ちいかわコラボ",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "コメ値下がり でもモチ値上げなぜ",
+      "source_category": "yahoo_news_ranking",
+      "raw_source_key": "yahoo_news_business",
       "topic_category": "hard_fact"
     },
     {
-      "title": "しかし、あれだけいろんなもんを日常的な食文化に取り入れている日本人も、七面鳥だけ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "バス停にいた高校生、バスが満員だったので乗らずに歩き出したら、運転手が「おい、ち",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "著作権侵害対策のドメインやIPアドレスのブロックは重大な副次的被害が生じる可能性",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "板野友美",
+      "title": "川田将 雅",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -106,7 +107,19 @@
   ],
   "note_top10": [
     {
-      "title": "著作権侵害対策のドメインやIPアドレスのブロックは重大な副次的被害が生じる可能性",
+      "title": "「外国人に憤慨してバズらせたあなたは外国人の稼ぎの餌になってるの」海外のSNSア",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "50代以上が増えつつある現代、ガチで老眼対策を考えなきゃいけない気がする→文庫の",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "自分の実家の『水炊き』の作り方で夫に作ってあげたら、「出汁に味がない、鶏肉のほか",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -118,49 +131,37 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "会社のおっちゃんに「どんな女の子が好きやねん」と聞かれ、5つの条件を出したら「当",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "しかし、あれだけいろんなもんを日常的な食文化に取り入れている日本人も、七面鳥だけ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "バス停にいた高校生、バスが満員だったので乗らずに歩き出したら、運転手が「おい、ち",
+      "title": "夜な夜な手作りしたものをひっそり売って扶養内パートくらい稼いでいるが父がそれを知",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "「プロの数学者でも戸惑うのか…」AIの進化をめぐる東大教授の独白に、「自分で考え",
+      "title": "高速道路のゴミ箱 撤去進む 一部のパーキングエリアなど | NHKニュース",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「自社、破産した」月末で給料日なのに給料が支払われず、約500人いる会社が破産し",
+      "title": "全国通訳案内士の試験で「観光客が陛下に会いたいと希望したら？」という問題が登場→",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "労働集約ビジネスの理想と現実 | 社長ブログ | 才流",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "“超塩対応”の人気バンドガール…彼女が疲労困憊の社畜マネージャーにとった行動に「",
+      "title": "「ビールの縁側」情報漏洩報告（最終報）",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「学マス」をやっていることを彼女に冷笑されたので、軽い感じでいさめたら、そのまま",
+      "title": "ライブハウスのドリンク代は700円時代へ、工夫する店舗やサブスク構想も - 音楽",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "長年「株やってるやつは頭がおかしい人」と言っていた姉がオルカンの積立を開始…理由",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
