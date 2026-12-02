@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:01:00+09:00",
+  "generated_at": "2026-12-02T20:21:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,45 +16,51 @@
       "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 23,
-    "dedup_excluded": 8,
-    "passed_total": 91,
+    "neg_excluded": 16,
+    "dedup_excluded": 9,
+    "passed_total": 97,
     "b2b_category_counts": {
+      "yahoo_realtime": 23,
       "x_realtime": 8,
-      "yahoo_realtime": 18,
       "google_trends": 10,
-      "news_web": 27,
-      "yahoo_news_ranking": 7
+      "yahoo_news_ranking": 7,
+      "news_web": 22
     }
   },
   "note_category_counts": {
-    "social_reaction": 13,
-    "personal_story": 2,
-    "opinion": 9,
-    "medical_science": 9,
-    "policy": 5,
-    "hard_fact": 32
+    "social_reaction": 18,
+    "personal_story": 3,
+    "opinion": 10,
+    "medical_science": 3,
+    "hard_fact": 33,
+    "policy": 3
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 13,
-    "policy": 6,
-    "opinion": 9,
-    "medical_science": 7,
-    "personal_story": 2,
-    "hard_fact": 33
+    "social_reaction": 18,
+    "opinion": 10,
+    "hard_fact": 34,
+    "personal_story": 3,
+    "medical_science": 2,
+    "policy": 3
   },
   "b2b_top10": [
     {
-      "title": "職場の女性が「妊娠6週目」の報告をした時、バカデカボイスで「おめでとうございます",
+      "title": "免許更新できなかった中年男性が眼科に来院、視力が下がっているので白内障と眼底の検",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "【注意喚起】Amazonの公式サイトを閲覧していたら「お客様のアカウントは一時的",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "欧州、日本製エコカー締め出し　競争力低下する恐れ（共同通信） - Yahoo!ニ",
+      "title": "国民が渇きに苦しむ中でも高級飲料水は海外に輸出 大干ばつのフィジー、水資源利用め",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
+      "topic_category": "social_reaction"
     },
     {
       "title": "クールジャパン機構廃止へ　経産省検討会が方針、累損540億円 - 日本経済新聞",
@@ -63,43 +69,37 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "八村塁",
+      "title": "国債",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "小椋藍",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "最高裁",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "《禁断スクープ》写真39枚を入手！高市首相は関文科相「違法集金パーティ」の講",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "移住者さんが畑でトウモロコシ作ってるなぁ…奥に見慣れない葉っぱあるなぁ…→「自生",
+      "title": "「何かシートがゴワゴワする」と点検依頼が来た車を診断したら「エアバック系統に異常",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "クイズ!脳ベルshow",
+      "title": "ベネズエラ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
-      "topic_category": "medical_science"
+      "topic_category": "opinion"
     },
     {
-      "title": "スコッティ・バーンズ",
+      "title": "tide",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ウルフアロン",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "レコ 大 2026",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,9 +107,21 @@
   ],
   "note_top10": [
     {
-      "title": "職場の女性が「妊娠6週目」の報告をした時、バカデカボイスで「おめでとうございます",
+      "title": "免許更新できなかった中年男性が眼科に来院、視力が下がっているので白内障と眼底の検",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "【注意喚起】Amazonの公式サイトを閲覧していたら「お客様のアカウントは一時的",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "国民が渇きに苦しむ中でも高級飲料水は海外に輸出 大干ばつのフィジー、水資源利用め",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
@@ -119,49 +131,37 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "「冬はもうこれ無しでは生きれない体になっちまった」mont-bellの防寒インナ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "移住者さんが畑でトウモロコシ作ってるなぁ…奥に見慣れない葉っぱあるなぁ…→「自生",
+      "title": "「何かシートがゴワゴワする」と点検依頼が来た車を診断したら「エアバック系統に異常",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "@takaichi_sanae のポスト on X（2026-12-02 10:",
+      "title": "「ストームグラス入荷しました！」オシャレな雑貨店に思わず完成度を称えたくなるご立",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「ざっと読んだが…酷すぎる」岩手県幹部職員のパワハラ問題についての第三者弁護士団",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「ルフィ」リーダー格に死刑求刑　トクリュウ事件で初　東京地検 | 毎日新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "『ベルセルク』の監修などを務める『ホーリーランド』の森恒二先生がAIに賛成する意",
+      "title": "「法的にセーフ、遺伝子的にはアウト」いとこ同士は結婚できるはずだが両親が双子とい",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ブラジル人の友達とVCで話していた時、「ブラジルでは日常的に銃撃ってそう」と言っ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "馬喰町駅の突き落とし事件にフェミニスト「日本男が被害者ヅラ。精神性本当に気持ち悪",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "もうシェアハウスでご飯作るのも辞めることにするよ、みんな私を多少のワガママを聞い",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "17歳の男の子がGRAVITYで知り合った成人男性二人と遊んでいて、トイレに行っ",
+      "title": "「ゴジラのすさまじい再生能力を、どうにか食料資源として活用できませんかね？」人間",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
