@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:05:00+09:00",
+  "generated_at": "2026-12-02T14:01:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,90 +16,90 @@
       "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 15,
-    "dedup_excluded": 7,
-    "passed_total": 100,
+    "neg_excluded": 23,
+    "dedup_excluded": 8,
+    "passed_total": 91,
     "b2b_category_counts": {
-      "yahoo_realtime": 24,
-      "x_realtime": 10,
+      "x_realtime": 8,
+      "yahoo_realtime": 18,
       "google_trends": 10,
-      "yahoo_news_ranking": 9,
-      "news_web": 17
+      "news_web": 27,
+      "yahoo_news_ranking": 7
     }
   },
   "note_category_counts": {
-    "personal_story": 3,
-    "social_reaction": 21,
-    "opinion": 10,
-    "medical_science": 7,
+    "social_reaction": 13,
+    "personal_story": 2,
+    "opinion": 9,
+    "medical_science": 9,
     "policy": 5,
-    "hard_fact": 24
+    "hard_fact": 32
   },
   "b2b_topic_category_counts": {
-    "personal_story": 3,
-    "social_reaction": 21,
-    "opinion": 10,
-    "hard_fact": 24,
-    "medical_science": 6,
-    "policy": 6
+    "social_reaction": 13,
+    "policy": 6,
+    "opinion": 9,
+    "medical_science": 7,
+    "personal_story": 2,
+    "hard_fact": 33
   },
   "b2b_top10": [
     {
-      "title": "「外国人に憤慨してバズらせたあなたは外国人の稼ぎの餌になってるの」海外のSNSア",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "勤務先の駐車場に動物の餌が撒かれ、監視カメラで毎朝見知らぬおっさんが侵入している",
+      "title": "職場の女性が「妊娠6週目」の報告をした時、バカデカボイスで「おめでとうございます",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "iDeCo60歳以上「ボーナス期間」が開始　掛け金上限引き上げも - 日本経済新",
+      "title": "欧州、日本製エコカー締め出し　競争力低下する恐れ（共同通信） - Yahoo!ニ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "クールジャパン機構廃止へ　経産省検討会が方針、累損540億円 - 日本経済新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "michael caine",
+      "title": "八村塁",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "プードル",
+      "title": "小椋藍",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ネトフリ",
+      "title": "最高裁",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "miss",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "《禁断スクープ》写真39枚を入手！高市首相は関文科相「違法集金パーティ」の講",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
     },
     {
-      "title": "黒島結菜",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "移住者さんが畑でトウモロコシ作ってるなぁ…奥に見慣れない葉っぱあるなぁ…→「自生",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
     },
     {
-      "title": "ラヴィット!",
+      "title": "クイズ!脳ベルshow",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "topic_category": "medical_science"
     },
     {
-      "title": "青木真也",
+      "title": "スコッティ・バーンズ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,63 +107,63 @@
   ],
   "note_top10": [
     {
-      "title": "「外国人に憤慨してバズらせたあなたは外国人の稼ぎの餌になってるの」海外のSNSア",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "勤務先の駐車場に動物の餌が撒かれ、監視カメラで毎朝見知らぬおっさんが侵入している",
+      "title": "職場の女性が「妊娠6週目」の報告をした時、バカデカボイスで「おめでとうございます",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "iDeCo60歳以上「ボーナス期間」が開始　掛け金上限引き上げも - 日本経済新",
+      "title": "クールジャパン機構廃止へ　経産省検討会が方針、累損540億円 - 日本経済新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "訪問営業に来た感じのいいお兄さん「冬から電気代上がるので、うちに変えてお安くしま",
+      "title": "「冬はもうこれ無しでは生きれない体になっちまった」mont-bellの防寒インナ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "海外アカウントで日本人装う体験談投稿が大量に 外国人差別も | NHKニュース",
+      "title": "移住者さんが畑でトウモロコシ作ってるなぁ…奥に見慣れない葉っぱあるなぁ…→「自生",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "@takaichi_sanae のポスト on X（2026-12-02 10:",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "michael caine",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "『ベルセルク』の監修などを務める『ホーリーランド』の森恒二先生がAIに賛成する意",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     },
     {
-      "title": "「マンジャロ」 韓国人が日本で大量購入 対馬でなぜ？ | NHKニュース",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
+      "title": "ブラジル人の友達とVCで話していた時、「ブラジルでは日常的に銃撃ってそう」と言っ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     },
     {
-      "title": "園子温氏「性加害報道」名誉毀損訴訟の知られざるてん末、「映画配給会社幹部」の正体",
+      "title": "馬喰町駅の突き落とし事件にフェミニスト「日本男が被害者ヅラ。精神性本当に気持ち悪",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "イスラエル人入植者が西岸の教会に放火 米大使「テロリスト」と非難",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "もうシェアハウスでご飯作るのも辞めることにするよ、みんな私を多少のワガママを聞い",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "【独自】V6冠番組『学校へ行こう！』出演の伝説のピン芸人・尾崎豆さんが孤独死して",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "17歳の男の子がGRAVITYで知り合った成人男性二人と遊んでいて、トイレに行っ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
