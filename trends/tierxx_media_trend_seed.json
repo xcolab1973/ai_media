@@ -2,16 +2,52 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-02T13:52:31+0900",
-    "record_count": 30,
-    "source_total_in_db": 1805,
+    "generated_at": "2026-12-03T01:58:28+0900",
+    "record_count": 29,
+    "source_total_in_db": 1807,
     "provenance_breakdown": {
-      "evidence": 1168,
-      "pain_seed": 637
+      "evidence": 1169,
+      "pain_seed": 638
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_53da324f7e1e",
+      "trend_term": "韓流美容医療の中国展開",
+      "raw_title": "韓国美容医療、中国市場に期待　韓流規制緩和が追い風に - Chosunbiz",
+      "summary": "韓国美容医療産業が中国市場への進出を期待。規制緩和が業界の成長要因として認識されている",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOFpsUTZNS1BrdVNVRTAxbWxOY0JhUDdIa2hTRm1USHh4YjV6SGtRSjE3OERvbENlMUc4ZFJ3ZnFKb3BOTEVQZFVzWWJmRjJqVlZJelRMWnJCZU9qYTlCdTNsUmVRZjBaLTJyeWxRck9IQTllSjVBdkU3T01iWUdTT9IBlAFBVV95cUxQSTVXeFVlUFFQUDRVbUhZRktld3J1R04wX05xNTZLRzgwTU1JSTMyWjNkV29NZW1iWFluTkdkcjFUX1VLbHFKMGxIY3pZaGJ3c2hHbHZ3cG4tcnNCR0ZRRmFmMjFnNkc1TzliWGt4TlNYdC1LOG1kVHJFYm9pcDc2NHVhbHY0UlJmVG9oR0pzSEpHMUpn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOFpsUTZNS1BrdVNVRTAxbWxOY0JhUDdIa2hTRm1USHh4YjV6SGtRSjE3OERvbENlMUc4ZFJ3ZnFKb3BOTEVQZFVzWWJmRjJqVlZJelRMWnJCZU9qYTlCdTNsUmVRZjBaLTJyeWxRck9IQTllSjVBdkU3T01iWUdTT9IBlAFBVV95cUxQSTVXeFVlUFFQUDRVbUhZRktld3J1R04wX05xNTZLRzgwTU1JSTMyWjNkV29NZW1iWFluTkdkcjFUX1VLbHFKMGxIY3pZaGJ3c2hHbHZ3cG4tcnNCR0ZRRmFmMjFnNkc1TzliWGt4TlNYdC1LOG1kVHJFYm9pcDc2NHVhbHY0UlJmVG9oR0pzSEpHMUpn?oc=5",
+      "source_name": "Chosunbiz",
+      "monitor_id": "bm-injection-trend",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-08T01:58:09+0900",
+      "status": "candidate",
+      "created_at": "2026-12-03T01:58:09+0900"
+    },
+    {
+      "seed_id": "seed_718239bcb3de",
+      "trend_term": "ボトックス副作用の認知",
+      "raw_title": "パク・ジョンス、チョン・ウリョン監督との犬猿ロマンス「ボトックスで泣けず」 - 조선일보",
+      "summary": "芸能人がボトックス施術後に表情筋の動きが制限される経験を公開。美容医療の不可逆的な効果への一般的な懸念を反映",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOFhKX3FrcjRhMmRiZHZlazhYcGRYMnJ5RGwwd09tSE9HcEFRZW12REVrSktISGJsT2EtTkJEaVZ3Uk93RGFyOXFvRG1sdEFyMHR6RXFPeVFsTlYtMUlSdWRFWllkUnJ4UUQzTjdScklWbVVkSTF3NHhBeUFpeThtaGdXMVZ1NUE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOFhKX3FrcjRhMmRiZHZlazhYcGRYMnJ5RGwwd09tSE9HcEFRZW12REVrSktISGJsT2EtTkJEaVZ3Uk93RGFyOXFvRG1sdEFyMHR6RXFPeVFsTlYtMUlSdWRFWllkUnJ4UUQzTjdScklWbVVkSTF3NHhBeUFpeThtaGdXMVZ1NUE?oc=5",
+      "source_name": "조선일보",
+      "monitor_id": "bm-injection-trend",
+      "provenance_kind": "pain_seed",
+      "claim_type_hint": "soft_fact",
+      "freshness": "evergreen",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-17T01:58:09+0900",
+      "status": "candidate",
+      "created_at": "2026-12-03T01:58:09+0900"
+    },
     {
       "seed_id": "seed_332aa28ef259",
       "trend_term": "美容医療と外見至上主義",
@@ -319,24 +355,6 @@
       "created_at": "2026-11-29T11:30:21+0900"
     },
     {
-      "seed_id": "seed_1fd8fda33e84",
-      "trend_term": "ヒアルロン酸注入の落とし穴",
-      "raw_title": "SNSの流行に左右されないで 「ヒアルロン酸注入」を受ける前に皮膚科医が伝えたいこと - ライブドアニュース",
-      "summary": "皮膚科医が、SNSの流行に左右されずヒアルロン酸注入を受ける前に知るべき情報について言及。医学専門家の実施前ガイダンス。",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NTE9XUG1mTldhTlc1NWJPNzBFUVA5SFF4R0pBV1lVMmdFaTdHOG5fVzBuMmdjOTlpaWFaemhEcjlsSVVubW9IUnBjRUMtdmJRMi1nUmZDSG13X3Jra2J3?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NTE9XUG1mTldhTlc1NWJPNzBFUVA5SFF4R0pBV1lVMmdFaTdHOG5fVzBuMmdjOTlpaWFaemhEcjlsSVVubW9IUnBjRUMtdmJRMi1nUmZDSG13X3Jra2J3?oc=5",
-      "source_name": "ライブドアニュース",
-      "monitor_id": "bm-injection-trend",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "soft_fact",
-      "freshness": "evergreen",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-13T11:30:14+0900",
-      "status": "candidate",
-      "created_at": "2026-11-29T11:30:14+0900"
-    },
-    {
       "seed_id": "seed_c1c97fd99025",
       "trend_term": "iPSエクソソーム商用化",
       "raw_title": "リプロセルとJTB、再生医療グレードiPSエクソソームを提供開始 - 日本経済新聞",
@@ -353,24 +371,6 @@
       "valid_until": "2026-12-04T01:20:23+0900",
       "status": "candidate",
       "created_at": "2026-11-29T01:20:23+0900"
-    },
-    {
-      "seed_id": "seed_ce415f4afb2e",
-      "trend_term": "スキンブースター市場の規制課題",
-      "raw_title": "リジュラン主導のスキンブースター市場、ECM製品の台頭と規制の盲点 - 亜州日報",
-      "summary": "リジュラン主導のスキンブースター市場でECM製品が台頭し、規制の盲点が存在することが報じられた。市場動向と規制環境の実態を示す情報。",
-      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PWVo0VDQxV011VU1saUwxWV9tenBmVDBQNmpUNThuRFRKVUhsblRRVndXTUZqM2N2dGlBRlhpZ0d3b2dkcTJ6UUZsZkRnTE84amJnT0wySXdoQnUy?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PWVo0VDQxV011VU1saUwxWV9tenBmVDBQNmpUNThuRFRKVUhsblRRVndXTUZqM2N2dGlBRlhpZ0d3b2dkcTJ6UUZsZkRnTE84amJnT0wySXdoQnUy?oc=5",
-      "source_name": "亜州日報",
-      "monitor_id": "bm-injection-trend",
-      "provenance_kind": "pain_seed",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-04T01:20:17+0900",
-      "status": "candidate",
-      "created_at": "2026-11-29T01:20:17+0900"
     },
     {
       "seed_id": "seed_91ed324b9024",
@@ -497,24 +497,6 @@
       "valid_until": "2026-12-03T02:36:50+0900",
       "status": "candidate",
       "created_at": "2026-11-28T02:36:50+0900"
-    },
-    {
-      "seed_id": "seed_32552d9cc882",
-      "trend_term": "SNS運用支援サービス",
-      "raw_title": "美容クリニック・医療機関向けに、YouTube・TikTok・Instagram・LINEなどのSNS運用を支援するサービス「メディカルライアート」を展開。さらなる価値提供を目指し、サービスを強化 - PR TIMES",
-      "summary": "美容クリニック・医療機関向けSNS運用支援サービス「メディカルライアート」がYouTube・TikTok・Instagram・LINE対応で強化される。クリニックのデジタルマーケティング支援の新展開。",
-      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfTFJYaUtBMXlpa2I5RnNQVThZME94ekdHQjVQdThHcmlPYlZnMkdNaFc3eWt3SEQtb01DaFhlcWsxZGpVcWpNRkktWTRxbVhFdXNreW1LY0xwVm5YOURPZTE1TW9wZnVrR2c?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfTFJYaUtBMXlpa2I5RnNQVThZME94ekdHQjVQdThHcmlPYlZnMkdNaFc3eWt3SEQtb01DaFhlcWsxZGpVcWpNRkktWTRxbVhFdXNreW1LY0xwVm5YOURPZTE1TW9wZnVrR2c?oc=5",
-      "source_name": "PR TIMES",
-      "monitor_id": "bm-market-news",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "soft_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-02T20:13:48+0900",
-      "status": "candidate",
-      "created_at": "2026-11-27T20:13:48+0900"
     },
     {
       "seed_id": "seed_ad546208fd68",
