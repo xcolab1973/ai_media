@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:21:00+09:00",
+  "generated_at": "2026-12-03T02:00:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,46 +16,34 @@
       "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 16,
-    "dedup_excluded": 9,
-    "passed_total": 97,
+    "neg_excluded": 17,
+    "dedup_excluded": 6,
+    "passed_total": 99,
     "b2b_category_counts": {
-      "yahoo_realtime": 23,
-      "x_realtime": 8,
+      "yahoo_realtime": 22,
       "google_trends": 10,
-      "yahoo_news_ranking": 7,
-      "news_web": 22
+      "x_realtime": 10,
+      "news_web": 20,
+      "yahoo_news_ranking": 8
     }
   },
   "note_category_counts": {
-    "social_reaction": 18,
-    "personal_story": 3,
+    "social_reaction": 19,
     "opinion": 10,
-    "medical_science": 3,
-    "hard_fact": 33,
-    "policy": 3
+    "personal_story": 1,
+    "medical_science": 4,
+    "policy": 6,
+    "hard_fact": 30
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 18,
+    "social_reaction": 19,
+    "policy": 6,
     "opinion": 10,
-    "hard_fact": 34,
-    "personal_story": 3,
-    "medical_science": 2,
-    "policy": 3
+    "hard_fact": 31,
+    "medical_science": 3,
+    "personal_story": 1
   },
   "b2b_top10": [
-    {
-      "title": "免許更新できなかった中年男性が眼科に来院、視力が下がっているので白内障と眼底の検",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "【注意喚起】Amazonの公式サイトを閲覧していたら「お客様のアカウントは一時的",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
     {
       "title": "国民が渇きに苦しむ中でも高級飲料水は海外に輸出 大干ばつのフィジー、水資源利用め",
       "source_category": "yahoo_realtime",
@@ -63,43 +51,55 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "クールジャパン機構廃止へ　経産省検討会が方針、累損540億円 - 日本経済新聞",
+      "title": "維新が突然の「シン・都構想」　他党は「せこい」「混乱招く」 | 毎日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "免許更新できなかった中年男性が眼科に来院、視力が下がっているので白内障と眼底の検",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "国債",
+      "title": "スピッツ 草野 マサムネ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "「何かシートがゴワゴワする」と点検依頼が来た車を診断したら「エアバック系統に異常",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "太田光",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "fns歌謡祭 aska",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "からあげくん",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "KFC公式の「今年のクリスマスはやめます」広告を見て「とうとう来るのか鮭の時代が",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ベネズエラ",
+      "title": "本田 圭佑",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "tide",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ウルフアロン",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "レコ 大 2026",
+      "title": "東シナ海",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,61 +107,61 @@
   ],
   "note_top10": [
     {
-      "title": "免許更新できなかった中年男性が眼科に来院、視力が下がっているので白内障と眼底の検",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "【注意喚起】Amazonの公式サイトを閲覧していたら「お客様のアカウントは一時的",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
       "title": "国民が渇きに苦しむ中でも高級飲料水は海外に輸出 大干ばつのフィジー、水資源利用め",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "クールジャパン機構廃止へ　経産省検討会が方針、累損540億円 - 日本経済新聞",
+      "title": "免許更新できなかった中年男性が眼科に来院、視力が下がっているので白内障と眼底の検",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「何かシートがゴワゴワする」と点検依頼が来た車を診断したら「エアバック系統に異常",
+      "title": "KFC公式の「今年のクリスマスはやめます」広告を見て「とうとう来るのか鮭の時代が",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "mercari0",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「ストームグラス入荷しました！」オシャレな雑貨店に思わず完成度を称えたくなるご立",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「ざっと読んだが…酷すぎる」岩手県幹部職員のパワハラ問題についての第三者弁護士団",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「ルフィ」リーダー格に死刑求刑　トクリュウ事件で初　東京地検 | 毎日新聞",
+      "title": "漫画家性加害、和解成立　「マンガワン」問題に発展　札幌高裁 | 毎日新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
+      "topic_category": "social_reaction"
     },
     {
-      "title": "「法的にセーフ、遺伝子的にはアウト」いとこ同士は結婚できるはずだが両親が双子とい",
+      "title": "JR西日本、新幹線こだま新デザイン　瀬戸内海イメージの山陽ブルー - 日本経済新",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "小学校の時に『グリーングリーン』っていうパパが死ぬ歌をやたらと歌わされたんだけど",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「ゴジラのすさまじい再生能力を、どうにか食料資源として活用できませんかね？」人間",
+      "title": "「無期になってもマル特かな」 ルフィ広域強盗事件、指示役に死刑求刑がなされる 強",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "韓国の人がいっぱいキムチを作る写真に「1年保たないと食べきれなくない？」→日本人",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「鹿は年間約70万頭が駆除されても苦情は来ないらしい…「やっぱり熊が電話してる説",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
