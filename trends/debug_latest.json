@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:00:00+09:00",
+  "generated_at": "2026-12-03T08:22:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,99 +7,99 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 122,
+  "raw_pool_total": 132,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 30,
+      "yahoo_realtime": 40,
       "x_realtime": 10
     },
     "neg_excluded": 17,
-    "dedup_excluded": 6,
-    "passed_total": 99,
+    "dedup_excluded": 11,
+    "passed_total": 104,
     "b2b_category_counts": {
-      "yahoo_realtime": 22,
+      "yahoo_realtime": 32,
+      "news_web": 18,
       "google_trends": 10,
-      "x_realtime": 10,
-      "news_web": 20,
-      "yahoo_news_ranking": 8
+      "x_realtime": 5,
+      "yahoo_news_ranking": 5
     }
   },
   "note_category_counts": {
-    "social_reaction": 19,
+    "social_reaction": 23,
     "opinion": 10,
-    "personal_story": 1,
-    "medical_science": 4,
+    "personal_story": 4,
     "policy": 6,
-    "hard_fact": 30
+    "medical_science": 4,
+    "hard_fact": 23
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 19,
+    "social_reaction": 23,
     "policy": 6,
+    "hard_fact": 24,
     "opinion": 10,
-    "hard_fact": 31,
-    "medical_science": 3,
-    "personal_story": 1
+    "personal_story": 4,
+    "medical_science": 3
   },
   "b2b_top10": [
     {
-      "title": "国民が渇きに苦しむ中でも高級飲料水は海外に輸出 大干ばつのフィジー、水資源利用め",
+      "title": "「作成者は正気ですか？」ある神戸大学の教員が、教員必修のクイズの内容に異議をXへ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "維新が突然の「シン・都構想」　他党は「せこい」「混乱招く」 | 毎日新聞",
+      "title": "「いつも人のせい」高市首相　写真の無断掲載に釈明も…謝罪ポストの“8文字”にネッ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "policy"
     },
     {
-      "title": "免許更新できなかった中年男性が眼科に来院、視力が下がっているので白内障と眼底の検",
+      "title": "子どものSNS、一律年齢制限見送りへ　事業者規制強化で対応 | 毎日新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "policy"
     },
     {
-      "title": "スピッツ 草野 マサムネ",
+      "title": "九州から東北 突風や強い雨に注意",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_domestic",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "維新 藤田共同代表“防衛費財源 増税頼らず行財政改革で捻出” | NHKニュース",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "防衛費の「実質削減」に警鐘　自衛隊出身の地方議員有志が70兆円要求「継戦能力損な",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "fc barcelona vs atlético madrid standing",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "太田光",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "fns歌謡祭 aska",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "からあげくん",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "KFC公式の「今年のクリスマスはやめます」広告を見て「とうとう来るのか鮭の時代が",
+      "title": "地元の幼馴染から相談したいとLINEで連絡があり、食事に行ったら「権利収入がなん",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "本田 圭佑",
+      "title": "速水もこみち",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "東シナ海",
+      "title": "トニー・スターク",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,64 +107,64 @@
   ],
   "note_top10": [
     {
-      "title": "国民が渇きに苦しむ中でも高級飲料水は海外に輸出 大干ばつのフィジー、水資源利用め",
+      "title": "「作成者は正気ですか？」ある神戸大学の教員が、教員必修のクイズの内容に異議をXへ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "免許更新できなかった中年男性が眼科に来院、視力が下がっているので白内障と眼底の検",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "KFC公式の「今年のクリスマスはやめます」広告を見て「とうとう来るのか鮭の時代が",
+      "title": "地元の幼馴染から相談したいとLINEで連絡があり、食事に行ったら「権利収入がなん",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "mercari0",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "漫画家性加害、和解成立　「マンガワン」問題に発展　札幌高裁 | 毎日新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "JR西日本、新幹線こだま新デザイン　瀬戸内海イメージの山陽ブルー - 日本経済新",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
       "title": "小学校の時に『グリーングリーン』っていうパパが死ぬ歌をやたらと歌わされたんだけど",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
       "title": "「無期になってもマル特かな」 ルフィ広域強盗事件、指示役に死刑求刑がなされる 強",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「あんたがスキだから作ってるのに」小さい頃、家族の誰の好物でもない揚げ餃子が頻繁",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
       "title": "韓国の人がいっぱいキムチを作る写真に「1年保たないと食べきれなくない？」→日本人",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「理不尽過ぎて誰も納得できない」お母さんから「電車で1番前には並ばないよう」とL",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「鹿は年間約70万頭が駆除されても苦情は来ないらしい…「やっぱり熊が電話してる説",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "Xアカウントが凍結されたのでアメリカに書面を送ったら解凍されたがその直後にまた凍",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "イノシン酸とグルタミン酸が合わさると旨味が増幅されて最強になるという理論が料理漫",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "fc barcelona vs atlético madrid standing",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ]
 }
