@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:27:00+09:00",
+  "generated_at": "2026-12-04T00:20:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,42 +16,36 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 11,
-    "dedup_excluded": 9,
-    "passed_total": 112,
+    "neg_excluded": 13,
+    "dedup_excluded": 10,
+    "passed_total": 109,
     "b2b_category_counts": {
       "x_realtime": 8,
-      "yahoo_realtime": 34,
+      "yahoo_realtime": 33,
       "google_trends": 10,
-      "yahoo_news_ranking": 4,
-      "news_web": 14
+      "yahoo_news_ranking": 6,
+      "news_web": 13
     }
   },
   "note_category_counts": {
-    "social_reaction": 31,
-    "medical_science": 3,
-    "personal_story": 7,
-    "opinion": 10,
-    "hard_fact": 15,
-    "policy": 4
+    "social_reaction": 30,
+    "medical_science": 4,
+    "opinion": 9,
+    "personal_story": 1,
+    "hard_fact": 20,
+    "policy": 6
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 31,
+    "social_reaction": 30,
     "medical_science": 2,
-    "hard_fact": 18,
-    "opinion": 10,
-    "policy": 4,
-    "personal_story": 5
+    "opinion": 9,
+    "hard_fact": 22,
+    "policy": 6,
+    "personal_story": 1
   },
   "b2b_top10": [
     {
-      "title": "スウェーデンで現地の人と結婚した知り合いから「ここは税金が高い分、福祉が無料なの",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "怒りを利用したバズ『レイジベイト』、早くいい感じの和訳を広めないとXが釣り堀扱い",
+      "title": "【閲覧注意】夜行バスで発車するなりトイレに1時間くらい籠っていた男が理解できない",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
@@ -63,13 +57,19 @@
       "topic_category": "medical_science"
     },
     {
+      "title": "スウェーデンで現地の人と結婚した知り合いから「ここは税金が高い分、福祉が無料なの",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "同窓会に行くとみんな結婚しててすごいと思ってたんだけど、さまざまな「まともならこ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "仕事や人生で「ミスを防ぎたい」人におすすめの本5選",
+      "title": "小5息子の家庭科エプロンキットカタログ、この『ドーン‼️』誰が選ぶの？と思ったら",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -79,6 +79,12 @@
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "死体遺棄",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     },
     {
       "title": "ウクライナ戦争拡大なら「想像を絶する」危険性、ルビオ米国務長官が警鐘　NATOへ",
@@ -87,19 +93,13 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "免許証流用 新たに10府県警で 神奈川では組織犯罪対策部門でも | NHKニュー",
+      "title": "《高校卒業したらすぐ妊活？》参院自民　親が24歳以下なら「第3子産めば総額100",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "突き落とし殺人で被害者の「住所」を報じたとして炎上の毎日新聞…法的問題は？（前田",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "池袋線",
+      "title": "与沢翼",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,25 +107,19 @@
   ],
   "note_top10": [
     {
+      "title": "【閲覧注意】夜行バスで発車するなりトイレに1時間くらい籠っていた男が理解できない",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "スウェーデンで現地の人と結婚した知り合いから「ここは税金が高い分、福祉が無料なの",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "怒りを利用したバズ『レイジベイト』、早くいい感じの和訳を広めないとXが釣り堀扱い",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "仕事や人生で「ミスを防ぎたい」人におすすめの本5選",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "免許証流用 新たに10府県警で 神奈川では組織犯罪対策部門でも | NHKニュー",
+      "title": "《高校卒業したらすぐ妊活？》参院自民　親が24歳以下なら「第3子産めば総額100",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -137,31 +131,37 @@
       "topic_category": "social_reaction"
     },
     {
+      "title": "小5息子の家庭科エプロンキットカタログ、この『ドーン‼️』誰が選ぶの？と思ったら",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "「小学生じゃないんだから…取った食べ物に責任持てよ」ラーメン屋で無料の明太子の\"",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "公明・岡本代表「ホームドアがあったら…」　JR馬喰町駅の事件受け早期設置の必要性",
+      "title": "「世界一いらないトッピング」弁当に入ってる野菜っぽいデザインのビニールのなにかが",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "タコ、マグロ、うなぎに続いて牛タンも海外にバレそう…逆に「日本人が全然食べないけ",
+      "title": "総理大臣アカウントを炎上させた話 - 電脳塵芥",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "medical_science"
+    },
+    {
+      "title": "ウクライナ戦争拡大なら「想像を絶する」危険性、ルビオ米国務長官が警鐘　NATOへ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「作成者は正気ですか？」ある神戸大学の教員が、教員必修のクイズの内容に異議をXへ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「カスタード10個ください」大判焼きを注文したら店員に「カスタードは最後の10個",
+      "title": "「M-1グランプリ2026」ファイナリスト決定　空前メテオ、しんみ、ダンビラムー",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
