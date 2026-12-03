@@ -2,16 +2,52 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-03T09:53:25+0900",
-    "record_count": 30,
-    "source_total_in_db": 1810,
+    "generated_at": "2026-12-03T18:20:12+0900",
+    "record_count": 31,
+    "source_total_in_db": 1812,
     "provenance_breakdown": {
-      "evidence": 1170,
+      "evidence": 1172,
       "pain_seed": 640
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_b5934126fcf8",
+      "trend_term": "業界幹部の市場展望対談",
+      "raw_title": "聖心美容クリニック・鎌倉達郎統括院長、アラガン・エステティックスのプレジデントと日本の美容医療市場の現状・今後の展望について意見交換 - 時事メディカル",
+      "summary": "聖心美容クリニック統括院長とアラガン・エステティックスプレジデントが日本の美容医療市場の現状と今後について意見交換",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BOXpjRHNnWTUyd2xDdnNRTUR2YTJTY3dJTlB0QmNwSWVwNXFwUGwyWG9VTHJHZGE3TTFPOC00eVNkdGIyNDQ1UkFwcXpsaXZw0gFWQVVfeXFMTnd3Q2pXR1FIMm1pX1hzSGVOZlY2WE9MNFR4R0c4NlY0LWx3Qm52YXNwQXZJaHZGdFFNamRUVV9BUFlKeURuZFRzbDdXZHl0VXNvVnpYb3c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BOXpjRHNnWTUyd2xDdnNRTUR2YTJTY3dJTlB0QmNwSWVwNXFwUGwyWG9VTHJHZGE3TTFPOC00eVNkdGIyNDQ1UkFwcXpsaXZw0gFWQVVfeXFMTnd3Q2pXR1FIMm1pX1hzSGVOZlY2WE9MNFR4R0c4NlY0LWx3Qm52YXNwQXZJaHZGdFFNamRUVV9BUFlKeURuZFRzbDdXZHl0VXNvVnpYb3c?oc=5",
+      "source_name": "時事メディカル",
+      "monitor_id": "bm-market-news",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "soft_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-08T18:20:06+0900",
+      "status": "candidate",
+      "created_at": "2026-12-03T18:20:06+0900"
+    },
+    {
+      "seed_id": "seed_751842ad1625",
+      "trend_term": "HIFU医療機器の新規参入",
+      "raw_title": "韓国APR、化粧品から医療機関向けHIFU医療機器市場へ参入…「メディキューブ Maxtery」12月発売 - BigGo ファイナンス",
+      "summary": "韓国APRが化粧品事業から医療機関向けHIFU医療機器市場へ参入。製品名「メディキューブ Maxtery」12月発売予定。企業公式情報に基づく市場展開の事実。",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PeWNtRENPcVJhSWNmWEYxWnV6SVFWZkZ6a0NaVzBuajE1YmZ3NGpNN3h3Rk9rNUZPY04yRnRydWJRNE82Q2Q2VHJsOXZ6aUJpb3ZRcjE5bUNVMEJXTV9UZjJkSVpicDBUcWgwYWZ6bGkxcmNH?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PeWNtRENPcVJhSWNmWEYxWnV6SVFWZkZ6a0NaVzBuajE1YmZ3NGpNN3h3Rk9rNUZPY04yRnRydWJRNE82Q2Q2VHJsOXZ6aUJpb3ZRcjE5bUNVMEJXTV9UZjJkSVpicDBUcWgwYWZ6bGkxcmNH?oc=5",
+      "source_name": "BigGo ファイナンス",
+      "monitor_id": "bm-machine-trend",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-08T18:19:52+0900",
+      "status": "candidate",
+      "created_at": "2026-12-03T18:19:52+0900"
+    },
     {
       "seed_id": "seed_346ac520e9b4",
       "trend_term": "美容医療の社会課題",
@@ -497,24 +533,6 @@
       "valid_until": "2026-12-03T19:45:20+0900",
       "status": "candidate",
       "created_at": "2026-11-28T19:45:20+0900"
-    },
-    {
-      "seed_id": "seed_06c6d9ea1015",
-      "trend_term": "美容注射被害訴訟",
-      "raw_title": "額が「コブダイのように」ふくらみ除去手術に300万円、今も麻痺…“美容注射”での被害訴え11人が美容医療4法人を提訴 - Yahoo!ニュース",
-      "summary": "美容注射による被害で額の腫脹や麻痺が生じ、除去手術に300万円を要した事例。11人が美容医療4法人を提訴。消費者の実被害が顕在化。",
-      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RYlI0TWZQSWs2OEF0eHYzRzFxM2RhWHRQYkUwakpUOXd4U0l2TGhlQWw4ZXBYY0Z4U1lqWVlTa1NCUE15ck5oUzlVQlVHZ2JBS0YxdXJyYzZzZnRfUnM2SHZGVVZ2MjN6ODlRWWlnNmNtdi1UVVdpNmw4VFFxQmM?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RYlI0TWZQSWs2OEF0eHYzRzFxM2RhWHRQYkUwakpUOXd4U0l2TGhlQWw4ZXBYY0Z4U1lqWVlTa1NCUE15ck5oUzlVQlVHZ2JBS0YxdXJyYzZzZnRfUnM2SHZGVVZ2MjN6ODlRWWlnNmNtdi1UVVdpNmw4VFFxQmM?oc=5",
-      "source_name": "Yahoo!ニュース",
-      "monitor_id": "bm-regen-news",
-      "provenance_kind": "pain_seed",
-      "claim_type_hint": "safety_claim",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-03T12:27:31+0900",
-      "status": "candidate",
-      "created_at": "2026-11-28T12:27:31+0900"
     },
     {
       "seed_id": "seed_ad546208fd68",
