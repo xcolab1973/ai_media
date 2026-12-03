@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:22:00+09:00",
+  "generated_at": "2026-12-03T18:27:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,90 +16,90 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 17,
-    "dedup_excluded": 11,
-    "passed_total": 104,
+    "neg_excluded": 11,
+    "dedup_excluded": 9,
+    "passed_total": 112,
     "b2b_category_counts": {
-      "yahoo_realtime": 32,
-      "news_web": 18,
+      "x_realtime": 8,
+      "yahoo_realtime": 34,
       "google_trends": 10,
-      "x_realtime": 5,
-      "yahoo_news_ranking": 5
+      "yahoo_news_ranking": 4,
+      "news_web": 14
     }
   },
   "note_category_counts": {
-    "social_reaction": 23,
+    "social_reaction": 31,
+    "medical_science": 3,
+    "personal_story": 7,
     "opinion": 10,
-    "personal_story": 4,
-    "policy": 6,
-    "medical_science": 4,
-    "hard_fact": 23
+    "hard_fact": 15,
+    "policy": 4
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 23,
-    "policy": 6,
-    "hard_fact": 24,
+    "social_reaction": 31,
+    "medical_science": 2,
+    "hard_fact": 18,
     "opinion": 10,
-    "personal_story": 4,
-    "medical_science": 3
+    "policy": 4,
+    "personal_story": 5
   },
   "b2b_top10": [
     {
-      "title": "「作成者は正気ですか？」ある神戸大学の教員が、教員必修のクイズの内容に異議をXへ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「いつも人のせい」高市首相　写真の無断掲載に釈明も…謝罪ポストの“8文字”にネッ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "子どものSNS、一律年齢制限見送りへ　事業者規制強化で対応 | 毎日新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "九州から東北 突風や強い雨に注意",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_domestic",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "維新 藤田共同代表“防衛費財源 増税頼らず行財政改革で捻出” | NHKニュース",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "防衛費の「実質削減」に警鐘　自衛隊出身の地方議員有志が70兆円要求「継戦能力損な",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "fc barcelona vs atlético madrid standing",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "地元の幼馴染から相談したいとLINEで連絡があり、食事に行ったら「権利収入がなん",
+      "title": "スウェーデンで現地の人と結婚した知り合いから「ここは税金が高い分、福祉が無料なの",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "速水もこみち",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "怒りを利用したバズ『レイジベイト』、早くいい感じの和訳を広めないとXが釣り堀扱い",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     },
     {
-      "title": "トニー・スターク",
+      "title": "総理大臣アカウントを炎上させた話 - 電脳塵芥",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "medical_science"
+    },
+    {
+      "title": "同窓会に行くとみんな結婚しててすごいと思ってたんだけど、さまざまな「まともならこ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "仕事や人生で「ミスを防ぎたい」人におすすめの本5選",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「小学生じゃないんだから…取った食べ物に責任持てよ」ラーメン屋で無料の明太子の\"",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ウクライナ戦争拡大なら「想像を絶する」危険性、ルビオ米国務長官が警鐘　NATOへ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "免許証流用 新たに10府県警で 神奈川では組織犯罪対策部門でも | NHKニュー",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "突き落とし殺人で被害者の「住所」を報じたとして炎上の毎日新聞…法的問題は？（前田",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "池袋線",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,64 +107,64 @@
   ],
   "note_top10": [
     {
+      "title": "スウェーデンで現地の人と結婚した知り合いから「ここは税金が高い分、福祉が無料なの",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "怒りを利用したバズ『レイジベイト』、早くいい感じの和訳を広めないとXが釣り堀扱い",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "仕事や人生で「ミスを防ぎたい」人におすすめの本5選",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "免許証流用 新たに10府県警で 神奈川では組織犯罪対策部門でも | NHKニュー",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "同窓会に行くとみんな結婚しててすごいと思ってたんだけど、さまざまな「まともならこ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「小学生じゃないんだから…取った食べ物に責任持てよ」ラーメン屋で無料の明太子の\"",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "公明・岡本代表「ホームドアがあったら…」　JR馬喰町駅の事件受け早期設置の必要性",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "タコ、マグロ、うなぎに続いて牛タンも海外にバレそう…逆に「日本人が全然食べないけ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "「作成者は正気ですか？」ある神戸大学の教員が、教員必修のクイズの内容に異議をXへ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "地元の幼馴染から相談したいとLINEで連絡があり、食事に行ったら「権利収入がなん",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "小学校の時に『グリーングリーン』っていうパパが死ぬ歌をやたらと歌わされたんだけど",
+      "title": "「カスタード10個ください」大判焼きを注文したら店員に「カスタードは最後の10個",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
-    },
-    {
-      "title": "「無期になってもマル特かな」 ルフィ広域強盗事件、指示役に死刑求刑がなされる 強",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「あんたがスキだから作ってるのに」小さい頃、家族の誰の好物でもない揚げ餃子が頻繁",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "韓国の人がいっぱいキムチを作る写真に「1年保たないと食べきれなくない？」→日本人",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「理不尽過ぎて誰も納得できない」お母さんから「電車で1番前には並ばないよう」とL",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "Xアカウントが凍結されたのでアメリカに書面を送ったら解凍されたがその直後にまた凍",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "イノシン酸とグルタミン酸が合わさると旨味が増幅されて最強になるという理論が料理漫",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "fc barcelona vs atlético madrid standing",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
     }
   ]
 }
