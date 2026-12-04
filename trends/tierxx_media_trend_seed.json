@@ -2,8 +2,8 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-04T19:46:13+0900",
-    "record_count": 28,
+    "generated_at": "2026-12-05T01:19:07+0900",
+    "record_count": 26,
     "source_total_in_db": 1819,
     "provenance_breakdown": {
       "evidence": 1176,
@@ -443,42 +443,6 @@
       "valid_until": "2026-12-05T21:04:23+0900",
       "status": "candidate",
       "created_at": "2026-11-30T21:04:23+0900"
-    },
-    {
-      "seed_id": "seed_ca68b47593fe",
-      "trend_term": "直美問題・若手医師の美容医療転身",
-      "raw_title": "若手医師が「美容医療」に直行する「直美（ちょくび）」問題 脳外科専門医から美容外科に転身した“異色の医師”が直美に想うこと - デイリー新潮",
-      "summary": "若手医師が専門診療科を経ずに美容医療へ転身する「直美」現象について、脳外科専門医から美容外科に転身した医師の実例と見解を報道",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44NllVV0pzYnZXT3pNbEpFQ2FqQndWczhUOTVBOENkQXRQdklyVElvcGI3WEtyeEVETlZnZlA0MVJ4Qi1Tei0zYzlvUVhiUnlZa2VqeTR1TjNCeTQybDlr?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44NllVV0pzYnZXT3pNbEpFQ2FqQndWczhUOTVBOENkQXRQdklyVElvcGI3WEtyeEVETlZnZlA0MVJ4Qi1Tei0zYzlvUVhiUnlZa2VqeTR1TjNCeTQybDlr?oc=5",
-      "source_name": "デイリー新潮",
-      "monitor_id": "bm-sns-trend",
-      "provenance_kind": "pain_seed",
-      "claim_type_hint": "soft_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-04T19:50:14+0900",
-      "status": "candidate",
-      "created_at": "2026-11-29T19:50:14+0900"
-    },
-    {
-      "seed_id": "seed_2dc43e496c1a",
-      "trend_term": "非侵襲ボディコン市場拡大",
-      "raw_title": "非侵襲的ボディコンターリング市場、2035年には71.9億米ドル規模へ、CAGR 11.60 ％で成長するAI・超音波・MRI誘導生検技術の進化 - Newscast.jp",
-      "summary": "非侵襲的ボディコンターリング市場が2035年に71.9億米ドル規模へ成長予測、CAGR 11.60%。AI・超音波・MRI誘導生検技術の進化が牽引。",
-      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ocTB4MnBydWczWkJoZEN2RmtWd1ljbGE3OXk4aFJLVzVrZ3dUVGJtLXF4RnZzVWlaTEpUVzkzVGhqWVVvRHFaV29pNVZkZHc?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ocTB4MnBydWczWkJoZEN2RmtWd1ljbGE3OXk4aFJLVzVrZ3dUVGJtLXF4RnZzVWlaTEpUVzkzVGhqWVVvRHFaV29pNVZkZHc?oc=5",
-      "source_name": "Newscast.jp",
-      "monitor_id": "bm-market-news",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-04T19:50:10+0900",
-      "status": "candidate",
-      "created_at": "2026-11-29T19:50:10+0900"
     },
     {
       "seed_id": "seed_ad546208fd68",
