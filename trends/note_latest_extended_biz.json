@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T06:28:29+09:00",
+ "generated_at": "2026-12-05T06:29:03+09:00",
  "valid_until": "2026-12-18T06:26:54+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
@@ -9,13 +9,43 @@
  "merge": {
   "parent": "biz",
   "from_current": 23,
-  "from_new": 3,
+  "from_new": 1,
   "expired_pruned": 1,
-  "retention_dropped": 2,
+  "retention_dropped": 0,
   "genres": 3,
   "retention_per_genre": 8
  },
  "candidates": [
+  {
+   "source_category": "news_web",
+   "raw_title": "2026年のEC生存戦略―「返品・配送・返金」をコストから利益に変える『バックヤードDX』の鉄則",
+   "url": "https://www.commercepick.com/archives/84943",
+   "summary": "返品・配送・返金の運用をコストでなく利益の源泉として設計し直す考え方の記事。年始の返品ラッシュ前に見直す角度に使える。",
+   "signal_type": "evergreen",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "opinion",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "biz-ec-shop",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "コマースピック",
+    "expert_origin": false,
+    "search_query": "EC運営 年末商戦 2026 返品 送料 値上げ 対策 ネットショップ 12月",
+    "freshness": "evergreen",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-10T06:26:50+09:00",
+   "validity_days": 5
+  },
   {
    "source_category": "news_web",
    "raw_title": "年末年始の配送2026-27｜ヤマト・佐川・日本郵便の営業日と最終出荷の目安",
@@ -224,36 +254,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-06T06:26:58+09:00",
-   "validity_days": 5
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "ブラックフライデーで注文数が伸長した一方、返品数も増加 Recustomer調査｜ECのミカタ",
-   "url": "https://ecnomikata.com/ecnews/marketing/49107/",
-   "summary": "ブラックフライデー期に注文が伸びる一方で返品も増えるという調査を扱ったECのミカタの記事。セール後の返品・問い合わせ対応が小規模店の負担になる角度の種。",
-   "signal_type": "evergreen",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "opinion",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "biz-ec-shop",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "ECのミカタ",
-    "expert_origin": false,
-    "search_query": "ネットショップ 年末年始 配送遅延 問い合わせ対応 EC運営 2026 ブラックフライデー後 返品 増加 対策",
-    "freshness": "evergreen",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-04T16:37:06+09:00",
    "validity_days": 5
   },
   {

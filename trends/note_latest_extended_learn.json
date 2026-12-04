@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T16:39:20+09:00",
- "valid_until": "2026-12-16T16:37:00+09:00",
+ "generated_at": "2026-12-05T06:29:03+09:00",
+ "valid_until": "2026-12-19T06:26:50+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
  "account_id": "default",
@@ -16,6 +16,36 @@
   "retention_per_genre": 8
  },
  "candidates": [
+  {
+   "source_category": "news_web",
+   "raw_title": "【共通テスト2027】直前1か月何をすべき？駿台が解説",
+   "url": "https://resemom.jp/article/2026/12/04/88549.html",
+   "summary": "駿台講師の助言。模試は解説を読む前に解き直し、時間不足か知識不足かを切り分ける。1月は本番と同じ時間割で演習し、全科目に2日に1回は触れる。直前期は網羅より取れる問題に集中。国公立志望の配分目安は12月が共通テスト対策7:個別3（本文確認済）",
+   "signal_type": "trend",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "opinion",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "learn-method",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "リセマム",
+    "expert_origin": true,
+    "search_query": "共通テスト 直前 1ヶ月 やってはいけない 勉強法 過去問 2027",
+    "freshness": "fresh",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-19T06:26:50+09:00",
+   "validity_days": 14
+  },
   {
    "source_category": "news_web",
    "raw_title": "【過去問の正しいやり方】毎日解く子は落ちる！？｜大学受験塾のポラリス",
@@ -224,36 +254,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-13T06:26:51+09:00",
-   "validity_days": 14
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "働きながら資格に受かる人の勉強法｜忙しい社会人のためのスキマ時間活用術",
-   "url": "https://note.com/study_room358/n/ncca2470adc80",
-   "summary": "忙しい社会人向けにスキマ時間を使った資格勉強法を紹介するnote記事。",
-   "signal_type": "evergreen",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "opinion",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "learn-method",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "note",
-    "expert_origin": true,
-    "search_query": "社会人 資格 勉強 年末 時間がない 続かない 勉強法",
-    "freshness": "evergreen",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-11T06:26:47+09:00",
    "validity_days": 14
   },
   {
