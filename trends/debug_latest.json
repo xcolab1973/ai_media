@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:09:00+09:00",
+  "generated_at": "2026-12-04T11:32:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -17,89 +17,89 @@
       "x_realtime": 10
     },
     "neg_excluded": 12,
-    "dedup_excluded": 10,
-    "passed_total": 110,
+    "dedup_excluded": 13,
+    "passed_total": 107,
     "b2b_category_counts": {
       "yahoo_realtime": 34,
-      "x_realtime": 8,
       "google_trends": 10,
-      "yahoo_news_ranking": 5,
-      "news_web": 13
+      "x_realtime": 5,
+      "news_web": 16,
+      "yahoo_news_ranking": 5
     }
   },
   "note_category_counts": {
-    "social_reaction": 32,
+    "social_reaction": 30,
+    "personal_story": 2,
+    "opinion": 10,
     "medical_science": 5,
-    "opinion": 8,
-    "personal_story": 1,
-    "hard_fact": 20,
-    "policy": 4
+    "policy": 6,
+    "hard_fact": 17
   },
   "b2b_topic_category_counts": {
-    "medical_science": 3,
-    "social_reaction": 32,
-    "hard_fact": 22,
-    "opinion": 8,
-    "policy": 4,
-    "personal_story": 1
+    "social_reaction": 30,
+    "opinion": 10,
+    "hard_fact": 18,
+    "policy": 6,
+    "personal_story": 2,
+    "medical_science": 4
   },
   "b2b_top10": [
     {
-      "title": "アルツハイマー病の発症、熱中症歴と関連か　京都大学など分析 - 日本経済新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
-    },
-    {
-      "title": "【閲覧注意】夜行バスで発車するなりトイレに1時間くらい籠っていた男が理解できない",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "地震情報",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "スウェーデンで現地の人と結婚した知り合いから「ここは税金が高い分、福祉が無料なの",
+      "title": "三女が高校入学してからカラコンをつけるようになって宇宙人みたいな黒目に…充血して",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "総理大臣アカウントを炎上させた話 - 電脳塵芥",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
-    },
-    {
-      "title": "同窓会に行くとみんな結婚しててすごいと思ってたんだけど、さまざまな「まともならこ",
+      "title": "里子予定の11歳女児にわいせつ　試験宿泊中、65歳男に有罪判決　松江地裁",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "テスラ株価",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "浅尾拓也",
+      "title": "中山競馬場",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "高石あかり",
+      "title": "suv",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "本田翼",
+      "title": "南海高野線 クマ",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "豊臣秀長",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "コンビニで低学年くらいの子どもが支払い後に「お金が足りない。キャンセルしたい」と",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「世の中の一番バカな風習は相見積もりだと思う」→発注側と受注側の双方から意見が集",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「コンテンツを消費するだけが趣味はつまらん、他人が作った物を享受してるだけ」みた",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "バレーボールワールドカップ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,61 +107,61 @@
   ],
   "note_top10": [
     {
-      "title": "スウェーデンで現地の人と結婚した知り合いから「ここは税金が高い分、福祉が無料なの",
+      "title": "三女が高校入学してからカラコンをつけるようになって宇宙人みたいな黒目に…充血して",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "【閲覧注意】夜行バスで発車するなりトイレに1時間くらい籠っていた男が理解できない",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "アルツハイマー病の発症、熱中症歴と関連か　京都大学など分析 - 日本経済新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
-    },
-    {
-      "title": "同窓会に行くとみんな結婚しててすごいと思ってたんだけど、さまざまな「まともならこ",
+      "title": "「世の中の一番バカな風習は相見積もりだと思う」→発注側と受注側の双方から意見が集",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "小5息子の家庭科エプロンキットカタログ、この『ドーン‼️』誰が選ぶの？と思ったら",
+      "title": "里子予定の11歳女児にわいせつ　試験宿泊中、65歳男に有罪判決　松江地裁",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "総理大臣アカウントを炎上させた話 - 電脳塵芥",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
-    },
-    {
-      "title": "仕事や人生で「ミスを防ぎたい」人におすすめの本5選",
+      "title": "コンビニで低学年くらいの子どもが支払い後に「お金が足りない。キャンセルしたい」と",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "JR馬喰町駅で発生した事件に関する当社記事とSNS上の投稿について | 毎日新聞",
+      "title": "「コンテンツを消費するだけが趣味はつまらん、他人が作った物を享受してるだけ」みた",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「M-1グランプリ2026」ファイナリスト決定　空前メテオ、しんみ、ダンビラムー",
+      "title": "有給を取ろうとしたら上司から「その日休むの？出てきてよ」→最年長の仕事命のお姉様",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "40代独身女性だよ",
+      "title": "バスの欠点って輸送力が貧弱なのもそうだけど分かりづらいところ 鉄道やその駅ならま",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "福岡県議会 事務局が高額宿泊費隠すため公文書偽造か　 | NHKニュース",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「バスの墓場」270キロ先に　万博EV、消えぬ「負の遺産」 | 毎日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "【独自第13弾】米軍資料にもBSD報告書　「あらゆる接触相手の人物情報を集めるた",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
