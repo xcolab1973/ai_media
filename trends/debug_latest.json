@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:47:00+09:00",
+  "generated_at": "2026-12-05T01:26:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,44 +16,50 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 10,
+    "neg_excluded": 9,
     "dedup_excluded": 10,
-    "passed_total": 112,
+    "passed_total": 113,
     "b2b_category_counts": {
-      "x_realtime": 8,
       "yahoo_realtime": 34,
+      "x_realtime": 8,
       "google_trends": 10,
-      "news_web": 15,
-      "yahoo_news_ranking": 3
+      "news_web": 14,
+      "yahoo_news_ranking": 4
     }
   },
   "note_category_counts": {
-    "social_reaction": 31,
-    "personal_story": 4,
+    "social_reaction": 30,
+    "personal_story": 5,
     "opinion": 10,
-    "medical_science": 3,
-    "policy": 2,
-    "hard_fact": 20
+    "policy": 1,
+    "medical_science": 2,
+    "hard_fact": 22
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 31,
+    "social_reaction": 30,
     "policy": 2,
-    "hard_fact": 21,
     "opinion": 10,
-    "personal_story": 4,
-    "medical_science": 2
+    "personal_story": 5,
+    "hard_fact": 22,
+    "medical_science": 1
   },
   "b2b_top10": [
-    {
-      "title": "セッ〇〇しないと出られない部屋…〇〇に入る正解は？ブラウザで遊べる脱出ゲームが語",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
     {
       "title": "あの、住宅ローンってわざわざ繰り上げ返済する必要あるんですか？ 団信もついてるし",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "日本のアート界のヤバさを事実ベースで見てみよう｜kugui",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ワイヤレスイヤホンのおすすめ教えて「今年はSONYのM6が最強」「Xiaomiが",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
@@ -63,43 +69,37 @@
       "topic_category": "policy"
     },
     {
-      "title": "馬喰町駅の事件で毎日新聞が被害者住所を『丁目』まで晒した件について、同社が声明を",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "1人目の出産でいざ産まれるとなった時に、男女含む全員の前で女医さんが乳首をコロコ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ウイン バリアシオン",
+      "title": "のん",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "広瀬アリス",
+      "title": "dazn",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "アンミカ",
+      "title": "日本 u-17 対 u-17サッカーコロンビア代表",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ラーズ・ヌートバー",
+      "title": "競馬 チャンピオンズカップ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ジャンボたかお",
+      "title": "u17",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "レイアース",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,7 +107,7 @@
   ],
   "note_top10": [
     {
-      "title": "セッ〇〇しないと出られない部屋…〇〇に入る正解は？ブラウザで遊べる脱出ゲームが語",
+      "title": "ワイヤレスイヤホンのおすすめ教えて「今年はSONYのM6が最強」「Xiaomiが",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
@@ -119,51 +119,51 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "1人目の出産でいざ産まれるとなった時に、男女含む全員の前で女医さんが乳首をコロコ",
+      "title": "日本のアート界のヤバさを事実ベースで見てみよう｜kugui",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "福岡空港の新しい管制塔などの建設現場にJIS不適合生コン使用 | NHKニュース",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "大阪万博の建設費試算8割増、資料なく「妥当性確認できず」　検査院 - 日本経済新",
+      "title": "あのさ、俺ずーーーっとAppleMusic使ってたんよ んでさ、今Spotify",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
       "title": "接待する側の会食に連れ出されて最下座で2万5000円くらいのコースを食べたらメイ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "ある行政書士に「普段は法律事務所で働いています」と話したら、「行政書士を本業にし",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "『ゴジラ-0.0』応援上映にファン大熱狂「これが映画の力」田中美央も感激　興収は",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "共同通信男性記者が神戸市役所で職員に暴力行為　「厳正に対処」と総務局長",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「失踪していた兄から久しぶりにLINEが来ました」→斜め上すぎる報告に反応さまざ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "「世の中の一番バカな風習は相見積もりだと思う」→発注側と受注側の双方から意見が集",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "米国の日本史研究者が説く 「60年安保闘争」こそいまの日本の形を作った | 池田",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "実写初動記録更新確実の『VIVANT』　映画ファンとしてその大義を問う",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "訪日外国人に「法令守る」意思の有無確認、来年１月から入国審査で…「ない」と判断な",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "ワイ「このケーブルを8ｍください」店員「えぇっと…1mを8本でも良いですか？」ワ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
