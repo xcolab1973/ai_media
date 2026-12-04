@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:32:00+09:00",
+  "generated_at": "2026-12-04T19:47:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,90 +16,90 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 12,
-    "dedup_excluded": 13,
-    "passed_total": 107,
+    "neg_excluded": 10,
+    "dedup_excluded": 10,
+    "passed_total": 112,
     "b2b_category_counts": {
+      "x_realtime": 8,
       "yahoo_realtime": 34,
       "google_trends": 10,
-      "x_realtime": 5,
-      "news_web": 16,
-      "yahoo_news_ranking": 5
+      "news_web": 15,
+      "yahoo_news_ranking": 3
     }
   },
   "note_category_counts": {
-    "social_reaction": 30,
-    "personal_story": 2,
+    "social_reaction": 31,
+    "personal_story": 4,
     "opinion": 10,
-    "medical_science": 5,
-    "policy": 6,
-    "hard_fact": 17
+    "medical_science": 3,
+    "policy": 2,
+    "hard_fact": 20
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 30,
+    "social_reaction": 31,
+    "policy": 2,
+    "hard_fact": 21,
     "opinion": 10,
-    "hard_fact": 18,
-    "policy": 6,
-    "personal_story": 2,
-    "medical_science": 4
+    "personal_story": 4,
+    "medical_science": 2
   },
   "b2b_top10": [
     {
-      "title": "三女が高校入学してからカラコンをつけるようになって宇宙人みたいな黒目に…充血して",
+      "title": "セッ〇〇しないと出られない部屋…〇〇に入る正解は？ブラウザで遊べる脱出ゲームが語",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "あの、住宅ローンってわざわざ繰り上げ返済する必要あるんですか？ 団信もついてるし",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "里子予定の11歳女児にわいせつ　試験宿泊中、65歳男に有罪判決　松江地裁",
+      "title": "睡眠時間を伸ばせばGDPが上がるけど睡眠時間伸ばすの無理では？",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "馬喰町駅の事件で毎日新聞が被害者住所を『丁目』まで晒した件について、同社が声明を",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "1人目の出産でいざ産まれるとなった時に、男女含む全員の前で女医さんが乳首をコロコ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "中山競馬場",
+      "title": "ウイン バリアシオン",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "suv",
+      "title": "広瀬アリス",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "南海高野線 クマ",
+      "title": "アンミカ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "豊臣秀長",
+      "title": "ラーズ・ヌートバー",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "コンビニで低学年くらいの子どもが支払い後に「お金が足りない。キャンセルしたい」と",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「世の中の一番バカな風習は相見積もりだと思う」→発注側と受注側の双方から意見が集",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「コンテンツを消費するだけが趣味はつまらん、他人が作った物を享受してるだけ」みた",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "バレーボールワールドカップ",
+      "title": "ジャンボたかお",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,10 +107,40 @@
   ],
   "note_top10": [
     {
-      "title": "三女が高校入学してからカラコンをつけるようになって宇宙人みたいな黒目に…充血して",
+      "title": "セッ〇〇しないと出られない部屋…〇〇に入る正解は？ブラウザで遊べる脱出ゲームが語",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "あの、住宅ローンってわざわざ繰り上げ返済する必要あるんですか？ 団信もついてるし",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "1人目の出産でいざ産まれるとなった時に、男女含む全員の前で女医さんが乳首をコロコ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "福岡空港の新しい管制塔などの建設現場にJIS不適合生コン使用 | NHKニュース",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "大阪万博の建設費試算8割増、資料なく「妥当性確認できず」　検査院 - 日本経済新",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "接待する側の会食に連れ出されて最下座で2万5000円くらいのコースを食べたらメイ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "personal_story"
     },
     {
       "title": "「世の中の一番バカな風習は相見積もりだと思う」→発注側と受注側の双方から意見が集",
@@ -119,49 +149,19 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "里子予定の11歳女児にわいせつ　試験宿泊中、65歳男に有罪判決　松江地裁",
+      "title": "米国の日本史研究者が説く 「60年安保闘争」こそいまの日本の形を作った | 池田",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "実写初動記録更新確実の『VIVANT』　映画ファンとしてその大義を問う",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "コンビニで低学年くらいの子どもが支払い後に「お金が足りない。キャンセルしたい」と",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「コンテンツを消費するだけが趣味はつまらん、他人が作った物を享受してるだけ」みた",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "有給を取ろうとしたら上司から「その日休むの？出てきてよ」→最年長の仕事命のお姉様",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "バスの欠点って輸送力が貧弱なのもそうだけど分かりづらいところ 鉄道やその駅ならま",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "福岡県議会 事務局が高額宿泊費隠すため公文書偽造か　 | NHKニュース",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「バスの墓場」270キロ先に　万博EV、消えぬ「負の遺産」 | 毎日新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "【独自第13弾】米軍資料にもBSD報告書　「あらゆる接触相手の人物情報を集めるた",
+      "title": "訪日外国人に「法令守る」意思の有無確認、来年１月から入国審査で…「ない」と判断な",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
