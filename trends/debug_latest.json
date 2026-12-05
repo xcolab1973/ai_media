@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:03:00+09:00",
+  "generated_at": "2026-12-05T18:47:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,43 +7,55 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 8,
-    "dedup_excluded": 10,
-    "passed_total": 114,
+    "neg_excluded": 12,
+    "dedup_excluded": 8,
+    "passed_total": 102,
     "b2b_category_counts": {
-      "yahoo_realtime": 35,
+      "yahoo_realtime": 22,
       "google_trends": 10,
-      "x_realtime": 8,
-      "news_web": 13,
-      "yahoo_news_ranking": 4
+      "x_realtime": 9,
+      "news_web": 22,
+      "yahoo_news_ranking": 7
     }
   },
   "note_category_counts": {
-    "social_reaction": 31,
-    "medical_science": 2,
+    "social_reaction": 20,
+    "personal_story": 2,
     "opinion": 10,
-    "personal_story": 3,
-    "policy": 5,
-    "hard_fact": 19
+    "policy": 4,
+    "medical_science": 2,
+    "hard_fact": 32
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 31,
-    "medical_science": 1,
+    "policy": 4,
+    "social_reaction": 20,
     "opinion": 10,
-    "hard_fact": 20,
-    "policy": 5,
-    "personal_story": 3
+    "personal_story": 2,
+    "hard_fact": 32,
+    "medical_science": 2
   },
   "b2b_top10": [
+    {
+      "title": "企業のサイバー対応業務、労基法の例外に　残業の上限超え容認へ指針 - 日本経済新",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "薬学部の1番グロイのは国試受からなかったら お薬にちょっと詳しい一般人になる事→",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
     {
       "title": "内見で良い家を見つけたので口頭で契約をお願い、今週の土曜日に手付金を払って書面で",
       "source_category": "yahoo_realtime",
@@ -51,55 +63,43 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "英仏、怪文書に基づき大使呼び出したロシアを非難「過去最低のやり口」",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
-    },
-    {
-      "title": "『音楽は無料で聴けて当たり前』という考えの人間が大勢いるという事実に唖然とする「",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "住民投票で問うのは「大阪副首都構想です」、「『都構想』と呼んでいましたが違います",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "出産で生死の境をさまよっていた時「奥さんに呼び掛けてあげてください」と言われた夫",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "日本のアート界のヤバさを事実ベースで見てみよう｜kugui",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "岡村オファーシリーズ",
+      "title": "日本 対 ブラジル",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "パダック",
+      "title": "怒りを利用したバズ『レイジベイト』、早くいい感じの和訳を広めないとXが釣り堀扱い",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "岡村隆史 子供",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "金融資産",
+      "title": "コナン",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "中谷潤人",
+      "title": "松本 対 高知",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "persijap vs arema fc",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "関大臣",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,64 +107,64 @@
   ],
   "note_top10": [
     {
+      "title": "薬学部の1番グロイのは国試受からなかったら お薬にちょっと詳しい一般人になる事→",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "内見で良い家を見つけたので口頭で契約をお願い、今週の土曜日に手付金を払って書面で",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "『音楽は無料で聴けて当たり前』という考えの人間が大勢いるという事実に唖然とする「",
+      "title": "怒りを利用したバズ『レイジベイト』、早くいい感じの和訳を広めないとXが釣り堀扱い",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "住民投票で問うのは「大阪副首都構想です」、「『都構想』と呼んでいましたが違います",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "出産で生死の境をさまよっていた時「奥さんに呼び掛けてあげてください」と言われた夫",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "日本のアート界のヤバさを事実ベースで見てみよう｜kugui",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "英仏、怪文書に基づき大使呼び出したロシアを非難「過去最低のやり口」",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
-    },
-    {
-      "title": "パキスタンで外国人ら人質、州当局者が明らかに",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "毎年12月に女友達と2人で飲みに行くのを楽しみにしていて、普段連絡しないが会った",
+      "title": "子どもを産んでからいっしょに家に帰ってきたら、猫が明らかにびっくりしている「うち",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ジャムの容器を開封後、小分けにしてラップに包んで冷凍するライフハックが話題に「使",
+      "title": "読み終えた瞬間に「生涯これを超える作品にはもう出会えないかもしれない」と思った本",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "生成AIイラストの誕生で絵を描けなかった人間が同人エロゲを作れるようになり、絵は",
+      "title": "小学生時代、クラスで被災地に古くなった服や玩具を寄贈しようとしたら、担任が「お前",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "200Vの電気工事中にブレーカーを上げられ、ケーブルカッターが成仏…→あまりにも",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "戦後日本の最大の失敗は、地方都市をきちんと作らなかったことじゃないだろうか。東京",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "会社が9:00の始業、子育てを理由にフレックスで8:30出社の女性事務員が9:0",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "日本 対 ブラジル",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ]
 }
