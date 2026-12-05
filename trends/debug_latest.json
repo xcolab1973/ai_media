@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:14:00+09:00",
+  "generated_at": "2026-12-05T12:03:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,35 +16,60 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 9,
-    "dedup_excluded": 12,
-    "passed_total": 111,
+    "neg_excluded": 8,
+    "dedup_excluded": 10,
+    "passed_total": 114,
     "b2b_category_counts": {
       "yahoo_realtime": 35,
-      "google_trends": 9,
-      "x_realtime": 6,
-      "yahoo_news_ranking": 7,
-      "news_web": 13
+      "google_trends": 10,
+      "x_realtime": 8,
+      "news_web": 13,
+      "yahoo_news_ranking": 4
     }
   },
   "note_category_counts": {
-    "social_reaction": 27,
+    "social_reaction": 31,
+    "medical_science": 2,
+    "opinion": 10,
     "personal_story": 3,
-    "opinion": 9,
-    "policy": 4,
-    "hard_fact": 26,
-    "medical_science": 1
+    "policy": 5,
+    "hard_fact": 19
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 27,
-    "opinion": 9,
+    "social_reaction": 31,
+    "medical_science": 1,
+    "opinion": 10,
+    "hard_fact": 20,
     "policy": 5,
-    "hard_fact": 26,
     "personal_story": 3
   },
   "b2b_top10": [
     {
+      "title": "内見で良い家を見つけたので口頭で契約をお願い、今週の土曜日に手付金を払って書面で",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "英仏、怪文書に基づき大使呼び出したロシアを非難「過去最低のやり口」",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "medical_science"
+    },
+    {
       "title": "『音楽は無料で聴けて当たり前』という考えの人間が大勢いるという事実に唖然とする「",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "住民投票で問うのは「大阪副首都構想です」、「『都構想』と呼んでいましたが違います",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "出産で生死の境をさまよっていた時「奥さんに呼び掛けてあげてください」と言われた夫",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -56,49 +81,25 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "あの、住宅ローンってわざわざ繰り上げ返済する必要あるんですか？ 団信もついてるし",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "梅雨",
+      "title": "岡村オファーシリーズ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "破産",
+      "title": "パダック",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "倍賞美津子",
+      "title": "金融資産",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "豊島逸夫",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "日本たばこ産業",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ティモシー・ブラッドリー",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ウクライナ",
+      "title": "中谷潤人",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -106,7 +107,25 @@
   ],
   "note_top10": [
     {
+      "title": "内見で良い家を見つけたので口頭で契約をお願い、今週の土曜日に手付金を払って書面で",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "『音楽は無料で聴けて当たり前』という考えの人間が大勢いるという事実に唖然とする「",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "住民投票で問うのは「大阪副首都構想です」、「『都構想』と呼んでいましたが違います",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "出産で生死の境をさまよっていた時「奥さんに呼び掛けてあげてください」と言われた夫",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -118,52 +137,34 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "あの、住宅ローンってわざわざ繰り上げ返済する必要あるんですか？ 団信もついてるし",
+      "title": "英仏、怪文書に基づき大使呼び出したロシアを非難「過去最低のやり口」",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "medical_science"
+    },
+    {
+      "title": "パキスタンで外国人ら人質、州当局者が明らかに",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "MADE IN YAMATO - 第２７話　信濃川大和VS.夜守八千留 | ヤン",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ある行政書士に「普段は法律事務所で働いています」と話したら、「行政書士を本業にし",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "接待する側の会食に連れ出されて最下座で2万5000円くらいのコースを食べたらメイ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "「チカラを感じたんだ」怒ワレの消滅の顛末を語るハチワレの最後の言葉が倒置法じゃな",
+      "title": "毎年12月に女友達と2人で飲みに行くのを楽しみにしていて、普段連絡しないが会った",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "実写初動記録更新確実の『VIVANT』　映画ファンとしてその大義を問う",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "ジャムの容器を開封後、小分けにしてラップに包んで冷凍するライフハックが話題に「使",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "梅雨",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "破産",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "生成AIイラストの誕生で絵を描けなかった人間が同人エロゲを作れるようになり、絵は",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     }
   ]
 }
