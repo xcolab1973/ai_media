@@ -2,16 +2,52 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-05T12:00:08+0900",
-    "record_count": 28,
-    "source_total_in_db": 1821,
+    "generated_at": "2026-12-05T20:02:00+0900",
+    "record_count": 30,
+    "source_total_in_db": 1823,
     "provenance_breakdown": {
-      "evidence": 1178,
+      "evidence": 1180,
       "pain_seed": 643
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_784f154e4c1d",
+      "trend_term": "新規開院情報",
+      "raw_title": "オープンクリニック「博多院」、5月29日に開院 - 西日本新聞me",
+      "summary": "オープンクリニック博多院が5月29日に開院。福岡地区への美容医療施設展開。",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sUXRlSGQzODB0eHVsYUV0WkhheWZLaWxsU3B2SlJmOXJUU0wzc0h2M2tRU3FiWkNFc3ZTam5fd1V6YjBSMUk5UV9rS0ZIQm0tSllBOGxB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sUXRlSGQzODB0eHVsYUV0WkhheWZLaWxsU3B2SlJmOXJUU0wzc0h2M2tRU3FiWkNFc3ZTam5fd1V6YjBSMUk5UV9rS0ZIQm0tSllBOGxB?oc=5",
+      "source_name": "西日本新聞me",
+      "monitor_id": "bm-market-news",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-10T20:01:55+0900",
+      "status": "candidate",
+      "created_at": "2026-12-05T20:01:55+0900"
+    },
+    {
+      "seed_id": "seed_9c730c73f14b",
+      "trend_term": "大手美容クリニック拡大",
+      "raw_title": "SBCメディカルグループ、「SBCスキンクリニック 宇都宮院」を2026年10月2日（金）に開院 - PR TIMES",
+      "summary": "SBCメディカルグループが2026年10月2日に宇都宮院を開院予定。大手チェーンの拠点拡張トレンド。",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HMS1KNEZHNHFUMkxOalBIOFlKMy1uckZBQVVIdzdCS09jb002M0luZWF4X19DSTdsMmlYb3FfMl9GdzM3eGFUdEkyUGpCM3dEdWhpYk9WalJBQXBsZVM5TEY1Q2xZd0l5cEE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HMS1KNEZHNHFUMkxOalBIOFlKMy1uckZBQVVIdzdCS09jb002M0luZWF4X19DSTdsMmlYb3FfMl9GdzM3eGFUdEkyUGpCM3dEdWhpYk9WalJBQXBsZVM5TEY1Q2xZd0l5cEE?oc=5",
+      "source_name": "PR TIMES",
+      "monitor_id": "bm-market-news",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-10T20:01:55+0900",
+      "status": "candidate",
+      "created_at": "2026-12-05T20:01:55+0900"
+    },
     {
       "seed_id": "seed_1832a23c8ddb",
       "trend_term": "美容医療業界の不正競争訴訟",
