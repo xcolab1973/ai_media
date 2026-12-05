@@ -2,8 +2,8 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-05T20:02:00+0900",
-    "record_count": 30,
+    "generated_at": "2026-12-06T01:30:29+0900",
+    "record_count": 28,
     "source_total_in_db": 1823,
     "provenance_breakdown": {
       "evidence": 1180,
@@ -479,42 +479,6 @@
       "valid_until": "2026-12-06T19:07:02+0900",
       "status": "candidate",
       "created_at": "2026-12-01T19:07:02+0900"
-    },
-    {
-      "seed_id": "seed_c44b42941ae0",
-      "trend_term": "美容クリニック閉院急増",
-      "raw_title": "【美容クリニック閉院急増】高須幹弥医師が明かす直美問題と生き残り競争の裏側 - ライブドアニュース",
-      "summary": "美容クリニック業界で閉院が増加。業界関係者による経営環境の実態解説。",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnTnF0QUcwRVp2NXV5MDRhMGYtRkxBeXRSY0F2VjBIV1phaFQ5djgtX25Dbi0zU2ZaU09Jd0FtXzNwU01XZjQ3VnMzc3JMb0N3MzVQVDlHOFZ1M2JTaFlV?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnTnF0QUcwRVp2NXV5MDRhMGYtRkxBeXRSY0F2VjBIV1phaFQ5djgtX25Dbi0zU2ZaU09Jd0FtXzNwU01XZjQ3VnMzc3JMb0N3MzVQVDlHOFZ1M2JTaFlV?oc=5",
-      "source_name": "ライブドアニュース",
-      "monitor_id": "bm-sns-trend",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-05T21:04:28+0900",
-      "status": "candidate",
-      "created_at": "2026-11-30T21:04:28+0900"
-    },
-    {
-      "seed_id": "seed_f597b6c70486",
-      "trend_term": "アジア医療連携拡大",
-      "raw_title": "聖心美容クリニック、モンゴルの美容クリニックと業務提携｜日本への美容医療ツーリズムを支援、中国・韓国に続きアジアでの医療連携を拡大 - 時事ドットコム",
-      "summary": "聖心美容クリニックがモンゴルの美容クリニックと業務提携。日本への美容医療ツーリズム支援、中国・韓国に続きアジアでの医療連携を拡大する動き",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05TkdQWnpyRmhvSVVfWjVMdEVFby01ZkZkbXNJNnRvX2JucDN4STJnWUF0S1pYbDVXY2I4WHZUN0VEQzJ5OVExX1MtdEpKTURka2xpUHhOd2xvOERBQ0UwOG5NTWFqeGNNbGtV?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05TkdQWnpyRmhvSVVfWjVMdEVFby01ZkZkbXNJNnRvX2JucDN4STJnWUF0S1pYbDVXY2I4WHZUN0VEQzJ5OVExX1MtdEpKTURka2xpUHhOd2xvOERBQ0UwOG5NTWFqeGNNbGtV?oc=5",
-      "source_name": "時事ドットコム",
-      "monitor_id": "bm-market-news",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-05T21:04:23+0900",
-      "status": "candidate",
-      "created_at": "2026-11-30T21:04:23+0900"
     },
     {
       "seed_id": "seed_ad546208fd68",
