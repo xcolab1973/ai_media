@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-05T16:39:06+09:00",
- "valid_until": "2026-12-19T16:37:04+09:00",
+ "generated_at": "2026-12-06T06:28:45+09:00",
+ "valid_until": "2026-12-20T06:26:54+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
  "account_id": "default",
  "parent": "hobby",
- "total_count": 47,
+ "total_count": 46,
  "merge": {
   "parent": "hobby",
-  "from_current": 48,
-  "from_new": 2,
-  "expired_pruned": 2,
+  "from_current": 47,
+  "from_new": 1,
+  "expired_pruned": 1,
   "retention_dropped": 1,
   "genres": 6,
   "retention_per_genre": 8
@@ -498,6 +498,36 @@
   },
   {
    "source_category": "news_web",
+   "raw_title": "冬のテントの乾かし方｜霜と結露で濡れた撤収の後始末",
+   "url": "https://eco-outdoors.com/family-camp/winter-tent-drying2026",
+   "summary": "冬のテントは現地で乾きにくく、濡れたまま持ち帰る前提。現地で内側の水滴をふき、帰宅後ベランダで干す（フライ2〜3時間、インナー底3〜4時間が目安）。袋に入れたまま2〜3日置くとカビが出る。（本文確認済）",
+   "signal_type": "trend",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "soft_fact",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "hobby-camping",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "eco-outdoors",
+    "expert_origin": false,
+    "search_query": "キャンプ 年末年始 予約 キャンセル料 雪 撤収 凍結 テント 乾燥 収納 カビ",
+    "freshness": "fresh",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-20T06:26:54+09:00",
+   "validity_days": 14
+  },
+  {
+   "source_category": "news_web",
    "raw_title": "年末年始はコテージ・貸別荘で年越し｜予約はいつから？料金・キャンセル・探し方【2026-27】",
    "url": "https://jibunoutdoor.com/newyear-cottage-stay/",
    "summary": "年末年始のコテージ・貸別荘の予約時期や料金、キャンセルの考え方を扱う記事。テントを張らず冬を越す選択肢という角度。",
@@ -704,36 +734,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-12T06:27:10+09:00",
-   "validity_days": 14
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "秋冬キャンプの結露対策｜テント内が濡れる原因と寝袋を守るインナー・TC素材",
-   "url": "https://poronnocamp.com/autumn-winter-camp-condensation-guide/",
-   "summary": "結露は呼吸・汗・濡れ物・地面の湿気が冷えた幕に触れて起きる。ゼロにするより、インナーを幕に触れさせず寝袋を濡らさないことが重視されている。換気だけでは限界がある。（本文確認済）",
-   "signal_type": "evergreen",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "soft_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "hobby-camping",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "poronnocamp",
-    "expert_origin": false,
-    "search_query": "ソロキャンプ 冬 寒さ対策 寝袋 結露 初心者 つまずき",
-    "freshness": "evergreen",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-08T06:26:38+09:00",
    "validity_days": 14
   },
   {
@@ -1394,36 +1394,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-07T16:37:17+09:00",
-   "validity_days": 5
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "【2026年最新】Steamウィンターセールはいつから？開催日程・買い方とおすすめ神ゲー20選",
-   "url": "https://nantoka-game.com/steam-winter-sale-recommend/",
-   "summary": "Steamウィンターセール2026は日本時間12月18日午前3時頃から2027年1月5日午前3時頃の約18日間。事前のウィッシュリスト登録やバンドル確認、返金条件（購入14日以内かつ2時間未満）の確認を勧める。（本文確認済）",
-   "signal_type": "trend",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "soft_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "hobby-game-info",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "nantoka-game",
-    "expert_origin": false,
-    "search_query": "年末年始 ゲーム セール 積みゲー 買いすぎ 対策 2026",
-    "freshness": "fresh",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-06T06:26:50+09:00",
    "validity_days": 5
   }
  ]

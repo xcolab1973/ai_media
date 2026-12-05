@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:39:06+09:00",
+ "generated_at": "2026-12-06T06:28:45+09:00",
  "valid_until": "2026-12-19T16:37:09+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
@@ -8,14 +8,44 @@
  "total_count": 24,
  "merge": {
   "parent": "mgmt",
-  "from_current": 23,
-  "from_new": 2,
+  "from_current": 24,
+  "from_new": 1,
   "expired_pruned": 0,
   "retention_dropped": 1,
   "genres": 3,
   "retention_per_genre": 8
  },
  "candidates": [
+  {
+   "source_category": "news_web",
+   "raw_title": "年末の資金繰り対策｜2026年の年末年始の日程と、12月に重なる支払いへの備え",
+   "url": "https://shikinflow.jp/nenmatsu-shikinguri/",
+   "summary": "12月は賞与や年末の支払いが重なり、年始の休みで入金も遅れやすい。年末年始の日程を踏まえた資金繰りの見直しを扱う解説記事。",
+   "signal_type": "evergreen",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "soft_fact",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "mgmt-finance",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "shikinflow",
+    "expert_origin": false,
+    "search_query": "年末 資金繰り 中小企業 賞与",
+    "freshness": "evergreen",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-13T06:27:04+09:00",
+   "validity_days": 7
+  },
   {
    "source_category": "news_web",
    "raw_title": "令和9年度税制改正大綱の見どころと、今年の年末調整のポイント",
@@ -224,36 +254,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-08T06:28:01+09:00",
-   "validity_days": 7
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "小規模企業共済の現金納付が2026年末で終了予定｜年末の節税手続を税理士が解説",
-   "url": "https://ichinose.info/columns/536/",
-   "summary": "機構が2026年9月10日に約款改正予定を公表。2027年1月1日から掛金納付は原則口座振替に統一予定（新規加入・増額時の現金納付も終了予定）。確定でなく予定。年内控除には12月の引落しが前提で、手続は12月初旬までが目安。（本文確認済）",
-   "signal_type": "trend",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "hard_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "mgmt-finance",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "ichinose.info（税理士）",
-    "expert_origin": true,
-    "search_query": "年末 資金繰り 決算前 賞与 納税資金 中小企業 借入 期限 2026",
-    "freshness": "fresh",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-07T06:27:18+09:00",
    "validity_days": 7
   },
   {
