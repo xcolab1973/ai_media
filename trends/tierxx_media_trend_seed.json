@@ -2,16 +2,52 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-05T01:19:07+0900",
-    "record_count": 26,
-    "source_total_in_db": 1819,
+    "generated_at": "2026-12-05T12:00:08+0900",
+    "record_count": 28,
+    "source_total_in_db": 1821,
     "provenance_breakdown": {
-      "evidence": 1176,
+      "evidence": 1178,
       "pain_seed": 643
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_1832a23c8ddb",
+      "trend_term": "美容医療業界の不正競争訴訟",
+      "raw_title": "美容医療業界で元社員を装った匿名投稿、競合企業側に損害賠償判決 SNSやFAXで信用毀損 質の向上とは無縁の健全ではない競争、許されない同様の事態の繰り返し (1/1) - 女性セブンプラス",
+      "summary": "美容医療業界で元社員を装った匿名投稿により信用毀損が行われ、競合企業が損害賠償判決を獲得。SNS・FAXでの不正行為が問題化",
+      "source_url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE9rSU9WMGJsY0dzVi1DRW5BZVJIbkR3M21NT3Q5NV9ESkQtSlVmX296Q2huTjA5eDZa?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE9rSU9WMGJsY0dzVi1DRW5BZVJIbkR3M21NT3Q5NV9ESkQtSlVmX296Q2huTjA5eDZa?oc=5",
+      "source_name": "女性セブンプラス",
+      "monitor_id": "bm-sns-trend",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-10T12:00:08+0900",
+      "status": "candidate",
+      "created_at": "2026-12-05T12:00:08+0900"
+    },
+    {
+      "seed_id": "seed_5fa6203d1ce4",
+      "trend_term": "解剖学基盤の再生美容",
+      "raw_title": "【美の総合クリニック】自由が丘クリニック、国内外の専門医を集結させ「再生美容国際フォーラム」を開催――解剖学に基づいた次世代の美容医療を提唱 - 繊研新聞",
+      "summary": "自由が丘クリニックが国内外の専門医を集結させ「再生美容国際フォーラム」を開催。解剖学に基づいた次世代の美容医療を提唱する動き。",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ2NnR3ZJckUtc2lPYUR3Z0ZKdG42OWRIcjU3eEpOd0FOcVJPd0YwQ1Z4cnlaT0J4Z3FNRi1HaHMwYW12b3FDSjUzMVlqMVZwZWxySmJaYmEtb3JjdXdodklhTXl3MzVLZVdnWmlXc3pkNTFmZXgwVXpEcHJCOVVVb2xDUGplN1g4QmlRS0RHM0l2SHlCX2FSMnVSNGJmVHkzQ2VZeVpmVWNWRk1NcXc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ2NnR3ZJckUtc2lPYUR3Z0ZKdG42OWRIcjU3eEpOd0FOcVJPd0YwQ1Z4cnlaT0J4Z3FNRi1HaHMwYW12b3FDSjUzMVlqMVZwZWxySmJaYmEtb3JjdXdodklhTXl3MzVLZVdnWmlXc3pkNTFmZXgwVXpEcHJCOVVVb2xDUGplN1g4QmlRS0RHM0l2SHlCX2FSMnVSNGJmVHkzQ2VZeVpmVWNWRk1NcXc?oc=5",
+      "source_name": "繊研新聞",
+      "monitor_id": "bm-regen-news",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-10T11:59:59+0900",
+      "status": "candidate",
+      "created_at": "2026-12-05T11:59:59+0900"
+    },
     {
       "seed_id": "seed_2439d3dbf6ee",
       "trend_term": "アジア医療連携・美容ツーリズム",
