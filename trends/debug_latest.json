@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:37:00+09:00",
+  "generated_at": "2026-12-06T05:57:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,41 +7,41 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 122,
+  "raw_pool_total": 132,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 30,
+      "yahoo_realtime": 40,
       "x_realtime": 10
     },
     "neg_excluded": 7,
-    "dedup_excluded": 10,
-    "passed_total": 105,
+    "dedup_excluded": 12,
+    "passed_total": 113,
     "b2b_category_counts": {
-      "yahoo_realtime": 24,
+      "yahoo_realtime": 34,
       "google_trends": 10,
-      "news_web": 23,
-      "x_realtime": 9,
-      "yahoo_news_ranking": 4
+      "x_realtime": 7,
+      "news_web": 16,
+      "yahoo_news_ranking": 3
     }
   },
   "note_category_counts": {
-    "social_reaction": 24,
-    "personal_story": 3,
+    "social_reaction": 28,
+    "personal_story": 4,
     "opinion": 10,
+    "medical_science": 5,
     "policy": 3,
-    "medical_science": 3,
-    "hard_fact": 27
+    "hard_fact": 20
   },
   "b2b_topic_category_counts": {
     "policy": 4,
-    "social_reaction": 24,
+    "social_reaction": 28,
     "opinion": 10,
-    "hard_fact": 27,
-    "personal_story": 3,
-    "medical_science": 2
+    "medical_science": 4,
+    "hard_fact": 20,
+    "personal_story": 4
   },
   "b2b_top10": [
     {
@@ -51,55 +51,55 @@
       "topic_category": "policy"
     },
     {
+      "title": "蟹目当てでしゃぶ葉の食べ放題を注文、開始30分も経たないうちに蟹がなくなり、「在",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "薬学部の1番グロイのは国試受からなかったら お薬にちょっと詳しい一般人になる事→",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "プレミアリーグ 試合",
+      "title": "雨雲レーダー",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "低所得者給付金",
+      "title": "ダルトン・ラッシング",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "JFA SCOグループとの契約を終了",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_sports",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "109シネマズ川崎",
+      "title": "アルクマール 対 psv",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ケンタッキー 予約",
+      "title": "松本人志",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "クリスタルパレス",
+      "title": "デジタル庁",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "aston villa vs palace",
+      "title": "雨",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "小島夢貴水泳",
+      "title": "武井壮",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,16 +107,34 @@
   ],
   "note_top10": [
     {
+      "title": "蟹目当てでしゃぶ葉の食べ放題を注文、開始30分も経たないうちに蟹がなくなり、「在",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "薬学部の1番グロイのは国試受からなかったら お薬にちょっと詳しい一般人になる事→",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "小学生時代、クラスで被災地に古くなった服や玩具を寄贈しようとしたら、担任が「お前",
+      "title": "個人経営の小料理屋で7名の忘年会、会計で持ってきた伝票が何度計算してみても金額が",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ドイツのホテルでの宿泊時、チップと感謝の言葉を記したメモに絵を描いて置いていたら",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ファンタジー世界の幻惑魔法にかけられゴブリンと誤認して村民を虐殺した女騎士を描い",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     },
     {
       "title": "やばい、台湾で普通のマッサージ店だと思って入ったら皆めっちゃおっぱい出てる→実際",
@@ -125,46 +143,28 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "個人経営の小料理屋で7名の忘年会、会計で持ってきた伝票が何度計算してみても金額が",
+      "title": "遠征組のみなさん、新潟ではこれを『晴れ』と呼びます「しかも雲があまり黒くないので",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ドイツのホテルでの宿泊時、チップと感謝の言葉を記したメモに絵を描いて置いていたら",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "昔、Мステの観覧に行ったとき「キャー！」の練習をさせられ「今まで来た人の中で1番",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「油断しました...一気に来られました」マグロの切り身に対する飼い猫のフェイント",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「非流行語大賞」なるものがごく一部で開催されているが、最も共感を得られなかった言",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "戦後日本の最大の失敗は、地方都市をきちんと作らなかったことじゃないだろうか。東京",
+      "title": "イギリスの定番おやつ「レモンカード」をつくろう！【国産レモンの旬は冬！】 | d",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "プレミアリーグ 試合",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "2026年、買ってよかったもの - I AM A DOG",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "今年、みんながブクマしたレシピはこれだ！　2026年『メシ通』年間ランキングTO",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
     }
   ]
 }
