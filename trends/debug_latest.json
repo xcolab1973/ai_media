@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:47:00+09:00",
+  "generated_at": "2026-12-06T01:37:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,36 +16,36 @@
       "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 12,
-    "dedup_excluded": 8,
-    "passed_total": 102,
+    "neg_excluded": 7,
+    "dedup_excluded": 10,
+    "passed_total": 105,
     "b2b_category_counts": {
-      "yahoo_realtime": 22,
+      "yahoo_realtime": 24,
       "google_trends": 10,
+      "news_web": 23,
       "x_realtime": 9,
-      "news_web": 22,
-      "yahoo_news_ranking": 7
+      "yahoo_news_ranking": 4
     }
   },
   "note_category_counts": {
-    "social_reaction": 20,
-    "personal_story": 2,
+    "social_reaction": 24,
+    "personal_story": 3,
     "opinion": 10,
-    "policy": 4,
-    "medical_science": 2,
-    "hard_fact": 32
+    "policy": 3,
+    "medical_science": 3,
+    "hard_fact": 27
   },
   "b2b_topic_category_counts": {
     "policy": 4,
-    "social_reaction": 20,
+    "social_reaction": 24,
     "opinion": 10,
-    "personal_story": 2,
-    "hard_fact": 32,
+    "hard_fact": 27,
+    "personal_story": 3,
     "medical_science": 2
   },
   "b2b_top10": [
     {
-      "title": "企業のサイバー対応業務、労基法の例外に　残業の上限超え容認へ指針 - 日本経済新",
+      "title": "企業のサイバー対応業務、残業上限規制の例外に　政府が指針検討 - 日本経済新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "policy"
@@ -57,49 +57,49 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "内見で良い家を見つけたので口頭で契約をお願い、今週の土曜日に手付金を払って書面で",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "日本 対 ブラジル",
+      "title": "プレミアリーグ 試合",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "怒りを利用したバズ『レイジベイト』、早くいい感じの和訳を広めないとXが釣り堀扱い",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "岡村隆史 子供",
+      "title": "低所得者給付金",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "コナン",
+      "title": "JFA SCOグループとの契約を終了",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_sports",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "109シネマズ川崎",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "松本 対 高知",
+      "title": "ケンタッキー 予約",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "persijap vs arema fc",
+      "title": "クリスタルパレス",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "関大臣",
+      "title": "aston villa vs palace",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "小島夢貴水泳",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -113,37 +113,43 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "内見で良い家を見つけたので口頭で契約をお願い、今週の土曜日に手付金を払って書面で",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "怒りを利用したバズ『レイジベイト』、早くいい感じの和訳を広めないとXが釣り堀扱い",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "子どもを産んでからいっしょに家に帰ってきたら、猫が明らかにびっくりしている「うち",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "読み終えた瞬間に「生涯これを超える作品にはもう出会えないかもしれない」と思った本",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
       "title": "小学生時代、クラスで被災地に古くなった服や玩具を寄贈しようとしたら、担任が「お前",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "200Vの電気工事中にブレーカーを上げられ、ケーブルカッターが成仏…→あまりにも",
+      "title": "やばい、台湾で普通のマッサージ店だと思って入ったら皆めっちゃおっぱい出てる→実際",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "個人経営の小料理屋で7名の忘年会、会計で持ってきた伝票が何度計算してみても金額が",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ドイツのホテルでの宿泊時、チップと感謝の言葉を記したメモに絵を描いて置いていたら",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "昔、Мステの観覧に行ったとき「キャー！」の練習をさせられ「今まで来た人の中で1番",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「油断しました...一気に来られました」マグロの切り身に対する飼い猫のフェイント",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「非流行語大賞」なるものがごく一部で開催されているが、最も共感を得られなかった言",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
@@ -155,13 +161,7 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "会社が9:00の始業、子育てを理由にフレックスで8:30出社の女性事務員が9:0",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "日本 対 ブラジル",
+      "title": "プレミアリーグ 試合",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
