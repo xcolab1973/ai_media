@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-06T01:30:29+0900",
+    "generated_at": "2026-12-06T11:37:24+0900",
     "record_count": 28,
-    "source_total_in_db": 1823,
+    "source_total_in_db": 1824,
     "provenance_breakdown": {
-      "evidence": 1180,
+      "evidence": 1181,
       "pain_seed": 643
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_3fbc74a2fc97",
+      "trend_term": "多様な多汗症治療選択肢",
+      "raw_title": "薬物療法からボトックス注射、手術、ミラドライまで。 患者さんひとり一人に合わせた治療法【大阪市中央区 ソワカ乳腺・形成外科クリニック大阪】 - メディカルドック",
+      "summary": "形成外科クリニックが薬物療法・ボトックス注射・手術・ミラドライなど複数の多汗症治療法を患者個別対応で提供している事例",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xc2xudUpZVlVxcm9DWGdQTTN2RzFzTGd6ZXJtM244MnVCaXB3WEp4cjlUME1WSUhjRy1HbElkT0R5UE53c3BWTXdrakhnblE0NDgwd0F6WjdwN2NUOXduNV9jYw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xc2xudUpZVlVxcm9DWGdQTTN2RzFzTGd6ZXJtM244MnVCaXB3WEp4cjlUME1WSUhjRy1HbElkT0R5UE53c3BWTXdrakhnblE0NDgwd0F6WjdwN2NUOXduNV9jYw?oc=5",
+      "source_name": "メディカルドック",
+      "monitor_id": "bm-injection-trend",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "soft_fact",
+      "freshness": "evergreen",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-20T11:37:09+0900",
+      "status": "candidate",
+      "created_at": "2026-12-06T11:37:09+0900"
+    },
     {
       "seed_id": "seed_784f154e4c1d",
       "trend_term": "新規開院情報",
@@ -461,24 +479,6 @@
       "valid_until": "2026-12-15T19:07:24+0900",
       "status": "candidate",
       "created_at": "2026-12-01T19:07:24+0900"
-    },
-    {
-      "seed_id": "seed_be3c0544c395",
-      "trend_term": "韓国美容医療の中国展開",
-      "raw_title": "韓国の美容医療、中国市場開拓に期待 規制や競争が壁 - Chosunbiz",
-      "summary": "韓国の美容医療産業が中国市場開拓を進める中で、規制環境と競争環境が課題として存在する状況",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOFpsUTZNS1BrdVNVRTAxbWxOY0JhUDdIa2hTRm1USHh4YjV6SGtRSjE3OERvbENlMUc4ZFJ3ZnFKb3BOTEVQZFVzWWJmRjJqVlZJelRMWnJCZU9qYTlCdTNsUmVRZjBaLTJyeWxRck9IQTllSjVBdkU3T01iWUdTTw?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOFpsUTZNS1BrdVNVRTAxbWxOY0JhUDdIa2hTRm1USHh4YjV6SGtRSjE3OERvbENlMUc4ZFJ3ZnFKb3BOTEVQZFVzWWJmRjJqVlZJelRMWnJCZU9qYTlCdTNsUmVRZjBaLTJyeWxRck9IQTllSjVBdkU3T01iWUdTTw?oc=5",
-      "source_name": "Chosunbiz",
-      "monitor_id": "bm-injection-trend",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-06T19:07:02+0900",
-      "status": "candidate",
-      "created_at": "2026-12-01T19:07:02+0900"
     },
     {
       "seed_id": "seed_ad546208fd68",
