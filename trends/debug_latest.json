@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:28:00+09:00",
+  "generated_at": "2026-12-07T01:37:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,99 +7,98 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 122,
+  "raw_pool_total": 132,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 30,
+      "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 8,
-    "dedup_excluded": 9,
-    "passed_total": 105,
+    "neg_excluded": 9,
+    "dedup_excluded": 12,
+    "passed_total": 111,
     "b2b_category_counts": {
-      "yahoo_realtime": 25,
+      "yahoo_realtime": 37,
       "google_trends": 10,
-      "x_realtime": 9,
-      "yahoo_news_ranking": 8,
-      "news_web": 18
+      "news_web": 17,
+      "x_realtime": 5,
+      "yahoo_news_ranking": 1
     }
   },
   "note_category_counts": {
-    "social_reaction": 24,
-    "personal_story": 4,
+    "social_reaction": 31,
+    "personal_story": 6,
     "opinion": 10,
-    "medical_science": 3,
-    "policy": 5,
-    "hard_fact": 24
+    "hard_fact": 20,
+    "policy": 2,
+    "medical_science": 1
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 24,
+    "social_reaction": 31,
+    "personal_story": 6,
+    "hard_fact": 21,
     "opinion": 10,
-    "personal_story": 4,
-    "hard_fact": 24,
-    "policy": 6,
-    "medical_science": 2
+    "policy": 2
   },
   "b2b_top10": [
     {
-      "title": "息子の幼稚園で描いた絵がルーヴル美術館に展示されるという通知が来て、グッズ販売を",
+      "title": "「毎日更新の圧倒的コンテンツ量」「炎上しそうな話題」「1コンテンツ長くても2分か",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "前橋 クマが地下水路から逃げ出す 周辺で相次ぎ2人襲われけが | NHKニュース",
+      "title": "小学生の「INMU KING」問題とインターネットの悪ノリ文化｜たろちん",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "宇野昌磨",
+      "title": "「日本酒の出汁割りは作り手への冒涜？」日清『飲むどん兵衛』のバズを機に、反対派の",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "日本円の実力は世界最下位 64カ国中64位の衝撃的な現実 | Forbes JA",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "中学生のときに廊下で友達と喋ってたら近づいてきた小学校の同じだったやつに太ももを",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "トッテナム 対 アーセナル",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "小泉進次郎",
+      "title": "中村敬斗",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "前田健太",
+      "title": "仮面ライダー",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "豊臣兄弟 最終回",
+      "title": "spurs vs arsenal",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "伊藤智洋",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "松本山雅fc",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "美川憲一",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ヤーレンズ",
+      "title": "進撃の巨人3",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,61 +106,61 @@
   ],
   "note_top10": [
     {
-      "title": "息子の幼稚園で描いた絵がルーヴル美術館に展示されるという通知が来て、グッズ販売を",
+      "title": "「毎日更新の圧倒的コンテンツ量」「炎上しそうな話題」「1コンテンツ長くても2分か",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "前橋 クマが地下水路から逃げ出す 周辺で相次ぎ2人襲われけが | NHKニュース",
+      "title": "小学生の「INMU KING」問題とインターネットの悪ノリ文化｜たろちん",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「ADHDの夫はとにかく家の電気を消さない」夫は自ら各所の電気を感知式に変え、脱",
+      "title": "「日本酒の出汁割りは作り手への冒涜？」日清『飲むどん兵衛』のバズを機に、反対派の",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "中学生のときに廊下で友達と喋ってたら近づいてきた小学校の同じだったやつに太ももを",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "亡き父から引き継いだ昭和の純喫茶のココアの作り方で、子供たちはもちろん、調整ココ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「法令整備項目だったの！？」旅館などにある例のスペースこと広縁だが、実は法律で義",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "面接で「結構お歳を召されてますが、そのお歳まで働きたいと思いますか？私はあなたの",
+      "title": "「17年勤めた会社を辞めた」という人の労働環境の悲惨さに注目→同じ境遇の体験談が",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "personal_story"
     },
     {
-      "title": "「床暖房は初めての経験だろうけど、何しとんねん」猫がさっそく床暖房の使い方をマス",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "宇野昌磨",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "印動物園から「人食い」トラ逃走 捕獲作戦に狙撃手やドローン投入",
+      "title": "家事代行ベアーズで顧客・従業員含めて18万人超の個人情報漏洩、氏名・口座情報に加",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "足を引きずるような変な歩き方をする犬を無理やり歩かせている飼い主がいて「なんだ…",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "行きつけのインドカレー屋で同じくらいの歳のインド人店員と仲良くなってLINEを交",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「セックスしないと出られない部屋が消防法違反で行政指導食らってた」どう考えても基",
+      "title": "牛タンが牛1頭から1本しか取れないのに食べやすいのは、日本人しか消費しないから？",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「えっ赤福ってこんな時間からやってるんですか」朝6時に営業していて驚き…だが実は",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
