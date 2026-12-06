@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T05:57:00+09:00",
+  "generated_at": "2026-12-06T11:44:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,90 +16,90 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 7,
-    "dedup_excluded": 12,
-    "passed_total": 113,
+    "neg_excluded": 6,
+    "dedup_excluded": 10,
+    "passed_total": 116,
     "b2b_category_counts": {
       "yahoo_realtime": 34,
       "google_trends": 10,
-      "x_realtime": 7,
-      "news_web": 16,
+      "x_realtime": 8,
+      "news_web": 15,
       "yahoo_news_ranking": 3
     }
   },
   "note_category_counts": {
-    "social_reaction": 28,
-    "personal_story": 4,
-    "opinion": 10,
+    "social_reaction": 33,
+    "personal_story": 3,
+    "opinion": 9,
     "medical_science": 5,
-    "policy": 3,
-    "hard_fact": 20
+    "hard_fact": 16,
+    "policy": 4
   },
   "b2b_topic_category_counts": {
+    "social_reaction": 33,
+    "opinion": 9,
+    "hard_fact": 19,
+    "medical_science": 3,
     "policy": 4,
-    "social_reaction": 28,
-    "opinion": 10,
-    "medical_science": 4,
-    "hard_fact": 20,
-    "personal_story": 4
+    "personal_story": 2
   },
   "b2b_top10": [
     {
-      "title": "企業のサイバー対応業務、残業上限規制の例外に　政府が指針検討 - 日本経済新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "蟹目当てでしゃぶ葉の食べ放題を注文、開始30分も経たないうちに蟹がなくなり、「在",
+      "title": "前橋 クマが地下水路から逃げ出す 周辺で相次ぎ2人襲われけが | NHKニュース",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "薬学部の1番グロイのは国試受からなかったら お薬にちょっと詳しい一般人になる事→",
+      "title": "入学金「二重払い」問題 負担軽減策とった大学は2割余 | NHKニュース",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "雨雲レーダー",
+      "title": "親が美容に興味がないと辛い…安いシャンプーとドライヤーで、ボサボサの髪を綺麗だと",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "相続",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ダルトン・ラッシング",
+      "title": "エフエヌエス 歌謡 祭 第 2 夜",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "アルクマール 対 psv",
+      "title": "ラーメン屋の開店前、待合室にお客様を順番に案内したら、後から来た客から「駐車場に",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "パンサー向井",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "松本人志",
+      "title": "和歌山 地震",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "大阪桐蔭",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "デジタル庁",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "雨",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "武井壮",
+      "title": "高島宗一郎",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,63 +107,63 @@
   ],
   "note_top10": [
     {
-      "title": "蟹目当てでしゃぶ葉の食べ放題を注文、開始30分も経たないうちに蟹がなくなり、「在",
+      "title": "前橋 クマが地下水路から逃げ出す 周辺で相次ぎ2人襲われけが | NHKニュース",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "薬学部の1番グロイのは国試受からなかったら お薬にちょっと詳しい一般人になる事→",
+      "title": "入学金「二重払い」問題 負担軽減策とった大学は2割余 | NHKニュース",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "個人経営の小料理屋で7名の忘年会、会計で持ってきた伝票が何度計算してみても金額が",
+      "title": "親が美容に興味がないと辛い…安いシャンプーとドライヤーで、ボサボサの髪を綺麗だと",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ドイツのホテルでの宿泊時、チップと感謝の言葉を記したメモに絵を描いて置いていたら",
+      "title": "ラーメン屋の開店前、待合室にお客様を順番に案内したら、後から来た客から「駐車場に",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ファンタジー世界の幻惑魔法にかけられゴブリンと誤認して村民を虐殺した女騎士を描い",
+      "title": "私には、ロピアの才能がなかった｜かぜよみるいと",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "台湾の料理は「確かに美味いんだけど全部味が薄く感じるんだよな」と感じて日本人の塩",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "やばい、台湾で普通のマッサージ店だと思って入ったら皆めっちゃおっぱい出てる→実際",
+      "title": "「気が利かない奴が増えた」駅の券売機で降車駅を選んでお金を入れる段階で止めてしま",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "遠征組のみなさん、新潟ではこれを『晴れ』と呼びます「しかも雲があまり黒くないので",
+      "title": "ネットでは“チー牛”なんて悪口に使われているチーズ牛丼を人生で初めて食べてきたけ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "イギリスの定番おやつ「レモンカード」をつくろう！【国産レモンの旬は冬！】 | d",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "カフェドクリエの倍パスタ舐めてたww伝わるだろうかこの量…深い皿にﾊﾟﾝｯｯｯｯ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "2026年、買ってよかったもの - I AM A DOG",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "今年、みんながブクマしたレシピはこれだ！　2026年『メシ通』年間ランキングTO",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "洗面所が臭いから上を見ると、シーリングライトに「人尿」と思われるものが溜まってい",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
