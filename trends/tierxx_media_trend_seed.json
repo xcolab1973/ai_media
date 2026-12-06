@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-06T19:44:05+0900",
-    "record_count": 31,
-    "source_total_in_db": 1827,
+    "generated_at": "2026-12-07T01:32:05+0900",
+    "record_count": 32,
+    "source_total_in_db": 1828,
     "provenance_breakdown": {
       "evidence": 1184,
-      "pain_seed": 643
+      "pain_seed": 644
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_c0f15edae0fa",
+      "trend_term": "40代の老化実感率調査",
+      "raw_title": "【70％が40代までに「老化」を実感】最も気になる変化は「肌や見た目」51％、改善したいことでも54％で最多 - PR TIMES",
+      "summary": "70%が40代までに老化を実感。最も気になる変化は肌や見た目が51%、改善希望でも54%が最多。年代別の美容悩みの実態データ。",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDY1dkTTViS0lpWjkzRlZIV1hBelNicFZqY2RpMVBfY2QxTEhPaHBvZFZJMTB5SWpFNjZ0S1ZOaTJpZllyY1d4b29EeEZISHYyOFhEczhqT2Q2YWUteDJSMWh3ekFCNDVqLUE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDY1dkTTViS0lpWjkzRlZIV1hBelNicFZqY2RpMVBfY2QxTEhPaHBvZFZJMTB5SWpFNjZ0S1ZOaTJpZllyY1d4b29EeEZISHYyOFhEczhqT2Q2YWUteDJSMWh3ekFCNDVqLUE?oc=5",
+      "source_name": "PR TIMES",
+      "monitor_id": "bm-regen-news",
+      "provenance_kind": "pain_seed",
+      "claim_type_hint": "soft_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-12T01:31:27+0900",
+      "status": "candidate",
+      "created_at": "2026-12-07T01:31:27+0900"
+    },
     {
       "seed_id": "seed_72c8cb47d8f6",
       "trend_term": "3D肌診断機器の導入",
