@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:44:00+09:00",
+  "generated_at": "2026-12-06T18:28:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,43 +7,49 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 6,
-    "dedup_excluded": 10,
-    "passed_total": 116,
+    "neg_excluded": 8,
+    "dedup_excluded": 9,
+    "passed_total": 105,
     "b2b_category_counts": {
-      "yahoo_realtime": 34,
+      "yahoo_realtime": 25,
       "google_trends": 10,
-      "x_realtime": 8,
-      "news_web": 15,
-      "yahoo_news_ranking": 3
+      "x_realtime": 9,
+      "yahoo_news_ranking": 8,
+      "news_web": 18
     }
   },
   "note_category_counts": {
-    "social_reaction": 33,
-    "personal_story": 3,
-    "opinion": 9,
-    "medical_science": 5,
-    "hard_fact": 16,
-    "policy": 4
+    "social_reaction": 24,
+    "personal_story": 4,
+    "opinion": 10,
+    "medical_science": 3,
+    "policy": 5,
+    "hard_fact": 24
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 33,
-    "opinion": 9,
-    "hard_fact": 19,
-    "medical_science": 3,
-    "policy": 4,
-    "personal_story": 2
+    "social_reaction": 24,
+    "opinion": 10,
+    "personal_story": 4,
+    "hard_fact": 24,
+    "policy": 6,
+    "medical_science": 2
   },
   "b2b_top10": [
+    {
+      "title": "息子の幼稚園で描いた絵がルーヴル美術館に展示されるという通知が来て、グッズ販売を",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
     {
       "title": "前橋 クマが地下水路から逃げ出す 周辺で相次ぎ2人襲われけが | NHKニュース",
       "source_category": "yahoo_realtime",
@@ -51,55 +57,49 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "入学金「二重払い」問題 負担軽減策とった大学は2割余 | NHKニュース",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "親が美容に興味がないと辛い…安いシャンプーとドライヤーで、ボサボサの髪を綺麗だと",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "相続",
+      "title": "宇野昌磨",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "エフエヌエス 歌謡 祭 第 2 夜",
+      "title": "小泉進次郎",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ラーメン屋の開店前、待合室にお客様を順番に案内したら、後から来た客から「駐車場に",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "パンサー向井",
+      "title": "前田健太",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "和歌山 地震",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "大阪桐蔭",
+      "title": "豊臣兄弟 最終回",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "高島宗一郎",
+      "title": "伊藤智洋",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "松本山雅fc",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "美川憲一",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ヤーレンズ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,61 +107,61 @@
   ],
   "note_top10": [
     {
+      "title": "息子の幼稚園で描いた絵がルーヴル美術館に展示されるという通知が来て、グッズ販売を",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "前橋 クマが地下水路から逃げ出す 周辺で相次ぎ2人襲われけが | NHKニュース",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "入学金「二重払い」問題 負担軽減策とった大学は2割余 | NHKニュース",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "親が美容に興味がないと辛い…安いシャンプーとドライヤーで、ボサボサの髪を綺麗だと",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ラーメン屋の開店前、待合室にお客様を順番に案内したら、後から来た客から「駐車場に",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "私には、ロピアの才能がなかった｜かぜよみるいと",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "台湾の料理は「確かに美味いんだけど全部味が薄く感じるんだよな」と感じて日本人の塩",
+      "title": "「ADHDの夫はとにかく家の電気を消さない」夫は自ら各所の電気を感知式に変え、脱",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「気が利かない奴が増えた」駅の券売機で降車駅を選んでお金を入れる段階で止めてしま",
+      "title": "「法令整備項目だったの！？」旅館などにある例のスペースこと広縁だが、実は法律で義",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ネットでは“チー牛”なんて悪口に使われているチーズ牛丼を人生で初めて食べてきたけ",
+      "title": "面接で「結構お歳を召されてますが、そのお歳まで働きたいと思いますか？私はあなたの",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "「床暖房は初めての経験だろうけど、何しとんねん」猫がさっそく床暖房の使い方をマス",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "カフェドクリエの倍パスタ舐めてたww伝わるだろうかこの量…深い皿にﾊﾟﾝｯｯｯｯ",
+      "title": "宇野昌磨",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "印動物園から「人食い」トラ逃走 捕獲作戦に狙撃手やドローン投入",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "足を引きずるような変な歩き方をする犬を無理やり歩かせている飼い主がいて「なんだ…",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "洗面所が臭いから上を見ると、シーリングライトに「人尿」と思われるものが溜まってい",
+      "title": "「セックスしないと出られない部屋が消防法違反で行政指導食らってた」どう考えても基",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
