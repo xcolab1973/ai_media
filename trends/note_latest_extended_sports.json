@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T06:28:45+09:00",
+ "generated_at": "2026-12-06T16:39:12+09:00",
  "valid_until": "2026-12-18T06:27:58+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
@@ -258,6 +258,36 @@
   },
   {
    "source_category": "news_web",
+   "raw_title": "ブンデスリーガ2026-2027はどこで見れる？サブスク比較・ネット配信・テレビ中継・視聴方法",
+   "url": "https://www.dazn.com/ja-JP/news/%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC/bundesliga-2026-2027-how-to-watch-in-japan/8fawqfumawr418ugipi2toghh",
+   "summary": "全306試合のライブ視聴はDAZN系のみ。DAZN Standard月額4,200円、DMM×DAZNホーダイ月額3,480円等。ABEMAは毎節一部を無料中継、地上波・BS・CSの定期中継なし。料金は変動あり。（本文確認済）",
+   "signal_type": "trend",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "soft_fact",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "sports-watch",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "DAZN",
+    "expert_origin": false,
+    "search_query": "スポーツ観戦 DAZN 2027 配信 見逃し 視聴方法 変更 料金",
+    "freshness": "fresh",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-11T16:38:36+09:00",
+   "validity_days": 5
+  },
+  {
+   "source_category": "news_web",
    "raw_title": "男子ラグビーワールドカップ2027のチケット購入について",
    "url": "https://www.rugbyworldcup.com/2027/ja/news/1038217/purchasing-tickets-for-mens-rugby-world-cup-2027",
    "summary": "大会公式のチケット購入案内。ページ本文では販売日程の詳細は確認できず、詳細は公式チケットサイトへの案内のみ。",
@@ -464,36 +494,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-09T06:27:58+09:00",
-   "validity_days": 5
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "【12月12日・13日】ラグビー リーグワン2026-27 開幕戦の視聴方法！配信サービス、テレビ放送を解説",
-   "url": "https://spocale.com/blog/leagueone_2026-27_opening/",
-   "summary": "リーグワン2026-27は12月12日開幕。DAZNや J SPORTSオンデマンドで全6試合を配信し、一部は地上波・ローカル局でも生中継。開幕戦はJ SPORTS IDの無料登録で視聴可と本文にある。（本文確認済）",
-   "signal_type": "trend",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "soft_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "sports-watch",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "spocale",
-    "expert_origin": false,
-    "search_query": "スポーツ 観戦 配信 見逃し 2026年12月 どこで見れる 年末年始 DAZN 地上波",
-    "freshness": "fresh",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-07T16:38:38+09:00",
    "validity_days": 5
   }
  ]
