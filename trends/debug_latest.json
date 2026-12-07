@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:52:00+09:00",
+  "generated_at": "2026-12-07T19:31:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,44 +16,44 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 16,
-    "dedup_excluded": 7,
-    "passed_total": 109,
+    "neg_excluded": 13,
+    "dedup_excluded": 9,
+    "passed_total": 110,
     "b2b_category_counts": {
       "yahoo_realtime": 33,
-      "x_realtime": 8,
-      "yahoo_news_ranking": 7,
-      "google_trends": 10,
-      "news_web": 12
+      "google_trends": 9,
+      "x_realtime": 7,
+      "yahoo_news_ranking": 4,
+      "news_web": 17
     }
   },
   "note_category_counts": {
-    "social_reaction": 32,
-    "personal_story": 3,
+    "social_reaction": 29,
+    "medical_science": 7,
+    "personal_story": 1,
     "opinion": 9,
-    "hard_fact": 21,
-    "medical_science": 3,
-    "policy": 2
+    "hard_fact": 20,
+    "policy": 4
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 32,
+    "medical_science": 5,
+    "social_reaction": 29,
     "hard_fact": 21,
     "opinion": 9,
-    "medical_science": 2,
-    "personal_story": 3,
-    "policy": 3
+    "policy": 5,
+    "personal_story": 1
   },
   "b2b_top10": [
     {
-      "title": "裁判Plus　司法のリアル：「両親と血縁のない子」はなぜ生まれたか　父が守りたか",
+      "title": "オシャレなカフェにある妙に低いローテーブルを使っての食事方法の正解がわからずオシ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "medical_science"
     },
     {
-      "title": "妻から「ピングーにならないようにね」と注意を受けた上でこんなモンだろうと鍋に投入",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "リファのエールブラシで寝癖がとかすだけで直った！3,000円台でコスパ◎ - ソ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
@@ -63,107 +63,107 @@
       "topic_category": "hard_fact"
     },
     {
-      "title": "私鉄駅員への暴力減 対策効果か",
-      "source_category": "yahoo_news_ranking",
-      "raw_source_key": "yahoo_news_business",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "小学生の「INMU KING」問題とインターネットの悪ノリ文化｜たろちん",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "日本円の実力は世界最下位 64カ国中64位の衝撃的な現実 | Forbes JA",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "レストランで大山鶏を「だいせんどり」と読んだら「鳥取出身だからそんな風に読んじゃ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "楽天会員情報",
+      "title": "麻生コンクリート",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "鹿児島市",
+      "title": "安藤優子",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "「高校生というだけで、なんで同じ仕事をしている成人より低い時給で働かなきゃいけな",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "title": "衆議院",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "大谷亮平",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "上野博文",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ライアンレイノルズ",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ダニエル・ラドクリフ",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ],
   "note_top10": [
     {
-      "title": "妻から「ピングーにならないようにね」と注意を受けた上でこんなモンだろうと鍋に投入",
+      "title": "リファのエールブラシで寝癖がとかすだけで直った！3,000円台でコスパ◎ - ソ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "オシャレなカフェにある妙に低いローテーブルを使っての食事方法の正解がわからずオシ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "medical_science"
+    },
+    {
+      "title": "外国人「“ZARAルール”をご存知ですか？旅行に行く際、宿泊場所に迷ったらその街",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "台湾に行って中国語や英語で話すと困惑されるが、日本語で話すとなぜか通じるという不",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "裁判Plus　司法のリアル：「両親と血縁のない子」はなぜ生まれたか　父が守りたか",
+      "title": "漫画家が「自作品の腐向け二次創作は控えて」と呼びかけるも絵柄を理由に反論が噴出、",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "最近悪人とか狂人キャラが出てきても「実はいい人でした」が多すぎる気がするので、も",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "2026年買ってよかったもの - ぶち猫おかわり",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "personal_story"
     },
     {
       "title": "初めて料理したとき「レシピ一つにつき料理一つ」と知らず、良さげなレシピを同時に実",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "小学生の「INMU KING」問題とインターネットの悪ノリ文化｜たろちん",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "レストランで大山鶏を「だいせんどり」と読んだら「鳥取出身だからそんな風に読んじゃ",
+      "title": "紅茶インフルエンサー・ちあきさんがカフェを開くまで。「発信力」を店づくりに生かす",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「高校生というだけで、なんで同じ仕事をしている成人より低い時給で働かなきゃいけな",
+      "title": "あの「イルカがせめてきたぞっ」が実写映画化。SFパニック映画として2027年1月",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "逆ブラタモリ・答え合わせ編～2010年の渋谷と2026年の渋谷を比べる",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "サッポロ一番塩らーめんにとろろ昆布、納豆、梅、バターを入れたレシピに大きな反響…",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "伊達政宗はどう考えても、戦乱期より平和な時代になってからのエピソードのほうが面白",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "お気に入りのおもちゃと行動を共にし、ご飯まで食べさせようとする猫の謎「何でなの?",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
