@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-07T20:56:14+0900",
+    "generated_at": "2026-12-08T05:57:48+0900",
     "record_count": 31,
-    "source_total_in_db": 1833,
+    "source_total_in_db": 1834,
     "provenance_breakdown": {
-      "evidence": 1188,
+      "evidence": 1189,
       "pain_seed": 645
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_d9b4e932ed50",
+      "trend_term": "冬の肌悩み調査",
+      "raw_title": "【冬の肌悩み、十分に対処できているのはわずか8％】スキンケアで改善が難しいと感じる悩みは「たるみ・ハリ不足」61％、再生医療に携わるセルバンクが調査 - Infoseek",
+      "summary": "セルバンク調査：冬の肌悩みへの対処が十分な人8％、たるみ・ハリ不足の改善困難感61％。スキンケアでの限界を感じる読者ニーズを可視化。",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ieEN5c3JTSWFLeUZxTTA5bEZVQXdscU54VTBWQkstd252dkZnUWY0bE5RekpyaHh1MUpIbm1JdW1vZW9NelRDdzlxM2ozdHJnWGgyMXE2amNzOXRwTUx1dEZqV1pwQ0drVFN3ZDZ6M3R4dw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ieEN5c3JTSWFLeUZxTTA5bEZVQXdscU54VTBWQkstd252dkZnUWY0bE5RekpyaHh1MUpIbm1JdW1vZW9NelRDdzlxM2ozdHJnWGgyMXE2amNzOXRwTUx1dEZqV1pwQ0drVFN3ZDZ6M3R4dw?oc=5",
+      "source_name": "Infoseek",
+      "monitor_id": "bm-regen-news",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-13T05:57:36+0900",
+      "status": "candidate",
+      "created_at": "2026-12-08T05:57:36+0900"
+    },
     {
       "seed_id": "seed_d73c69ff98ed",
       "trend_term": "韓国美容医療クリニック選び",
@@ -443,24 +461,6 @@
       "valid_until": "2026-12-17T09:53:08+0900",
       "status": "candidate",
       "created_at": "2026-12-03T09:53:08+0900"
-    },
-    {
-      "seed_id": "seed_53da324f7e1e",
-      "trend_term": "韓流美容医療の中国展開",
-      "raw_title": "韓国美容医療、中国市場に期待　韓流規制緩和が追い風に - Chosunbiz",
-      "summary": "韓国美容医療産業が中国市場への進出を期待。規制緩和が業界の成長要因として認識されている",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOFpsUTZNS1BrdVNVRTAxbWxOY0JhUDdIa2hTRm1USHh4YjV6SGtRSjE3OERvbENlMUc4ZFJ3ZnFKb3BOTEVQZFVzWWJmRjJqVlZJelRMWnJCZU9qYTlCdTNsUmVRZjBaLTJyeWxRck9IQTllSjVBdkU3T01iWUdTT9IBlAFBVV95cUxQSTVXeFVlUFFQUDRVbUhZRktld3J1R04wX05xNTZLRzgwTU1JSTMyWjNkV29NZW1iWFluTkdkcjFUX1VLbHFKMGxIY3pZaGJ3c2hHbHZ3cG4tcnNCR0ZRRmFmMjFnNkc1TzliWGt4TlNYdC1LOG1kVHJFYm9pcDc2NHVhbHY0UlJmVG9oR0pzSEpHMUpn?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOFpsUTZNS1BrdVNVRTAxbWxOY0JhUDdIa2hTRm1USHh4YjV6SGtRSjE3OERvbENlMUc4ZFJ3ZnFKb3BOTEVQZFVzWWJmRjJqVlZJelRMWnJCZU9qYTlCdTNsUmVRZjBaLTJyeWxRck9IQTllSjVBdkU3T01iWUdTT9IBlAFBVV95cUxQSTVXeFVlUFFQUDRVbUhZRktld3J1R04wX05xNTZLRzgwTU1JSTMyWjNkV29NZW1iWFluTkdkcjFUX1VLbHFKMGxIY3pZaGJ3c2hHbHZ3cG4tcnNCR0ZRRmFmMjFnNkc1TzliWGt4TlNYdC1LOG1kVHJFYm9pcDc2NHVhbHY0UlJmVG9oR0pzSEpHMUpn?oc=5",
-      "source_name": "Chosunbiz",
-      "monitor_id": "bm-injection-trend",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-08T01:58:09+0900",
-      "status": "candidate",
-      "created_at": "2026-12-03T01:58:09+0900"
     },
     {
       "seed_id": "seed_718239bcb3de",
