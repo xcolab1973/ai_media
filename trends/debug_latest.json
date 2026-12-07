@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:31:00+09:00",
+  "generated_at": "2026-12-08T06:01:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,90 +16,90 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 13,
+    "neg_excluded": 9,
     "dedup_excluded": 9,
-    "passed_total": 110,
+    "passed_total": 114,
     "b2b_category_counts": {
-      "yahoo_realtime": 33,
-      "google_trends": 9,
-      "x_realtime": 7,
-      "yahoo_news_ranking": 4,
-      "news_web": 17
+      "x_realtime": 8,
+      "yahoo_realtime": 34,
+      "google_trends": 10,
+      "news_web": 14,
+      "yahoo_news_ranking": 4
     }
   },
   "note_category_counts": {
-    "social_reaction": 29,
-    "medical_science": 7,
+    "social_reaction": 31,
     "personal_story": 1,
-    "opinion": 9,
-    "hard_fact": 20,
-    "policy": 4
+    "opinion": 10,
+    "medical_science": 3,
+    "hard_fact": 19,
+    "policy": 6
   },
   "b2b_topic_category_counts": {
-    "medical_science": 5,
-    "social_reaction": 29,
-    "hard_fact": 21,
-    "opinion": 9,
-    "policy": 5,
+    "social_reaction": 31,
+    "opinion": 10,
+    "hard_fact": 20,
+    "policy": 6,
+    "medical_science": 2,
     "personal_story": 1
   },
   "b2b_top10": [
     {
-      "title": "オシャレなカフェにある妙に低いローテーブルを使っての食事方法の正解がわからずオシ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
+      "title": "【閲覧注意】１年弱、すごく仕事を頑張ってて真面目で優しい人だと思ってた人が飛んだ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     },
     {
-      "title": "リファのエールブラシで寝癖がとかすだけで直った！3,000円台でコスパ◎ - ソ",
+      "title": "「日銀の利上げ」は景気を冷やすどころか日本経済を救う",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "台湾、ベトナム人労働者の最大受け入れ先に　日本上回る　失踪は台越が対策で減少傾向",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "麻生コンクリート",
+      "title": "浜田 雅功",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "安藤優子",
+      "title": "本田真凜",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "衆議院",
+      "title": "小川智大",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "大谷亮平",
+      "title": "会社員",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "上野博文",
+      "title": "jr東日本",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ライアンレイノルズ",
+      "title": "香取慎吾",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ダニエル・ラドクリフ",
+      "title": "ボビー・ダルベック",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "安倍昭恵",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,37 +107,31 @@
   ],
   "note_top10": [
     {
-      "title": "リファのエールブラシで寝癖がとかすだけで直った！3,000円台でコスパ◎ - ソ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "オシャレなカフェにある妙に低いローテーブルを使っての食事方法の正解がわからずオシ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
-    },
-    {
-      "title": "外国人「“ZARAルール”をご存知ですか？旅行に行く際、宿泊場所に迷ったらその街",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "台湾に行って中国語や英語で話すと困惑されるが、日本語で話すとなぜか通じるという不",
+      "title": "【閲覧注意】１年弱、すごく仕事を頑張ってて真面目で優しい人だと思ってた人が飛んだ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "漫画家が「自作品の腐向け二次創作は控えて」と呼びかけるも絵柄を理由に反論が噴出、",
+      "title": "「日銀の利上げ」は景気を冷やすどころか日本経済を救う",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "『VIVANT』が歴代1位の興収でスタート！この他新作は『ビリーと魔法のはじまり",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "泊まりに来た妹が、娘の大量のグッズを見て「ね、どれが1番高く売れるの？」と聞きは",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "最近悪人とか狂人キャラが出てきても「実はいい人でした」が多すぎる気がするので、も",
+      "title": "信じられないけど全く色調補正かけてなくてこれ「異世界転生！？」「雨上がりとかによ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
@@ -149,19 +143,25 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "初めて料理したとき「レシピ一つにつき料理一つ」と知らず、良さげなレシピを同時に実",
+      "title": "一人暮らしの自炊って本当にめんどいけど、それでもリピできた大感謝レシピ2026｜",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "紅茶インフルエンサー・ちあきさんがカフェを開くまで。「発信力」を店づくりに生かす",
+      "title": "万博バス、EVMJ社が破産へ　民事再生断念、損害金の回収困難に | 毎日新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "あの「イルカがせめてきたぞっ」が実写映画化。SFパニック映画として2027年1月",
+      "title": "NAZA | Watch the official documentary",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "麻生コンクリートのJIS不適合コンクリ 学校校舎など13件で使用 | NHKニュ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
