@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:16:00+09:00",
+  "generated_at": "2026-12-08T21:22:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,40 +16,34 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 6,
-    "dedup_excluded": 10,
-    "passed_total": 116,
+    "neg_excluded": 10,
+    "dedup_excluded": 9,
+    "passed_total": 113,
     "b2b_category_counts": {
-      "yahoo_realtime": 35,
+      "yahoo_realtime": 36,
       "google_trends": 10,
+      "news_web": 13,
       "x_realtime": 8,
-      "news_web": 15,
-      "yahoo_news_ranking": 2
+      "yahoo_news_ranking": 3
     }
   },
   "note_category_counts": {
-    "social_reaction": 35,
     "personal_story": 2,
+    "social_reaction": 29,
     "opinion": 9,
-    "medical_science": 1,
-    "policy": 5,
-    "hard_fact": 18
+    "medical_science": 2,
+    "policy": 6,
+    "hard_fact": 22
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 34,
     "personal_story": 2,
-    "policy": 6,
+    "social_reaction": 29,
+    "policy": 7,
     "opinion": 9,
-    "medical_science": 1,
-    "hard_fact": 18
+    "hard_fact": 21,
+    "medical_science": 2
   },
   "b2b_top10": [
-    {
-      "title": "「上映開始前の広告が多すぎないか？」他の映画の宣伝ならまだしも、消費者金融に洗剤",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
     {
       "title": "横浜生麦、生見尾踏切廃止の相当ヤバい話｜ひるべえ",
       "source_category": "yahoo_realtime",
@@ -57,10 +51,10 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "明治ミルクチョコレート、101年目の刷新　アルミ包装廃止で環境規制に先手 - 日",
+      "title": "「上映開始前の広告が多すぎないか？」他の映画の宣伝ならまだしも、消費者金融に洗剤",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
+      "topic_category": "social_reaction"
     },
     {
       "title": "「下品で最低」「Netflix解約した」カリスマモデル 水ダウP手掛けるネトフリ",
@@ -69,37 +63,43 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "TOEIC900点を取るためにやったこと｜つかさ",
+      "title": "「『人を見た目で判断してはいけない』という価値観が最近の日本ではあまりに失われて",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "火災",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "9日一気に冬の寒さ 服装選び注意",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_topics",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "大人向けファンタジー小説を集めているのですが「児童文学じゃない」「内容は難しい」",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "伊藤 光",
+      "title": "石原良純",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "アベンジャーズ ビックリマン",
+      "title": "兵庫 県議会",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "pal",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "アンソニーベネット",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "滝川 クリステル スーパー",
+      "title": "有罪とaiは告げた",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,19 +107,19 @@
   ],
   "note_top10": [
     {
-      "title": "「上映開始前の広告が多すぎないか？」他の映画の宣伝ならまだしも、消費者金融に洗剤",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
       "title": "横浜生麦、生見尾踏切廃止の相当ヤバい話｜ひるべえ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "TOEIC900点を取るためにやったこと｜つかさ",
+      "title": "「上映開始前の広告が多すぎないか？」他の映画の宣伝ならまだしも、消費者金融に洗剤",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "大人向けファンタジー小説を集めているのですが「児童文学じゃない」「内容は難しい」",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -131,15 +131,21 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "勤務先の居酒屋で年末年始クソほど忙しい時、店長が辞めてバイト全員が休みになってい",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "ホンダ、ガスタービン発電機搭載の「Honda eVTOL」の新しい機体構成を世界",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "ダウ90000・蓮見翔、「センス系」脱して躍進　“舌戦”も笑いに：朝日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "小6の息子が卓球を始めてラケットを買うことになったが、クラブから提示された見積も",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "年末年始のパートの話し合いで「私、子どもいないし、譲りますよ？」と言ったら子持ち",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
@@ -149,21 +155,15 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "香川のホテルの周辺案内図にうどん屋のマークはあるけど「駅周辺におすすめのうどん屋",
+      "title": "カカポが話題なので、ニュージーランドで必見の鳥『ムッチムチ白タンクトップ柄のニュ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "アーノルド・シュワルツェネッガー、約7年ぶり18回目の来日！「日本は特別な場所」",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "温泉を調べていたら、一見幸せそうな家族に「謎のおじさん」が混じっている画像が出て",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "ゲレンデをストックなしで爆走するカオナシ姿のスキーヤーが話題に→ご本人が照れなが",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
