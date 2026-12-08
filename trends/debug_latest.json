@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:22:00+09:00",
+  "generated_at": "2026-12-09T04:48:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,45 +16,57 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 10,
-    "dedup_excluded": 9,
-    "passed_total": 113,
+    "neg_excluded": 7,
+    "dedup_excluded": 13,
+    "passed_total": 112,
     "b2b_category_counts": {
       "yahoo_realtime": 36,
+      "x_realtime": 5,
+      "news_web": 15,
       "google_trends": 10,
-      "news_web": 13,
-      "x_realtime": 8,
-      "yahoo_news_ranking": 3
+      "yahoo_news_ranking": 4
     }
   },
   "note_category_counts": {
-    "personal_story": 2,
-    "social_reaction": 29,
-    "opinion": 9,
+    "social_reaction": 28,
+    "personal_story": 3,
+    "opinion": 10,
     "medical_science": 2,
-    "policy": 6,
-    "hard_fact": 22
+    "hard_fact": 21,
+    "policy": 6
   },
   "b2b_topic_category_counts": {
-    "personal_story": 2,
-    "social_reaction": 29,
-    "policy": 7,
-    "opinion": 9,
+    "social_reaction": 28,
     "hard_fact": 21,
+    "personal_story": 3,
+    "opinion": 10,
+    "policy": 6,
     "medical_science": 2
   },
   "b2b_top10": [
+    {
+      "title": "息子の不調の相談で担任と電話の約束、「13:30〜14:30の間なら大丈夫」と言",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「INMU KING」を踊る小学生がテレビで放送されてしまい、TVer配信で差し",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "冬の夜注意 歩行者の「蒸発現象」",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_topics",
+      "topic_category": "hard_fact"
+    },
     {
       "title": "横浜生麦、生見尾踏切廃止の相当ヤバい話｜ひるべえ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
-    },
-    {
-      "title": "「上映開始前の広告が多すぎないか？」他の映画の宣伝ならまだしも、消費者金融に洗剤",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
     },
     {
       "title": "「下品で最低」「Netflix解約した」カリスマモデル 水ダウP手掛けるネトフリ",
@@ -63,43 +75,31 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "「『人を見た目で判断してはいけない』という価値観が最近の日本ではあまりに失われて",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "火災",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "9日一気に冬の寒さ 服装選び注意",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_topics",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "大人向けファンタジー小説を集めているのですが「児童文学じゃない」「内容は難しい」",
+      "title": "Suica新キャラ”紫うさぎ”、「モバイルSuica」などに登場へ - TRAI",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "石原良純",
+      "title": "「上映開始前の広告が多すぎないか？」他の映画の宣伝ならまだしも、消費者金融に洗剤",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "バルセロナ 対 マンc",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "兵庫 県議会",
+      "title": "barcelona vs man city",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "有罪とaiは告げた",
+      "title": "マンu 対 rbライプツィヒ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,13 +107,43 @@
   ],
   "note_top10": [
     {
+      "title": "息子の不調の相談で担任と電話の約束、「13:30〜14:30の間なら大丈夫」と言",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「INMU KING」を踊る小学生がテレビで放送されてしまい、TVer配信で差し",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "横浜生麦、生見尾踏切廃止の相当ヤバい話｜ひるべえ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
+      "title": "「下品で最低」「Netflix解約した」カリスマモデル 水ダウP手掛けるネトフリ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "Suica新キャラ”紫うさぎ”、「モバイルSuica」などに登場へ - TRAI",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "「上映開始前の広告が多すぎないか？」他の映画の宣伝ならまだしも、消費者金融に洗剤",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "おしゃれ系カフェにありがちな「不定期で開店（休業）します！開いてる日はインスタか",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -125,45 +155,15 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "「下品で最低」「Netflix解約した」カリスマモデル 水ダウP手掛けるネトフリ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ホンダ、ガスタービン発電機搭載の「Honda eVTOL」の新しい機体構成を世界",
+      "title": "男性が重りをつけて行う妊婦体験に、母が「鶏卵を一週間ほど、絶対に割らないようお腹",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "ダウ90000・蓮見翔、「センス系」脱して躍進　“舌戦”も笑いに：朝日新聞",
+      "title": "斎藤知事と県議、公益通報めぐる質疑応答かみ合わず　3時間半の中断：朝日新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "年末年始のパートの話し合いで「私、子どもいないし、譲りますよ？」と言ったら子持ち",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「装甲騎兵ボトムズ　灰色の魔女」が首位浮上、「VIVANT」「ワンダンス」「ハウ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "カカポが話題なので、ニュージーランドで必見の鳥『ムッチムチ白タンクトップ柄のニュ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ゲレンデをストックなしで爆走するカオナシ姿のスキーヤーが話題に→ご本人が照れなが",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
