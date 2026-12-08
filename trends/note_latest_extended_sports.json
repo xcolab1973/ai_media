@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T06:29:20+09:00",
+ "generated_at": "2026-12-09T01:51:30+09:00",
  "valid_until": "2026-12-22T06:28:48+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
@@ -9,9 +9,9 @@
  "merge": {
   "parent": "sports",
   "from_current": 16,
-  "from_new": 5,
+  "from_new": 1,
   "expired_pruned": 0,
-  "retention_dropped": 5,
+  "retention_dropped": 1,
   "genres": 2,
   "retention_per_genre": 8
  },
@@ -258,6 +258,36 @@
   },
   {
    "source_category": "news_web",
+   "raw_title": "第106回全国高等学校ラグビーフットボール大会 チケット情報のお知らせ",
+   "url": "https://rugby-kansai.or.jp/news/201350/",
+   "summary": "花園（東大阪）の大会は2026/12/27〜2027/1/7。前売は12/6 10時開始。多くは日付指定の自由席（一般1,500円前売/2,000円当日、高校生500円）。1/3準々決勝のみ中央メイン指定席3,000円。返金・再発行不可、席取り禁止。（本文確認済）",
+   "signal_type": "trend",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "official_instruction",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "sports-watch",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "関西ラグビーフットボール協会",
+    "expert_origin": true,
+    "search_query": "冬の高校サッカー 全国高校ラグビー 花園 2026年度 観戦 チケット 初心者 ルール 見方",
+    "freshness": "fresh",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-14T01:51:04+09:00",
+   "validity_days": 5
+  },
+  {
+   "source_category": "news_web",
    "raw_title": "転売チケットの無効化について",
    "url": "https://www.2026wbc.jp/news/article/20260303_1.html",
    "summary": "WBC東京プールで不正転売が確認されたチケットは無効化し入場を断る。主催者は警察に相談済み。行けなくなった場合は公認リセールで正規に譲渡でき、公認外の転売・譲渡は約款違反で法令違反の可能性もあるとしている。（本文確認済）",
@@ -464,36 +494,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-12T06:28:21+09:00",
-   "validity_days": 5
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "ブンデスリーガ2026-2027はどこで見れる？サブスク比較・ネット配信・テレビ中継・視聴方法",
-   "url": "https://www.dazn.com/ja-JP/news/%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC/bundesliga-2026-2027-how-to-watch-in-japan/8fawqfumawr418ugipi2toghh",
-   "summary": "全306試合のライブ視聴はDAZN系のみ。DAZN Standard月額4,200円、DMM×DAZNホーダイ月額3,480円等。ABEMAは毎節一部を無料中継、地上波・BS・CSの定期中継なし。料金は変動あり。（本文確認済）",
-   "signal_type": "trend",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "soft_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "sports-watch",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "DAZN",
-    "expert_origin": false,
-    "search_query": "スポーツ観戦 DAZN 2027 配信 見逃し 視聴方法 変更 料金",
-    "freshness": "fresh",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-11T16:38:36+09:00",
    "validity_days": 5
   }
  ]
