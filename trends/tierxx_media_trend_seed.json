@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-08T16:14:54+0900",
-    "record_count": 30,
-    "source_total_in_db": 1835,
+    "generated_at": "2026-12-08T22:34:44+0900",
+    "record_count": 29,
+    "source_total_in_db": 1836,
     "provenance_breakdown": {
-      "evidence": 1190,
+      "evidence": 1191,
       "pain_seed": 645
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_7c8dedcefd79",
+      "trend_term": "日本の美容医療市場展望",
+      "raw_title": "聖心美容クリニック・鎌倉達郎統括院長、アラガン・エステティックスのプレジデントと日本の美容医療市場の現状・今後の展望について意見交換 - PR TIMES",
+      "summary": "聖心美容クリニック統括院長とアラガン・エステティックス幹部が日本の美容医療市場の現状と今後について意見交換",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xTTh0eklfMDV0NU00NE5rWng5cXhRdHRfRUJRZkpOcG1LVFNXRThwQlR0eG5ObG9DS2FwaXdmbFB4U18xa01Gek40QkR5eXpOeFBVR3dLWk0zNjFLYVVtRlBNU3h4TEowd0E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xTTh0eklfMDV0NU00NE5rWng5cXhRdHRfRUJRZkpOcG1LVFNXRThwQlR0eG5ObG9DS2FwaXdmbFB4U18xa01Gek40QkR5eXpOeFBVR3dLWk0zNjFLYVVtRlBNU3h4TEowd0E?oc=5",
+      "source_name": "PR TIMES",
+      "monitor_id": "bm-market-news",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "opinion",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-13T22:34:39+0900",
+      "status": "candidate",
+      "created_at": "2026-12-08T22:34:39+0900"
+    },
     {
       "seed_id": "seed_f7b413d1a6ac",
       "trend_term": "美容医療の合併症訴訟",
@@ -229,24 +247,6 @@
       "created_at": "2026-12-06T11:37:09+0900"
     },
     {
-      "seed_id": "seed_784f154e4c1d",
-      "trend_term": "新規開院情報",
-      "raw_title": "オープンクリニック「博多院」、5月29日に開院 - 西日本新聞me",
-      "summary": "オープンクリニック博多院が5月29日に開院。福岡地区への美容医療施設展開。",
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sUXRlSGQzODB0eHVsYUV0WkhheWZLaWxsU3B2SlJmOXJUU0wzc0h2M2tRU3FiWkNFc3ZTam5fd1V6YjBSMUk5UV9rS0ZIQm0tSllBOGxB?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sUXRlSGQzODB0eHVsYUV0WkhheWZLaWxsU3B2SlJmOXJUU0wzc0h2M2tRU3FiWkNFc3ZTam5fd1V6YjBSMUk5UV9rS0ZIQm0tSllBOGxB?oc=5",
-      "source_name": "西日本新聞me",
-      "monitor_id": "bm-market-news",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-10T20:01:55+0900",
-      "status": "candidate",
-      "created_at": "2026-12-05T20:01:55+0900"
-    },
-    {
       "seed_id": "seed_9c730c73f14b",
       "trend_term": "大手美容クリニック拡大",
       "raw_title": "SBCメディカルグループ、「SBCスキンクリニック 宇都宮院」を2026年10月2日（金）に開院 - PR TIMES",
@@ -407,24 +407,6 @@
       "valid_until": "2026-12-18T06:07:21+0900",
       "status": "candidate",
       "created_at": "2026-12-04T06:07:21+0900"
-    },
-    {
-      "seed_id": "seed_751842ad1625",
-      "trend_term": "HIFU医療機器の新規参入",
-      "raw_title": "韓国APR、化粧品から医療機関向けHIFU医療機器市場へ参入…「メディキューブ Maxtery」12月発売 - BigGo ファイナンス",
-      "summary": "韓国APRが化粧品事業から医療機関向けHIFU医療機器市場へ参入。製品名「メディキューブ Maxtery」12月発売予定。企業公式情報に基づく市場展開の事実。",
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PeWNtRENPcVJhSWNmWEYxWnV6SVFWZkZ6a0NaVzBuajE1YmZ3NGpNN3h3Rk9rNUZPY04yRnRydWJRNE82Q2Q2VHJsOXZ6aUJpb3ZRcjE5bUNVMEJXTV9UZjJkSVpicDBUcWgwYWZ6bGkxcmNH?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PeWNtRENPcVJhSWNmWEYxWnV6SVFWZkZ6a0NaVzBuajE1YmZ3NGpNN3h3Rk9rNUZPY04yRnRydWJRNE82Q2Q2VHJsOXZ6aUJpb3ZRcjE5bUNVMEJXTV9UZjJkSVpicDBUcWgwYWZ6bGkxcmNH?oc=5",
-      "source_name": "BigGo ファイナンス",
-      "monitor_id": "bm-machine-trend",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-08T18:19:52+0900",
-      "status": "candidate",
-      "created_at": "2026-12-03T18:19:52+0900"
     },
     {
       "seed_id": "seed_be5bd1444c3d",
