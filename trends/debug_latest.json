@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:01:00+09:00",
+  "generated_at": "2026-12-08T11:38:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,90 +16,90 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 9,
-    "dedup_excluded": 9,
-    "passed_total": 114,
+    "neg_excluded": 6,
+    "dedup_excluded": 13,
+    "passed_total": 113,
     "b2b_category_counts": {
-      "x_realtime": 8,
-      "yahoo_realtime": 34,
+      "yahoo_realtime": 35,
       "google_trends": 10,
-      "news_web": 14,
-      "yahoo_news_ranking": 4
+      "news_web": 18,
+      "yahoo_news_ranking": 2,
+      "x_realtime": 5
     }
   },
   "note_category_counts": {
-    "social_reaction": 31,
-    "personal_story": 1,
+    "social_reaction": 26,
     "opinion": 10,
-    "medical_science": 3,
-    "hard_fact": 19,
-    "policy": 6
+    "personal_story": 1,
+    "medical_science": 2,
+    "policy": 8,
+    "hard_fact": 23
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 31,
+    "social_reaction": 26,
     "opinion": 10,
-    "hard_fact": 20,
-    "policy": 6,
-    "medical_science": 2,
-    "personal_story": 1
+    "hard_fact": 24,
+    "policy": 8,
+    "personal_story": 1,
+    "medical_science": 1
   },
   "b2b_top10": [
     {
-      "title": "【閲覧注意】１年弱、すごく仕事を頑張ってて真面目で優しい人だと思ってた人が飛んだ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「日銀の利上げ」は景気を冷やすどころか日本経済を救う",
+      "title": "「下品で最低」「Netflix解約した」カリスマモデル 水ダウP手掛けるネトフリ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "浜田 雅功",
+      "title": "TOEIC900点を取るためにやったこと｜つかさ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "長男がパン屋さんでバイトし始めて半年くらい、度々売れ残ったパンを持ち帰ってくるけ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "次々に人が辞めて崩壊した職場を知ってる人に聞きたい…最後ってどんな感じで壊れるん",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「美術系の仕事がしたい！」という大学生にデッサンを勧めたら、「基礎練しないからこ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "中居 正広",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "本田真凜",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "SNSで炎上の小園海斗 記者の思い",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_topics",
+      "topic_category": "hard_fact"
     },
     {
-      "title": "小川智大",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "10月の実質賃金 10カ月連続プラス",
+      "source_category": "yahoo_news_ranking",
+      "raw_source_key": "yahoo_news_business",
+      "topic_category": "hard_fact"
     },
     {
-      "title": "会社員",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "温泉を調べていたら、一見幸せそうな家族に「謎のおじさん」が混じっている画像が出て",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
     },
     {
-      "title": "jr東日本",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "香取慎吾",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ボビー・ダルベック",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "安倍昭恵",
+      "title": "木幡竜",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,61 +107,61 @@
   ],
   "note_top10": [
     {
-      "title": "【閲覧注意】１年弱、すごく仕事を頑張ってて真面目で優しい人だと思ってた人が飛んだ",
+      "title": "TOEIC900点を取るためにやったこと｜つかさ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「下品で最低」「Netflix解約した」カリスマモデル 水ダウP手掛けるネトフリ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "長男がパン屋さんでバイトし始めて半年くらい、度々売れ残ったパンを持ち帰ってくるけ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "次々に人が辞めて崩壊した職場を知ってる人に聞きたい…最後ってどんな感じで壊れるん",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「美術系の仕事がしたい！」という大学生にデッサンを勧めたら、「基礎練しないからこ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "温泉を調べていたら、一見幸せそうな家族に「謎のおじさん」が混じっている画像が出て",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "香川のホテルの周辺案内図にうどん屋のマークはあるけど「駅周辺におすすめのうどん屋",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「日銀の利上げ」は景気を冷やすどころか日本経済を救う",
+      "title": "あと2日出社したら退職という時に会社から「半年から1年間、月1万円で何かあった時",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "『VIVANT』が歴代1位の興収でスタート！この他新作は『ビリーと魔法のはじまり",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "泊まりに来た妹が、娘の大量のグッズを見て「ね、どれが1番高く売れるの？」と聞きは",
+      "title": "旧友の両親が家族4人で住んでいる一戸建てを売ってマンションに住み、60歳の旧友と",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "信じられないけど全く色調補正かけてなくてこれ「異世界転生！？」「雨上がりとかによ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "2026年買ってよかったもの - ぶち猫おかわり",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "一人暮らしの自炊って本当にめんどいけど、それでもリピできた大感謝レシピ2026｜",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "万博バス、EVMJ社が破産へ　民事再生断念、損害金の回収困難に | 毎日新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "NAZA | Watch the official documentary",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "麻生コンクリートのJIS不適合コンクリ 学校校舎など13件で使用 | NHKニュ",
+      "title": "福助コラボ『サウンドハウスお姉さん靴下』にお得なまとめ買いセット新登場！2足・3",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
