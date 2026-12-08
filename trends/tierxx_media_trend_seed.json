@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-08T05:57:48+0900",
-    "record_count": 31,
-    "source_total_in_db": 1834,
+    "generated_at": "2026-12-08T16:14:54+0900",
+    "record_count": 30,
+    "source_total_in_db": 1835,
     "provenance_breakdown": {
-      "evidence": 1189,
+      "evidence": 1190,
       "pain_seed": 645
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_f7b413d1a6ac",
+      "trend_term": "美容医療の合併症訴訟",
+      "raw_title": "美容医療受けた患者11人 クリニックを集団提訴 “しこりなどの合併症を発症”“事前にリスクの十分な説明ない” - TVer",
+      "summary": "美容医療受診者11人がクリニックを集団提訴。しこりなどの合併症発症と、事前のリスク説明不足を主張。医療トラブルの実例として重要な報道事例。",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UalV2d3IwVVBHdUJCMVRVcmk1M1VYYThPVzVxUmp3V1lXTzJqU2UzUWJubUJ6TnNmQTBkbmVYeWlEbFZ2el9WenFyMA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UalV2d3IwVVBHdUJCMVRVcmk1M1VYYThPVzVxUmp3V1lXTzJqU2UzUWJubUJ6TnNmQTBkbmVYeWlEbFZ2el9WenFyMA?oc=5",
+      "source_name": "TVer",
+      "monitor_id": "bm-safety-news",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-13T16:14:43+0900",
+      "status": "candidate",
+      "created_at": "2026-12-08T16:14:43+0900"
+    },
     {
       "seed_id": "seed_d9b4e932ed50",
       "trend_term": "冬の肌悩み調査",
@@ -407,42 +425,6 @@
       "valid_until": "2026-12-08T18:19:52+0900",
       "status": "candidate",
       "created_at": "2026-12-03T18:19:52+0900"
-    },
-    {
-      "seed_id": "seed_346ac520e9b4",
-      "trend_term": "美容医療の社会課題",
-      "raw_title": "キャンパる：問題抱えつつ広がる美容医療 「外見至上主義」の世相を反映 - 毎日新聞",
-      "summary": "美容医療の拡大に伴う問題と「外見至上主義」の社会的背景について、毎日新聞が報道。読者の不安・葛藤を記事角度の種として活用可能。",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42RFBGSlZOMzFNNDItZldlNTUyWVNxZnBvWThuNDhqTk9BV0wyWXNRWlplWG9Zb1M1dEVMLVhwandPOHYxdEdDRjBKRGRkYmtsZDBwaUxXZUNXVVRPY3JaMWRSTS1vYmFj?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42RFBGSlZOMzFNNDItZldlNTUyWVNxZnBvWThuNDhqTk9BV0wyWXNRWlplWG9Zb1M1dEVMLVhwandPOHYxdEdDRjBKRGRkYmtsZDBwaUxXZUNXVVRPY3JaMWRSTS1vYmFj?oc=5",
-      "source_name": "毎日新聞",
-      "monitor_id": "bm-sns-trend",
-      "provenance_kind": "pain_seed",
-      "claim_type_hint": "soft_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-08T09:53:25+0900",
-      "status": "candidate",
-      "created_at": "2026-12-03T09:53:25+0900"
-    },
-    {
-      "seed_id": "seed_3189c90755ca",
-      "trend_term": "トルコ植毛の医療事故リスク",
-      "raw_title": "植毛大国トルコ、無認可医院の医療事故など課題も - 日本経済新聞",
-      "summary": "トルコの植毛業界で無認可医院による医療事故が課題として報道。国際的な植毛地選択時の安全性判断に関わる情報。",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wNXpsWUtYdzNHM3pOT1FmeTlVTnJlMU1KN0MyOHNfcTh1Tnl6THBJaEZjWVozQmlVWWVDYnJIR3pyQ3Q1TVJNLTVQSE5WQ1Rlai1EeUVCSVR0b05hcTIyRFlsWjhnWmFDcDVQTA?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wNXpsWUtYdzNHM3pOT1FmeTlVTnJlMU1KN0MyOHNfcTh1Tnl6THBJaEZjWVozQmlVWWVDYnJIR3pyQ3Q1TVJNLTVQSE5WQ1Rlai1EeUVCSVR0b05hcTIyRFlsWjhnWmFDcDVQTA?oc=5",
-      "source_name": "日本経済新聞",
-      "monitor_id": "bm-safety-news",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-08T09:53:20+0900",
-      "status": "candidate",
-      "created_at": "2026-12-03T09:53:20+0900"
     },
     {
       "seed_id": "seed_be5bd1444c3d",
