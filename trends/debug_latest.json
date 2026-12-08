@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:38:00+09:00",
+  "generated_at": "2026-12-08T16:16:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -17,33 +17,51 @@
       "x_realtime": 10
     },
     "neg_excluded": 6,
-    "dedup_excluded": 13,
-    "passed_total": 113,
+    "dedup_excluded": 10,
+    "passed_total": 116,
     "b2b_category_counts": {
       "yahoo_realtime": 35,
       "google_trends": 10,
-      "news_web": 18,
-      "yahoo_news_ranking": 2,
-      "x_realtime": 5
+      "x_realtime": 8,
+      "news_web": 15,
+      "yahoo_news_ranking": 2
     }
   },
   "note_category_counts": {
-    "social_reaction": 26,
-    "opinion": 10,
-    "personal_story": 1,
-    "medical_science": 2,
-    "policy": 8,
-    "hard_fact": 23
+    "social_reaction": 35,
+    "personal_story": 2,
+    "opinion": 9,
+    "medical_science": 1,
+    "policy": 5,
+    "hard_fact": 18
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 26,
-    "opinion": 10,
-    "hard_fact": 24,
-    "policy": 8,
-    "personal_story": 1,
-    "medical_science": 1
+    "social_reaction": 34,
+    "personal_story": 2,
+    "policy": 6,
+    "opinion": 9,
+    "medical_science": 1,
+    "hard_fact": 18
   },
   "b2b_top10": [
+    {
+      "title": "「上映開始前の広告が多すぎないか？」他の映画の宣伝ならまだしも、消費者金融に洗剤",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "横浜生麦、生見尾踏切廃止の相当ヤバい話｜ひるべえ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "明治ミルクチョコレート、101年目の刷新　アルミ包装廃止で環境規制に先手 - 日",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
     {
       "title": "「下品で最低」「Netflix解約した」カリスマモデル 水ダウP手掛けるネトフリ",
       "source_category": "yahoo_realtime",
@@ -57,49 +75,31 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "長男がパン屋さんでバイトし始めて半年くらい、度々売れ残ったパンを持ち帰ってくるけ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "次々に人が辞めて崩壊した職場を知ってる人に聞きたい…最後ってどんな感じで壊れるん",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「美術系の仕事がしたい！」という大学生にデッサンを勧めたら、「基礎練しないからこ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "中居 正広",
+      "title": "伊藤 光",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "SNSで炎上の小園海斗 記者の思い",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_topics",
-      "topic_category": "hard_fact"
+      "title": "アベンジャーズ ビックリマン",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     },
     {
-      "title": "10月の実質賃金 10カ月連続プラス",
-      "source_category": "yahoo_news_ranking",
-      "raw_source_key": "yahoo_news_business",
-      "topic_category": "hard_fact"
+      "title": "pal",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     },
     {
-      "title": "温泉を調べていたら、一見幸せそうな家族に「謎のおじさん」が混じっている画像が出て",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "title": "アンソニーベネット",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     },
     {
-      "title": "木幡竜",
+      "title": "滝川 クリステル スーパー",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,6 +107,18 @@
   ],
   "note_top10": [
     {
+      "title": "「上映開始前の広告が多すぎないか？」他の映画の宣伝ならまだしも、消費者金融に洗剤",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "横浜生麦、生見尾踏切廃止の相当ヤバい話｜ひるべえ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
       "title": "TOEIC900点を取るためにやったこと｜つかさ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
@@ -119,49 +131,37 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "長男がパン屋さんでバイトし始めて半年くらい、度々売れ残ったパンを持ち帰ってくるけ",
+      "title": "勤務先の居酒屋で年末年始クソほど忙しい時、店長が辞めてバイト全員が休みになってい",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "小6の息子が卓球を始めてラケットを買うことになったが、クラブから提示された見積も",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "次々に人が辞めて崩壊した職場を知ってる人に聞きたい…最後ってどんな感じで壊れるん",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「美術系の仕事がしたい！」という大学生にデッサンを勧めたら、「基礎練しないからこ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "温泉を調べていたら、一見幸せそうな家族に「謎のおじさん」が混じっている画像が出て",
+      "title": "「装甲騎兵ボトムズ　灰色の魔女」が首位浮上、「VIVANT」「ワンダンス」「ハウ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
       "title": "香川のホテルの周辺案内図にうどん屋のマークはあるけど「駅周辺におすすめのうどん屋",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "あと2日出社したら退職という時に会社から「半年から1年間、月1万円で何かあった時",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "旧友の両親が家族4人で住んでいる一戸建てを売ってマンションに住み、60歳の旧友と",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "アーノルド・シュワルツェネッガー、約7年ぶり18回目の来日！「日本は特別な場所」",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "福助コラボ『サウンドハウスお姉さん靴下』にお得なまとめ買いセット新登場！2足・3",
+      "title": "温泉を調べていたら、一見幸せそうな家族に「謎のおじさん」が混じっている画像が出て",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
