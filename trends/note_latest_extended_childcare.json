@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T06:28:55+09:00",
- "valid_until": "2026-12-21T06:26:44+09:00",
+ "generated_at": "2026-12-09T06:29:23+09:00",
+ "valid_until": "2026-12-23T06:26:57+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
  "account_id": "default",
@@ -9,9 +9,9 @@
  "merge": {
   "parent": "childcare",
   "from_current": 16,
-  "from_new": 2,
+  "from_new": 1,
   "expired_pruned": 0,
-  "retention_dropped": 2,
+  "retention_dropped": 0,
   "genres": 2,
   "retention_per_genre": 8
  },
@@ -258,6 +258,36 @@
   },
   {
    "source_category": "news_web",
+   "raw_title": "出産費用は医療費控除の対象？｜出産育児一時金は差し引く・妊婦健診・タクシー代・いくら戻る【令和8年】",
+   "url": "https://kaishain-keisan.com/column/iryohi-kojo-shussan/",
+   "summary": "出産費用の医療費控除で、出産育児一時金を差し引く点、妊婦健診やタクシー代の扱いを説明する記事。年内に出産した人の確定申告準備に直結する。",
+   "signal_type": "evergreen",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "soft_fact",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "childcare-pregnancy",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "会社員の計算",
+    "expert_origin": false,
+    "search_query": "年末調整 医療費控除 出産 妊婦健診 交通費 対象 今年出産した場合",
+    "freshness": "evergreen",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-23T06:26:57+09:00",
+   "validity_days": 14
+  },
+  {
+   "source_category": "news_web",
    "raw_title": "出産費用の無償化は、いつから？ 決まったことと、これから決まること｜& UTA",
    "url": "https://anduta.jp/journal/birth-cost-free-plan/",
    "summary": "根拠は令和8年法律第31号（2026年6月5日公布）。開始日・基本単価・現金給付額はこれから決まる。新制度開始までは現行の出産育児一時金（原則50万円）が使われ、当分は病院が現行方式を選び続けられる。お祝い膳などは自己負担。全額無償とは書かれていない（本文確認済）",
@@ -434,36 +464,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-15T06:26:42+09:00",
-   "validity_days": 14
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "出産費用は医療費控除の対象？｜出産育児一時金は差し引く・妊婦健診・タクシー代・いくら戻る【令和8年】",
-   "url": "https://kaishain-keisan.com/column/iryohi-kojo-shussan/",
-   "summary": "医療費控除では出産育児一時金（原則50万円）を差し引き、出産手当金は差し引かない。年またぎは出産日でなく支払日で年が決まる。陣痛タクシー代は対象になり得るが、帰省交通費や差額ベッド代は対象外。仮定例では医療費80万円・一時金50万円で戻りは約3万円。（本文確認済）",
-   "signal_type": "trend",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "soft_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "childcare-pregnancy",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "会社員の計算",
-    "expert_origin": false,
-    "search_query": "出産準備 12月 年末 出産予定 医療費控除 出産育児一時金 2026 令和8年",
-    "freshness": "fresh",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-13T06:26:44+09:00",
    "validity_days": 14
   },
   {
