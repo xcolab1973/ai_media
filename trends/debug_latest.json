@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:40:00+09:00",
+  "generated_at": "2026-12-10T07:45:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -17,30 +17,30 @@
       "x_realtime": 10
     },
     "neg_excluded": 8,
-    "dedup_excluded": 10,
-    "passed_total": 114,
+    "dedup_excluded": 9,
+    "passed_total": 115,
     "b2b_category_counts": {
       "yahoo_realtime": 36,
       "google_trends": 10,
-      "x_realtime": 7,
+      "news_web": 12,
       "yahoo_news_ranking": 4,
-      "news_web": 13
+      "x_realtime": 8
     }
   },
   "note_category_counts": {
-    "social_reaction": 31,
+    "social_reaction": 25,
     "opinion": 10,
-    "personal_story": 1,
-    "policy": 4,
-    "hard_fact": 22,
+    "personal_story": 3,
+    "policy": 7,
+    "hard_fact": 23,
     "medical_science": 2
   },
   "b2b_topic_category_counts": {
-    "policy": 4,
-    "social_reaction": 31,
+    "policy": 8,
+    "social_reaction": 25,
     "hard_fact": 23,
     "opinion": 10,
-    "personal_story": 1,
+    "personal_story": 3,
     "medical_science": 1
   },
   "b2b_top10": [
@@ -51,10 +51,16 @@
       "topic_category": "policy"
     },
     {
-      "title": "コンサルがとある造船所の構内食堂を廃止して仕出し弁当に…近隣にある構内でいつでも",
+      "title": "「無料にしても新規客が来ない」という演劇の集客難に、何度も集客に失敗してきたマジ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "米NY市長が1.3兆円規模の増税案 富裕層と大企業を対象に",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
     },
     {
       "title": "YouTubeでおなじみのMV配信大手「Vevo」が事業終了へ　17年の歴史に幕",
@@ -63,46 +69,40 @@
       "topic_category": "hard_fact"
     },
     {
-      "title": "「無料にしても新規客が来ない」という演劇の集客難に、何度も集客に失敗してきたマジ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「INMU KING」を踊る小学生がテレビで放送されてしまい、TVer配信で差し",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "インフルエンザ",
+      "title": "有楽町線",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "河合優実",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "富山市",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ここ数年で入社してきた20代の子たち、みんな頻繁に「寝坊した」とか言って平気な顔",
+      "title": "京都市立芸大の跡地、売りに出されるもなかなか買い手がつかず…土壌から検出されたカ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ミュージックビデオ配信サービス「Vevo」　2027年3月末に事業終了、すべての",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
+      "title": "大阪 天気",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "soxl",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ノーベル賞",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "スポーツカー",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ],
   "note_top10": [
@@ -113,31 +113,13 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "コンサルがとある造船所の構内食堂を廃止して仕出し弁当に…近隣にある構内でいつでも",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「INMU KING」を踊る小学生がテレビで放送されてしまい、TVer配信で差し",
+      "title": "京都市立芸大の跡地、売りに出されるもなかなか買い手がつかず…土壌から検出されたカ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
       "title": "ここ数年で入社してきた20代の子たち、みんな頻繁に「寝坊した」とか言って平気な顔",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "恋人同士で健診、「妊娠3か月」と告げた途端に彼氏がブチ切れて「誰の子だ！3か月前",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "『台湾が好きが薄っぺらい』と何気なくTwitterに書き込んだらルイズコピペの台",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -149,21 +131,39 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "卒論でオオグソクムシを研究しようとしたら教授に「生体を捕まえてくることができない",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "title": "有楽町線",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     },
     {
-      "title": "「干し柿をアールグレイに漬けて、ギリシャヨーグルトと塩1つまみで食べる」という禁",
+      "title": "北村総一朗『ブログ仲間の皆様へ』",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "いなば猫用フード、農水省の検査で「かび毒」が上限値の2倍超を検出。一般飼い主に未",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "明らかにAIを使った営業電話がかかってきたので返事するかわりに卑猥なこと言い続け",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "即買いピック譚 第1章｜GID キュートシリーズ 全8種 うめおにぎり、猫の手、",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "卒論でオオグソクムシを研究しようとしたら教授に「生体を捕まえてくることができない",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "Chiact",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     }
   ]
