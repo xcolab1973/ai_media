@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-09T15:01:50+0900",
+    "generated_at": "2026-12-10T00:17:28+0900",
     "record_count": 28,
-    "source_total_in_db": 1839,
+    "source_total_in_db": 1840,
     "provenance_breakdown": {
-      "evidence": 1193,
+      "evidence": 1194,
       "pain_seed": 646
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_0fd94981c476",
+      "trend_term": "ボトックス代替品の臨床比較",
+      "raw_title": "AEON バイオファーマ、ABP-450とボトックスの比較データを新たに発表 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+      "summary": "AEON バイオファーマがABP-450とボトックスの比較データを新たに発表。医療用製剤の臨床評価情報。",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GYWRFVVBiZUcyREhUeHA5NDU1T3JQeG9scUk2Y1diRTdSVUlVQ2lFQUFZSXZLQ3hTRzhUZ0o5VXRjSXVWUUI3UFhxZTB2emtYQmYwQ2xyNHJNYWkwZGtqWGozOWhrZmhVVEIxQVFwdk0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GYWRFVVBiZUcyREhUeHA5NDU1T3JQeG9scUk2Y1diRTdSVUlVQ2lFQUFZSXZLQ3hTRzhUZ0o5VXRjSXVWUUI3UFhxZTB2emtYQmYwQ2xyNHJNYWkwZGtqWGozOWhrZmhVVEIxQVFwdk0?oc=5",
+      "source_name": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+      "monitor_id": "bm-injection-trend",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-15T00:17:09+0900",
+      "status": "candidate",
+      "created_at": "2026-12-10T00:17:09+0900"
+    },
     {
       "seed_id": "seed_140e3fe60889",
       "trend_term": "再生医療発想のスキンケア開発",
@@ -353,24 +371,6 @@
       "valid_until": "2026-12-10T11:59:59+0900",
       "status": "candidate",
       "created_at": "2026-12-05T11:59:59+0900"
-    },
-    {
-      "seed_id": "seed_7c3d4f118a95",
-      "trend_term": "耐性付きにくいボトックス新製品",
-      "raw_title": "【ベンスクリニック横浜院】新登場！韓国発の耐性が付きにくいボトックス「ティエムバス」を11月末より提供開始予定 - Infoseek",
-      "summary": "韓国発の新型ボトックス製剤「ティエムバス」が11月末より提供開始予定。耐性が付きにくいという特性が特徴。",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04dVFUSVhEaVR3UU52YjB6Uk9KeWhUVzZxbkFQVEl5Q1pqN29lOXJLTVpPclpGUXMwLVdtODJLLXA0SzBwVHJocGhVRy0xYzVVdU50U1ByUVN2VWdqSy1JNEVhNGVkbVg4TURFbVhTYkxwUQ?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04dVFUSVhEaVR3UU52YjB6Uk9KeWhUVzZxbkFQVEl5Q1pqN29lOXJLTVpPclpGUXMwLVdtODJLLXA0SzBwVHJocGhVRy0xYzVVdU50U1ByUVN2VWdqSy1JNEVhNGVkbVg4TURFbVhTYkxwUQ?oc=5",
-      "source_name": "Infoseek",
-      "monitor_id": "bm-injection-trend",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-09T19:45:54+0900",
-      "status": "candidate",
-      "created_at": "2026-12-04T19:45:54+0900"
     },
     {
       "seed_id": "seed_ca7926599916",
