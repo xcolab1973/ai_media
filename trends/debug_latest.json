@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:48:00+09:00",
+  "generated_at": "2026-12-09T15:07:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,154 +16,154 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 10,
-    "dedup_excluded": 11,
-    "passed_total": 111,
+    "neg_excluded": 6,
+    "dedup_excluded": 12,
+    "passed_total": 114,
     "b2b_category_counts": {
       "yahoo_realtime": 37,
+      "news_web": 11,
+      "google_trends": 10,
       "x_realtime": 6,
-      "google_trends": 9,
-      "yahoo_news_ranking": 3,
-      "news_web": 15
+      "yahoo_news_ranking": 6
     }
   },
   "note_category_counts": {
-    "social_reaction": 24,
-    "personal_story": 3,
+    "social_reaction": 33,
+    "personal_story": 1,
     "opinion": 9,
-    "medical_science": 3,
-    "hard_fact": 23,
-    "policy": 8
+    "hard_fact": 22,
+    "policy": 3,
+    "medical_science": 2
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 24,
-    "opinion": 9,
-    "policy": 8,
-    "medical_science": 3,
+    "social_reaction": 33,
     "hard_fact": 23,
-    "personal_story": 3
+    "personal_story": 1,
+    "opinion": 9,
+    "policy": 3,
+    "medical_science": 1
   },
   "b2b_top10": [
     {
-      "title": "息子の不調の相談で担任と電話の約束、「13:30〜14:30の間なら大丈夫」と言",
+      "title": "コンサルがとある造船所の構内食堂を廃止して仕出し弁当に…近隣にある構内でいつでも",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "「無料にしても新規客が来ない」という演劇の集客難に、何度も集客に失敗してきたマジ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ミュージックビデオ配信サービス「Vevo」　2027年3月末に事業終了、すべての",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "三井住友信託銀 5年ルール廃止へ",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_topics",
+      "topic_category": "hard_fact"
     },
     {
       "title": "「INMU KING」を踊る小学生がテレビで放送されてしまい、TVer配信で差し",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「普通にクレーム案件」1万円のカニ食べ放題が30分で“強制終了”、返金されず…し",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "Suica新キャラ”紫うさぎ”、「モバイルSuica」などに登場へ - TRAI",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "三井住友信託銀行 住宅ローン",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ロンドン",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "jr東日本",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ドイツで「極右」州政権誕生 第2次大戦後初",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "50歳近くなのにパートの面接に行くと必ず「将来的に正社員になること考えられますか",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "小学生ぐらいの時にめっちゃハマってた石の見た目したチョコ久々に食いたくなってきた",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    }
-  ],
-  "note_top10": [
-    {
-      "title": "息子の不調の相談で担任と電話の約束、「13:30〜14:30の間なら大丈夫」と言",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「INMU KING」を踊る小学生がテレビで放送されてしまい、TVer配信で差し",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「普通にクレーム案件」1万円のカニ食べ放題が30分で“強制終了”、返金されず…し",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "Suica新キャラ”紫うさぎ”、「モバイルSuica」などに登場へ - TRAI",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "50歳近くなのにパートの面接に行くと必ず「将来的に正社員になること考えられますか",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "小学生ぐらいの時にめっちゃハマってた石の見た目したチョコ久々に食いたくなってきた",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "おしゃれ系カフェにありがちな「不定期で開店（休業）します！開いてる日はインスタか",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「パリで日本人にしか部屋を貸さない大家さんがいた」仲介の不動産屋さんに訊くと、過",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "男性が重りをつけて行う妊婦体験に、母が「鶏卵を一週間ほど、絶対に割らないようお腹",
+      "title": "YouTuber界隈で動画編集をやってる男のリアルを描いた読み切りマンガ「界隈」",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "大人向けファンタジー小説を集めているのですが「児童文学じゃない」「内容は難しい」",
+      "title": "年収480万",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "「普通にクレーム案件」1万円のカニ食べ放題が30分で“強制終了”、返金されず…し",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "高木豊",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "天皇杯 バレー",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    }
+  ],
+  "note_top10": [
+    {
+      "title": "コンサルがとある造船所の構内食堂を廃止して仕出し弁当に…近隣にある構内でいつでも",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「無料にしても新規客が来ない」という演劇の集客難に、何度も集客に失敗してきたマジ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「INMU KING」を踊る小学生がテレビで放送されてしまい、TVer配信で差し",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "YouTuber界隈で動画編集をやってる男のリアルを描いた読み切りマンガ「界隈」",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "「普通にクレーム案件」1万円のカニ食べ放題が30分で“強制終了”、返金されず…し",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "記憶力がだいぶ衰えてきている母の家に行って「朝ごはん食べた？」と尋ねたら、冷静な",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "管理会社とは全く無関係ながら、マンションのエントランスに管理会社からの通知めいた",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "関芳弘文科相 統一教会のパー券購入&文鮮明への献花《内部資料を公開！》 | 週",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "三体もヘイルメアリーも読んでるけど、そもそものきっかけは友人に勧められた『天冥の",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "韓国でおいしそうなインスタント麺を買ってきた！だが画像を見て韓国人が「本当に辛い",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
