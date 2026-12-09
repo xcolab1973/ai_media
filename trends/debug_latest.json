@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:07:00+09:00",
+  "generated_at": "2026-12-09T22:40:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,34 +16,40 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 6,
-    "dedup_excluded": 12,
+    "neg_excluded": 8,
+    "dedup_excluded": 10,
     "passed_total": 114,
     "b2b_category_counts": {
-      "yahoo_realtime": 37,
-      "news_web": 11,
+      "yahoo_realtime": 36,
       "google_trends": 10,
-      "x_realtime": 6,
-      "yahoo_news_ranking": 6
+      "x_realtime": 7,
+      "yahoo_news_ranking": 4,
+      "news_web": 13
     }
   },
   "note_category_counts": {
-    "social_reaction": 33,
+    "social_reaction": 31,
+    "opinion": 10,
     "personal_story": 1,
-    "opinion": 9,
+    "policy": 4,
     "hard_fact": 22,
-    "policy": 3,
     "medical_science": 2
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 33,
+    "policy": 4,
+    "social_reaction": 31,
     "hard_fact": 23,
+    "opinion": 10,
     "personal_story": 1,
-    "opinion": 9,
-    "policy": 3,
     "medical_science": 1
   },
   "b2b_top10": [
+    {
+      "title": "食品価格「消費減税分下がらず」68%　経済学者、効果を疑問視 - 日本経済新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
     {
       "title": "コンサルがとある造船所の構内食堂を廃止して仕出し弁当に…近隣にある構内でいつでも",
       "source_category": "yahoo_realtime",
@@ -51,7 +57,43 @@
       "topic_category": "social_reaction"
     },
     {
+      "title": "YouTubeでおなじみのMV配信大手「Vevo」が事業終了へ　17年の歴史に幕",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
+    {
       "title": "「無料にしても新規客が来ない」という演劇の集客難に、何度も集客に失敗してきたマジ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「INMU KING」を踊る小学生がテレビで放送されてしまい、TVer配信で差し",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "インフルエンザ",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "河合優実",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "富山市",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ここ数年で入社してきた20代の子たち、みんな頻繁に「寝坊した」とか言って平気な顔",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -61,57 +103,9 @@
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "hard_fact"
-    },
-    {
-      "title": "三井住友信託銀 5年ルール廃止へ",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_topics",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "「INMU KING」を踊る小学生がテレビで放送されてしまい、TVer配信で差し",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "YouTuber界隈で動画編集をやってる男のリアルを描いた読み切りマンガ「界隈」",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "年収480万",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "「普通にクレーム案件」1万円のカニ食べ放題が30分で“強制終了”、返金されず…し",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "高木豊",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "天皇杯 バレー",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
     }
   ],
   "note_top10": [
-    {
-      "title": "コンサルがとある造船所の構内食堂を廃止して仕出し弁当に…近隣にある構内でいつでも",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
     {
       "title": "「無料にしても新規客が来ない」という演劇の集客難に、何度も集客に失敗してきたマジ",
       "source_category": "yahoo_realtime",
@@ -119,49 +113,55 @@
       "topic_category": "social_reaction"
     },
     {
+      "title": "コンサルがとある造船所の構内食堂を廃止して仕出し弁当に…近隣にある構内でいつでも",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "「INMU KING」を踊る小学生がテレビで放送されてしまい、TVer配信で差し",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "YouTuber界隈で動画編集をやってる男のリアルを描いた読み切りマンガ「界隈」",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "「普通にクレーム案件」1万円のカニ食べ放題が30分で“強制終了”、返金されず…し",
+      "title": "ここ数年で入社してきた20代の子たち、みんな頻繁に「寝坊した」とか言って平気な顔",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "記憶力がだいぶ衰えてきている母の家に行って「朝ごはん食べた？」と尋ねたら、冷静な",
+      "title": "恋人同士で健診、「妊娠3か月」と告げた途端に彼氏がブチ切れて「誰の子だ！3か月前",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "管理会社とは全く無関係ながら、マンションのエントランスに管理会社からの通知めいた",
+      "title": "『台湾が好きが薄っぺらい』と何気なくTwitterに書き込んだらルイズコピペの台",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "関芳弘文科相 統一教会のパー券購入&文鮮明への献花《内部資料を公開！》 | 週",
+      "title": "高騰中の野菜だけで｢1日350g｣とる必要はない…管理栄養士が｢野菜の代わりに数",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "三体もヘイルメアリーも読んでるけど、そもそものきっかけは友人に勧められた『天冥の",
+      "title": "卒論でオオグソクムシを研究しようとしたら教授に「生体を捕まえてくることができない",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「干し柿をアールグレイに漬けて、ギリシャヨーグルトと塩1つまみで食べる」という禁",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "韓国でおいしそうなインスタント麺を買ってきた！だが画像を見て韓国人が「本当に辛い",
+      "title": "明らかにAIを使った営業電話がかかってきたので返事するかわりに卑猥なこと言い続け",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
