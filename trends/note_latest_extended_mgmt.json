@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T06:29:23+09:00",
- "valid_until": "2026-12-23T01:50:03+09:00",
+ "generated_at": "2026-12-09T18:36:49+09:00",
+ "valid_until": "2026-12-23T18:34:44+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
  "account_id": "default",
@@ -8,10 +8,10 @@
  "total_count": 22,
  "merge": {
   "parent": "mgmt",
-  "from_current": 23,
+  "from_current": 22,
   "from_new": 1,
-  "expired_pruned": 2,
-  "retention_dropped": 0,
+  "expired_pruned": 0,
+  "retention_dropped": 1,
   "genres": 3,
   "retention_per_genre": 8
  },
@@ -438,6 +438,36 @@
   },
   {
    "source_category": "news_web",
+   "raw_title": "評価面談で部下が納得しない理由｜フィードバックの順番と伝え方",
+   "url": "https://career-crea.co.jp/hyouka-mendan/",
+   "summary": "評価面談で部下が納得しにくい理由と、フィードバックを伝える順番・話し方を扱う記事。年末の評価・賞与面談で、経営者や管理職が「どう伝えるか」で迷う場面の参考になる。",
+   "signal_type": "evergreen",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "opinion",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "mgmt-orga",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "career-crea",
+    "expert_origin": false,
+    "search_query": "年末 採用 内定辞退 人事評価 賞与 面談 中小企業 社長 部下 どう伝える 2026",
+    "freshness": "evergreen",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-23T18:34:44+09:00",
+   "validity_days": 14
+  },
+  {
+   "source_category": "news_web",
    "raw_title": "辞める人から学ぶ「退職面談」の進め方",
    "url": "https://note.com/lush_eider8738/n/n7be5c2a5d70c",
    "summary": "地方中小企業向けに、退職面談から組織課題を拾う進め方を紹介する記事。",
@@ -644,36 +674,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-19T16:37:09+09:00",
-   "validity_days": 14
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "令和8年分（2026年）年末調整の変更点は？税制改正内容と給与計算のポイント",
-   "url": "https://mag.smarthr.jp/hr/procedure/nencho-reiwa8nen/",
-   "summary": "基礎控除の改正は令和8年12月の年末調整から適用、扶養親族等の所得要件の改正は12月1日以後支払の給与から。11月までの給与は従来の源泉徴収税額表を使う。給与のみの場合の特定親族の上限は給与収入197万円など区分が変わる。（本文確認済）",
-   "signal_type": "trend",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "hard_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "mgmt-orga",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "SmartHR Mag.",
-    "expert_origin": true,
-    "search_query": "年末 賞与 社会保険料 人事担当 2026年12月 令和8年 改正 施行 採用 労務",
-    "freshness": "fresh",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-15T16:36:46+09:00",
    "validity_days": 14
   }
  ]
