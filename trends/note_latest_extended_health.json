@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T16:38:43+09:00",
- "valid_until": "2026-12-24T16:36:27+09:00",
+ "generated_at": "2026-12-11T06:29:43+09:00",
+ "valid_until": "2026-12-25T06:26:30+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
  "account_id": "default",
@@ -9,9 +9,9 @@
  "merge": {
   "parent": "health",
   "from_current": 40,
-  "from_new": 4,
+  "from_new": 1,
   "expired_pruned": 0,
-  "retention_dropped": 4,
+  "retention_dropped": 1,
   "genres": 5,
   "retention_per_genre": 8
  },
@@ -258,6 +258,36 @@
   },
   {
    "source_category": "news_web",
+   "raw_title": "2026年6月からCPAP治療の保険適用が拡大｜いびき・眠気・高血圧は睡眠時無呼吸症候群かもしれません",
+   "url": "https://kida-clinic.jp/blog/2026%E5%B9%B46%E6%9C%88%E3%81%8B%E3%82%89cpap%E6%B2%BB%E7%99%82%E3%81%AE%E4%BF%9D%E9%99%BA%E9%81%A9%E7%94%A8%E3%81%8C%E6%8B%A1%E5%A4%A7%EF%BD%9C%E3%81%84%E3%81%B3%E3%81%8D%E3%83%BB%E7%9C%A0%E6%B0%97",
+   "summary": "いびき・日中の眠気・高血圧がある人が、過去に基準外だった場合でも再検査で保険適用になる可能性がある、という切り口のクリニック解説。",
+   "signal_type": "trend",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "soft_fact",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "health-sleep",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "きだクリニック",
+    "expert_origin": true,
+    "search_query": "睡眠 令和8年 改正 睡眠時無呼吸 受診 保険",
+    "freshness": "fresh",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-25T06:26:30+09:00",
+   "validity_days": 14
+  },
+  {
+   "source_category": "news_web",
    "raw_title": "【ドクターハッシー/内科医 橋本将吉の健康コンパス】第21回 忙しい年末を乗り切る「入浴と睡眠」の質向上術",
    "url": "https://ranrun.jp/healthcare/year-end-bathing-sleep-quality/",
    "summary": "年末の忙しい時期の入浴と睡眠の整え方。就寝1〜2時間前に38〜40℃で15分程度、時間がない日は足湯、飲酒は就寝3時間前まで、寝室は18〜22℃・湿度50〜60%が目安と紹介。（本文確認済）",
@@ -464,36 +494,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-19T06:26:35+09:00",
-   "validity_days": 14
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "年末年始に眠りのリズムが乱れるのはなぜ？夜更かし・寝だめ・お酒と正月明けの眠れなさの立て直し方（みなとメンタルクリニック）",
-   "url": "https://minato-mental.com/blog/new-year-sleep-rhythm/",
-   "summary": "精神科医が、年末年始の夜更かし・寝だめ・飲酒で睡眠リズムが乱れる理由と、正月明けの立て直し方を解説する記事。",
-   "signal_type": "evergreen",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "soft_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "health-sleep",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "みなとメンタルクリニック",
-    "expert_origin": true,
-    "search_query": "年末年始 睡眠リズム 乱れ 戻し方 忘年会 寝不足 対策",
-    "freshness": "evergreen",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-15T06:26:45+09:00",
    "validity_days": 14
   },
   {

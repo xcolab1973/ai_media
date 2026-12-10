@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:38:43+09:00",
+ "generated_at": "2026-12-11T06:29:44+09:00",
  "valid_until": "2026-12-24T06:28:03+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
@@ -9,9 +9,9 @@
  "merge": {
   "parent": "sports",
   "from_current": 16,
-  "from_new": 2,
+  "from_new": 1,
   "expired_pruned": 0,
-  "retention_dropped": 2,
+  "retention_dropped": 1,
   "genres": 2,
   "retention_per_genre": 8
  },
@@ -258,6 +258,36 @@
   },
   {
    "source_category": "news_web",
+   "raw_title": "TV放送/JFATV｜天皇杯 JFA 第106回全日本サッカー選手権大会",
+   "url": "https://www.jfa.jp/match/emperorscup_2026/tv.html",
+   "summary": "JFA公式の天皇杯放送案内。決勝は2027年1月1日、NHK総合で13:30から生放送、キックオフ13:45予定。準決勝は12月27日にNHK総合とEテレで放送。放送・配信は変更の場合あり。（本文確認済）",
+   "signal_type": "trend",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "official_instruction",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "sports-watch",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "JFA.jp（日本サッカー協会）",
+    "expert_origin": true,
+    "search_query": "年末年始 スポーツ観戦 2026-27 高校サッカー 高校ラグビー 天皇杯 日程 テレビ 配信 どこで見る",
+    "freshness": "fresh",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-16T06:28:05+09:00",
+   "validity_days": 5
+  },
+  {
+   "source_category": "news_web",
    "raw_title": "第105回高校サッカー選手権（2026年度）の配信・無料視聴まとめ",
    "url": "https://mikasupo.com/high-school-soccer-streaming/",
    "summary": "2026年12月28日開幕、決勝は2027年1月11日予定。全国大会はTVerとSPORTS BULLで無料ライブ配信と案内。見逃し配信は第105回では明記なし、公式で要確認（本文確認済）",
@@ -464,36 +494,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-14T06:28:40+09:00",
-   "validity_days": 5
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "第106回全国高等学校ラグビーフットボール大会 チケット情報のお知らせ",
-   "url": "https://rugby-kansai.or.jp/news/201350/",
-   "summary": "花園（東大阪）の大会は2026/12/27〜2027/1/7。前売は12/6 10時開始。多くは日付指定の自由席（一般1,500円前売/2,000円当日、高校生500円）。1/3準々決勝のみ中央メイン指定席3,000円。返金・再発行不可、席取り禁止。（本文確認済）",
-   "signal_type": "trend",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "official_instruction",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "sports-watch",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "関西ラグビーフットボール協会",
-    "expert_origin": true,
-    "search_query": "冬の高校サッカー 全国高校ラグビー 花園 2026年度 観戦 チケット 初心者 ルール 見方",
-    "freshness": "fresh",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-14T01:51:04+09:00",
    "validity_days": 5
   }
  ]
