@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:45:00+09:00",
+  "generated_at": "2026-12-10T12:45:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,90 +16,90 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 8,
-    "dedup_excluded": 9,
-    "passed_total": 115,
+    "neg_excluded": 10,
+    "dedup_excluded": 10,
+    "passed_total": 112,
     "b2b_category_counts": {
-      "yahoo_realtime": 36,
+      "yahoo_realtime": 37,
+      "x_realtime": 6,
       "google_trends": 10,
-      "news_web": 12,
-      "yahoo_news_ranking": 4,
-      "x_realtime": 8
+      "news_web": 13,
+      "yahoo_news_ranking": 4
     }
   },
   "note_category_counts": {
-    "social_reaction": 25,
+    "social_reaction": 19,
+    "personal_story": 4,
+    "medical_science": 4,
     "opinion": 10,
-    "personal_story": 3,
-    "policy": 7,
-    "hard_fact": 23,
-    "medical_science": 2
+    "hard_fact": 25,
+    "policy": 8
   },
   "b2b_topic_category_counts": {
+    "hard_fact": 26,
+    "social_reaction": 19,
     "policy": 8,
-    "social_reaction": 25,
-    "hard_fact": 23,
     "opinion": 10,
-    "personal_story": 3,
-    "medical_science": 1
+    "medical_science": 3,
+    "personal_story": 4
   },
   "b2b_top10": [
     {
-      "title": "食品価格「消費減税分下がらず」68%　経済学者、効果を疑問視 - 日本経済新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "「無料にしても新規客が来ない」という演劇の集客難に、何度も集客に失敗してきたマジ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "米NY市長が1.3兆円規模の増税案 富裕層と大企業を対象に",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "YouTubeでおなじみのMV配信大手「Vevo」が事業終了へ　17年の歴史に幕",
+      "title": "【独自】「“訓練”中のけがは自己責任｣と説明　松本市で企画の陸自OBら、危険性認",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "hard_fact"
     },
     {
-      "title": "有楽町線",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "写真コンテストの佳作がAIと疑われたことが原因で炎上、主催者側がAIではないと弁",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     },
     {
-      "title": "京都市立芸大の跡地、売りに出されるもなかなか買い手がつかず…土壌から検出されたカ",
+      "title": "死亡の２０代自衛官「私的訓練」後に自力で歩けず…発覚逃れか、他の隊員ら「血圧安定",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "週3日のほぼ最低時給の事務員パート面接で、先方からは「ぜひ来てほしい」とのことだ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "大阪 天気",
+      "title": "「税」のカタチ：影響無視できない　「失われた30年」と消費税というペナルティー ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "スクイーズ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "soxl",
+      "title": "iis 脆弱性",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ノーベル賞",
+      "title": "面接で課長さんから「電車での傘の忘れ物が多いので改善したい場合、傘の忘れ物をなく",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "硤合憲三 ノーベル賞",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "スポーツカー",
+      "title": "トヨタヴェルブリッツ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,61 +107,61 @@
   ],
   "note_top10": [
     {
-      "title": "「無料にしても新規客が来ない」という演劇の集客難に、何度も集客に失敗してきたマジ",
+      "title": "写真コンテストの佳作がAIと疑われたことが原因で炎上、主催者側がAIではないと弁",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "週3日のほぼ最低時給の事務員パート面接で、先方からは「ぜひ来てほしい」とのことだ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "京都市立芸大の跡地、売りに出されるもなかなか買い手がつかず…土壌から検出されたカ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ここ数年で入社してきた20代の子たち、みんな頻繁に「寝坊した」とか言って平気な顔",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "高騰中の野菜だけで｢1日350g｣とる必要はない…管理栄養士が｢野菜の代わりに数",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "有楽町線",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "北村総一朗『ブログ仲間の皆様へ』",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "みんなの「今年買ってよかったもの」って何？「間違いなくレコルト」「TLで多くの人",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "personal_story"
     },
     {
-      "title": "いなば猫用フード、農水省の検査で「かび毒」が上限値の2倍超を検出。一般飼い主に未",
+      "title": "面接で課長さんから「電車での傘の忘れ物が多いので改善したい場合、傘の忘れ物をなく",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "即買いピック譚 第1章｜GID キュートシリーズ 全8種 うめおにぎり、猫の手、",
+      "title": "混んでる電車で、女性がデカいおにぎりを食べ始めて「マジかよ」と思ったが、その後の",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "卒論でオオグソクムシを研究しようとしたら教授に「生体を捕まえてくることができない",
+      "title": "眼科業者さんに、来年のカレンダーまだ？と聞いたら『クアラルンプール原則で配布でき",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "medical_science"
+    },
+    {
+      "title": "大学のカフェに行ったら、KADOKAWAの偉い人が就職説明会をやっていて「KAD",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "預かったブリを無断で売り、被害者を閉め出そうとした長崎魚市 ―― 公設市場でこれ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "Chiact",
+      "title": "Mac用パッケージマネージャーHomebrewの公式GUIアプリ「BrewUI」",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "【ニッポンの宝】草原の美しい単成火山で富士山や伊豆諸島の絶景を",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
