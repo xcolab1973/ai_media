@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:45:00+09:00",
+  "generated_at": "2026-12-10T18:56:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,34 +16,46 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 10,
+    "neg_excluded": 13,
     "dedup_excluded": 10,
-    "passed_total": 112,
+    "passed_total": 109,
     "b2b_category_counts": {
-      "yahoo_realtime": 37,
-      "x_realtime": 6,
+      "x_realtime": 7,
+      "yahoo_realtime": 34,
       "google_trends": 10,
-      "news_web": 13,
+      "news_web": 15,
       "yahoo_news_ranking": 4
     }
   },
   "note_category_counts": {
-    "social_reaction": 19,
-    "personal_story": 4,
-    "medical_science": 4,
+    "social_reaction": 29,
     "opinion": 10,
+    "personal_story": 1,
     "hard_fact": 25,
-    "policy": 8
+    "medical_science": 3,
+    "policy": 2
   },
   "b2b_topic_category_counts": {
+    "social_reaction": 29,
     "hard_fact": 26,
-    "social_reaction": 19,
-    "policy": 8,
     "opinion": 10,
-    "medical_science": 3,
-    "personal_story": 4
+    "medical_science": 2,
+    "personal_story": 1,
+    "policy": 2
   },
   "b2b_top10": [
+    {
+      "title": "今時の排水管は油脂汚れで詰まりやすいので定期的に配管洗浄が必要だと知った→ピーピ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "EU、鶏のケージ飼いと雄ひよこの殺処分禁止へ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
     {
       "title": "【独自】「“訓練”中のけがは自己責任｣と説明　松本市で企画の陸自OBら、危険性認",
       "source_category": "yahoo_realtime",
@@ -51,9 +63,9 @@
       "topic_category": "hard_fact"
     },
     {
-      "title": "写真コンテストの佳作がAIと疑われたことが原因で炎上、主催者側がAIではないと弁",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "のぞいて！ラーメン屋",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
@@ -63,105 +75,93 @@
       "topic_category": "hard_fact"
     },
     {
-      "title": "週3日のほぼ最低時給の事務員パート面接で、先方からは「ぜひ来てほしい」とのことだ",
+      "title": "酒業界ではこの先、生き残るのがワインか？日本酒か？みたいなフェーズはとうに過ぎて",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「税」のカタチ：影響無視できない　「失われた30年」と消費税というペナルティー ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "スクイーズ",
+      "title": "グランプリファイナル 放送予定",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "iis 脆弱性",
+      "title": "mufgスタジアム",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "面接で課長さんから「電車での傘の忘れ物が多いので改善したい場合、傘の忘れ物をなく",
+      "title": "日本の高校生が修学旅行で台湾の学校を訪問する際に日台の生徒同士でプレゼント交換、",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "硤合憲三 ノーベル賞",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "トヨタヴェルブリッツ",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "ブルボンのホワイトロリータの名前の由来を聞いて衝撃を受ける人々「結構適当で草」「",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
     }
   ],
   "note_top10": [
     {
-      "title": "写真コンテストの佳作がAIと疑われたことが原因で炎上、主催者側がAIではないと弁",
+      "title": "今時の排水管は油脂汚れで詰まりやすいので定期的に配管洗浄が必要だと知った→ピーピ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "週3日のほぼ最低時給の事務員パート面接で、先方からは「ぜひ来てほしい」とのことだ",
+      "title": "のぞいて！ラーメン屋",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "みんなの「今年買ってよかったもの」って何？「間違いなくレコルト」「TLで多くの人",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "面接で課長さんから「電車での傘の忘れ物が多いので改善したい場合、傘の忘れ物をなく",
+      "title": "酒業界ではこの先、生き残るのがワインか？日本酒か？みたいなフェーズはとうに過ぎて",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "混んでる電車で、女性がデカいおにぎりを食べ始めて「マジかよ」と思ったが、その後の",
+      "title": "日本の高校生が修学旅行で台湾の学校を訪問する際に日台の生徒同士でプレゼント交換、",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "眼科業者さんに、来年のカレンダーまだ？と聞いたら『クアラルンプール原則で配布でき",
+      "title": "ブルボンのホワイトロリータの名前の由来を聞いて衝撃を受ける人々「結構適当で草」「",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
+      "topic_category": "social_reaction"
     },
     {
-      "title": "大学のカフェに行ったら、KADOKAWAの偉い人が就職説明会をやっていて「KAD",
+      "title": "1992年の雑誌『CREA』アンケート「永遠の少女マンガベスト100」の結果が話",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "預かったブリを無断で売り、被害者を閉め出そうとした長崎魚市 ―― 公設市場でこれ",
+      "title": "取引先のビンゴ大会でUSJのチケットを当てたが、使用済で入場できない→取引先の偉",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "大阪のマンション地下にデータセンター 水温上昇など影響も | NHKニュース",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "Mac用パッケージマネージャーHomebrewの公式GUIアプリ「BrewUI」",
+      "title": "ウクライナ軍参謀本部、ゲラシモフ露軍参謀総長によるプーチン氏への虚偽報告につき謝",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "【ニッポンの宝】草原の美しい単成火山で富士山や伊豆諸島の絶景を",
+      "title": "ヘボコン創始者としてマレーシアに呼ばれたので行ってきた　冗談で始めたイベントが海",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
