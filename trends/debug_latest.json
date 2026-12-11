@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:58:00+09:00",
+  "generated_at": "2026-12-11T09:43:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,32 +16,32 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 8,
-    "dedup_excluded": 12,
-    "passed_total": 112,
+    "neg_excluded": 4,
+    "dedup_excluded": 10,
+    "passed_total": 118,
     "b2b_category_counts": {
-      "yahoo_realtime": 35,
+      "yahoo_realtime": 34,
       "google_trends": 10,
-      "x_realtime": 7,
-      "news_web": 15,
-      "yahoo_news_ranking": 3
+      "x_realtime": 8,
+      "news_web": 13,
+      "yahoo_news_ranking": 5
     }
   },
   "note_category_counts": {
-    "social_reaction": 29,
-    "personal_story": 2,
+    "social_reaction": 25,
+    "personal_story": 6,
     "opinion": 10,
-    "hard_fact": 22,
-    "medical_science": 3,
-    "policy": 4
+    "medical_science": 2,
+    "hard_fact": 19,
+    "policy": 8
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 29,
-    "hard_fact": 22,
+    "social_reaction": 21,
+    "personal_story": 6,
     "opinion": 10,
-    "policy": 6,
-    "personal_story": 2,
-    "medical_science": 1
+    "hard_fact": 23,
+    "medical_science": 1,
+    "policy": 9
   },
   "b2b_top10": [
     {
@@ -51,7 +51,7 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "ABEMAで淫夢の解説をした男（一生の恥）による補足｜たろちん",
+      "title": "今時の排水管は油脂汚れで詰まりやすいので定期的に配管洗浄が必要だと知った→ピーピ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -63,46 +63,46 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "EU、鶏のケージ飼いと雄ひよこの殺処分禁止へ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "のぞいて！ラーメン屋",
+      "title": "ABEMAで淫夢の解説をした男（一生の恥）による補足｜たろちん",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "明日の天気 東京",
+      "title": "むすびの里 - 熊野飛鳥むすびの里",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "鈴木保奈美",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "死亡の２０代自衛官「私的訓練」後に自力で歩けず…発覚逃れか、他の隊員ら「血圧安定",
+      "title": "ReHacQの経営危機について：こうすれば苦境を打開できるのでは？｜🦁",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "北朝鮮、2日連続で弾道ミサイル発射 米韓「非核化目標」に反発か",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "hard_fact"
     },
     {
-      "title": "石原さとみ",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "「日本語の移り変わりすげー」10年以上前の雑誌の中に間違いの方が完全に優勢になっ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     },
     {
-      "title": "ミューバン 2026",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "mp3",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "外国人「白状しなきゃいけないことがある。ラーメンのピンク色の渦巻き模様のやつ、何",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     }
   ],
   "note_top10": [
@@ -113,10 +113,16 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "ABEMAで淫夢の解説をした男（一生の恥）による補足｜たろちん",
+      "title": "今時の排水管は油脂汚れで詰まりやすいので定期的に配管洗浄が必要だと知った→ピーピ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "ReHacQの経営危機について：こうすれば苦境を打開できるのでは？｜🦁",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
     },
     {
       "title": "ホッケ、完全養殖成功　生食も可、北海道白老町 | NEWSjp",
@@ -125,45 +131,39 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "のぞいて！ラーメン屋",
+      "title": "ABEMAで淫夢の解説をした男（一生の恥）による補足｜たろちん",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "総務のお局から呼び出され、「サーバー室のクーラーを夜間だけ止めてください。節電！",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「会えば会うほど薄っぺらい人間性」「心からうんざり」... 女友達からの強烈な絶",
+      "title": "むすびの里 - 熊野飛鳥むすびの里",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "授業で「同性愛者だとカミングアウトされたらどう答えますか？」に対して「別に何も思",
+      "title": "エージェント使って内定が出たところを「辞退する」って言ったらエージェントの人めっ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "personal_story"
     },
     {
-      "title": "アフリカの歴史はどこにあるのか／永原　陽子, 苅谷　康太｜人文・社会科学書 - ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ヤマダデンキの個人情報流出、住所・自宅写真・間取り図などとクリティカルな内容…情",
+      "title": "「日本語の移り変わりすげー」10年以上前の雑誌の中に間違いの方が完全に優勢になっ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "池の水を抜いたら…底から「コナン」出てきた　本物のセル画か　SNSで話題「さすが",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "外国人「白状しなきゃいけないことがある。ラーメンのピンク色の渦巻き模様のやつ、何",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "耳鼻科に置いてあった『動物のお医者さん』の最初だけ読んだけど、これマジで面白いや",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
