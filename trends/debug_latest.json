@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:43:00+09:00",
+  "generated_at": "2026-12-11T15:13:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,40 +16,34 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 4,
-    "dedup_excluded": 10,
-    "passed_total": 118,
+    "neg_excluded": 5,
+    "dedup_excluded": 11,
+    "passed_total": 116,
     "b2b_category_counts": {
-      "yahoo_realtime": 34,
+      "yahoo_realtime": 38,
       "google_trends": 10,
-      "x_realtime": 8,
-      "news_web": 13,
-      "yahoo_news_ranking": 5
+      "x_realtime": 7,
+      "news_web": 14,
+      "yahoo_news_ranking": 1
     }
   },
   "note_category_counts": {
-    "social_reaction": 25,
-    "personal_story": 6,
+    "social_reaction": 24,
+    "personal_story": 5,
     "opinion": 10,
     "medical_science": 2,
-    "hard_fact": 19,
-    "policy": 8
+    "hard_fact": 23,
+    "policy": 6
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 21,
-    "personal_story": 6,
+    "social_reaction": 24,
+    "personal_story": 5,
     "opinion": 10,
     "hard_fact": 23,
-    "medical_science": 1,
-    "policy": 9
+    "policy": 7,
+    "medical_science": 1
   },
   "b2b_top10": [
-    {
-      "title": "「100年後には皆が人工肉を食べていて肉食は中世扱いされる？」→現代畜産が既にS",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
     {
       "title": "今時の排水管は油脂汚れで詰まりやすいので定期的に配管洗浄が必要だと知った→ピーピ",
       "source_category": "yahoo_realtime",
@@ -57,61 +51,61 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "ホッケ、完全養殖成功　生食も可、北海道白老町 | NEWSjp",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ABEMAで淫夢の解説をした男（一生の恥）による補足｜たろちん",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "むすびの里 - 熊野飛鳥むすびの里",
+      "title": "ReHacQの経営危機について：こうすれば苦境を打開できるのでは？｜🦁",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "鈴木保奈美",
+      "title": "ドイツ人を何回か接待した経験上、魚はダメ、肉はそのままがダメ、生野菜はダメみたい",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "警報",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ReHacQの経営危機について：こうすれば苦境を打開できるのでは？｜🦁",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "北朝鮮、2日連続で弾道ミサイル発射 米韓「非核化目標」に反発か",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "「日本語の移り変わりすげー」10年以上前の雑誌の中に間違いの方が完全に優勢になっ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "title": "長嶋 一茂",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     },
     {
       "title": "外国人「白状しなきゃいけないことがある。ラーメンのピンク色の渦巻き模様のやつ、何",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    }
-  ],
-  "note_top10": [
-    {
-      "title": "「100年後には皆が人工肉を食べていて肉食は中世扱いされる？」→現代畜産が既にS",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
+    {
+      "title": "早川書房の3,700点超の電子書籍が最大50％割引の年末年始セールがきたので、S",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "斎藤元彦",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "中国",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ウィシュマ",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    }
+  ],
+  "note_top10": [
     {
       "title": "今時の排水管は油脂汚れで詰まりやすいので定期的に配管洗浄が必要だと知った→ピーピ",
       "source_category": "yahoo_realtime",
@@ -125,43 +119,49 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "ホッケ、完全養殖成功　生食も可、北海道白老町 | NEWSjp",
+      "title": "ドイツ人を何回か接待した経験上、魚はダメ、肉はそのままがダメ、生野菜はダメみたい",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ABEMAで淫夢の解説をした男（一生の恥）による補足｜たろちん",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "むすびの里 - 熊野飛鳥むすびの里",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "エージェント使って内定が出たところを「辞退する」って言ったらエージェントの人めっ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "「日本語の移り変わりすげー」10年以上前の雑誌の中に間違いの方が完全に優勢になっ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
       "title": "外国人「白状しなきゃいけないことがある。ラーメンのピンク色の渦巻き模様のやつ、何",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "早川書房の3,700点超の電子書籍が最大50％割引の年末年始セールがきたので、S",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "嫌がらせへの対処法として「無視する」「反撃しない」とよく言われるけど、それは本当",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "プロ野球選手に早生まれは少ないのか？｜朝日新聞社 メディア研究開発センター",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "「いつもはある2行目が無くて終わった」色々な酷評が集まる壱角家、ついにラーメンY",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "耳鼻科に置いてあった『動物のお医者さん』の最初だけ読んだけど、これマジで面白いや",
+      "title": "いるはずの猫がおらず長時間探し続けた結果こんなところにいた「違和感仕事してくれ」",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ユニクロのブルゾンひっかけて穴空いたので、ユニクロで刺繍してもらった🪡やんのか7",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
