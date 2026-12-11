@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:13:00+09:00",
+  "generated_at": "2026-12-11T20:08:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -17,31 +17,31 @@
       "x_realtime": 10
     },
     "neg_excluded": 5,
-    "dedup_excluded": 11,
-    "passed_total": 116,
+    "dedup_excluded": 12,
+    "passed_total": 115,
     "b2b_category_counts": {
-      "yahoo_realtime": 38,
+      "yahoo_realtime": 37,
       "google_trends": 10,
-      "x_realtime": 7,
-      "news_web": 14,
-      "yahoo_news_ranking": 1
+      "x_realtime": 6,
+      "news_web": 13,
+      "yahoo_news_ranking": 4
     }
   },
   "note_category_counts": {
-    "social_reaction": 24,
-    "personal_story": 5,
-    "opinion": 10,
+    "social_reaction": 23,
+    "personal_story": 3,
+    "opinion": 8,
     "medical_science": 2,
-    "hard_fact": 23,
-    "policy": 6
+    "hard_fact": 27,
+    "policy": 7
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 24,
-    "personal_story": 5,
-    "opinion": 10,
-    "hard_fact": 23,
-    "policy": 7,
-    "medical_science": 1
+    "social_reaction": 23,
+    "opinion": 8,
+    "hard_fact": 28,
+    "medical_science": 1,
+    "personal_story": 3,
+    "policy": 7
   },
   "b2b_top10": [
     {
@@ -51,55 +51,55 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "ReHacQの経営危機について：こうすれば苦境を打開できるのでは？｜🦁",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "ドイツ人を何回か接待した経験上、魚はダメ、肉はそのままがダメ、生野菜はダメみたい",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "警報",
+      "title": "モナキ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "長嶋 一茂",
+      "title": "津田健次郎",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "外国人「白状しなきゃいけないことがある。ラーメンのピンク色の渦巻き模様のやつ、何",
+      "title": "「実家の電気代126,000円」母が払えないと愚痴、原因は同居している兄一家の使",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "早川書房の3,700点超の電子書籍が最大50％割引の年末年始セールがきたので、S",
+      "title": "ユニクロのブルゾンひっかけて穴空いたので、ユニクロで刺繍してもらった🪡やんのか7",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "斎藤元彦",
+      "title": "自衛隊の「私的訓練」事件、小泉防衛相は3等陸尉が死亡した翌日に知らされていたが、",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "浜田雅功",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "中国",
+      "title": "櫻井・有吉 the夜会",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ウィシュマ",
+      "title": "ブラックナイトパレード",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "東京インテリア家具",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -113,10 +113,16 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "ReHacQの経営危機について：こうすれば苦境を打開できるのでは？｜🦁",
+      "title": "「実家の電気代126,000円」母が払えないと愚痴、原因は同居している兄一家の使",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ユニクロのブルゾンひっかけて穴空いたので、ユニクロで刺繍してもらった🪡やんのか7",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
     },
     {
       "title": "ドイツ人を何回か接待した経験上、魚はダメ、肉はそのままがダメ、生野菜はダメみたい",
@@ -125,10 +131,22 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "外国人「白状しなきゃいけないことがある。ラーメンのピンク色の渦巻き模様のやつ、何",
+      "title": "東京大学を「国際卓越研究大学」に認定せず 文科省が結果公表 | NHKニュース",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "【分析】ホワイトハウスが抱える「ナタリー・ハープ」問題　病歴に疑念、FRBに利下",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「僕はいつか武道館に行きます！」と言っていた路上ミュージシャン、彼は売れなかった",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "personal_story"
     },
     {
       "title": "早川書房の3,700点超の電子書籍が最大50％割引の年末年始セールがきたので、S",
@@ -137,31 +155,13 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "嫌がらせへの対処法として「無視する」「反撃しない」とよく言われるけど、それは本当",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "プロ野球選手に早生まれは少ないのか？｜朝日新聞社 メディア研究開発センター",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "「いつもはある2行目が無くて終わった」色々な酷評が集まる壱角家、ついにラーメンY",
+      "title": "氷河期新卒時代は妙に圧迫面接が流行っていた話…「社名こそ出せないが」からほのめか",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "いるはずの猫がおらず長時間探し続けた結果こんなところにいた「違和感仕事してくれ」",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ユニクロのブルゾンひっかけて穴空いたので、ユニクロで刺繍してもらった🪡やんのか7",
+      "title": "夫が『ノーベル賞の晩餐会って4時間くらいあるらしい、耐えられへん…知らん人に囲ま",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
