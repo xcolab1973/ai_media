@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:08:00+09:00",
+  "generated_at": "2026-12-12T02:09:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,90 +16,89 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 5,
-    "dedup_excluded": 12,
+    "neg_excluded": 6,
+    "dedup_excluded": 11,
     "passed_total": 115,
     "b2b_category_counts": {
-      "yahoo_realtime": 37,
+      "yahoo_realtime": 36,
       "google_trends": 10,
-      "x_realtime": 6,
-      "news_web": 13,
-      "yahoo_news_ranking": 4
+      "x_realtime": 7,
+      "yahoo_news_ranking": 3,
+      "news_web": 14
     }
   },
   "note_category_counts": {
-    "social_reaction": 23,
+    "social_reaction": 22,
     "personal_story": 3,
-    "opinion": 8,
-    "medical_science": 2,
-    "hard_fact": 27,
-    "policy": 7
+    "opinion": 9,
+    "policy": 6,
+    "hard_fact": 29,
+    "medical_science": 1
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 23,
-    "opinion": 8,
+    "policy": 8,
+    "social_reaction": 22,
     "hard_fact": 28,
-    "medical_science": 1,
-    "personal_story": 3,
-    "policy": 7
+    "opinion": 9,
+    "personal_story": 3
   },
   "b2b_top10": [
     {
-      "title": "今時の排水管は油脂汚れで詰まりやすいので定期的に配管洗浄が必要だと知った→ピーピ",
+      "title": "防衛費5年間66.3兆円、首相が表明　法人税増税を検討 - 日本経済新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "資〇堂の面接の時、「社会人として相応しい格好で」と言われスーツで言ったら人事部長",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "モナキ",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "津田健次郎",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "「実家の電気代126,000円」母が払えないと愚痴、原因は同居している兄一家の使",
+      "title": "車に忘れ物を取りに行ったらブレーキランプが光ってる→ふと運転席の足元を見て驚愕「",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ユニクロのブルゾンひっかけて穴空いたので、ユニクロで刺繍してもらった🪡やんのか7",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "自衛隊の「私的訓練」事件、小泉防衛相は3等陸尉が死亡した翌日に知らされていたが、",
+      "title": "講談社の「懸賞未発送」報道に、かつて講談社の編集部でバイトしていたという人が実情",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "hard_fact"
     },
     {
-      "title": "浜田雅功",
+      "title": "東出昌大",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "櫻井・有吉 the夜会",
+      "title": "大学受験",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ブラックナイトパレード",
+      "title": "近くのお寺で巫女さんの募集をしていたので電話で応募→年齢を聞かれ正直に答えたら「",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "彼女いる男とめっちゃ仲良くて、彼女の方とも仲良いし他の人にも何も言われなかったか",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ジャンプフェスタ 2027",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "東京インテリア家具",
+      "title": "坂元達裕",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,63 +106,63 @@
   ],
   "note_top10": [
     {
-      "title": "今時の排水管は油脂汚れで詰まりやすいので定期的に配管洗浄が必要だと知った→ピーピ",
+      "title": "資〇堂の面接の時、「社会人として相応しい格好で」と言われスーツで言ったら人事部長",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「実家の電気代126,000円」母が払えないと愚痴、原因は同居している兄一家の使",
+      "title": "車に忘れ物を取りに行ったらブレーキランプが光ってる→ふと運転席の足元を見て驚愕「",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ユニクロのブルゾンひっかけて穴空いたので、ユニクロで刺繍してもらった🪡やんのか7",
+      "title": "近くのお寺で巫女さんの募集をしていたので電話で応募→年齢を聞かれ正直に答えたら「",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "彼女いる男とめっちゃ仲良くて、彼女の方とも仲良いし他の人にも何も言われなかったか",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "なぜ頭の悪い人は東京に住みたがるのか｜✹✹☆",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ドイツ人を何回か接待した経験上、魚はダメ、肉はそのままがダメ、生野菜はダメみたい",
+      "title": "パンチくん死ぬ「そばにはお母さん代わりのぬいぐるみが…」今月9日ごろから食欲不振",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "マンション地下にデータセンター　住民が室温・水温上昇を業者に訴え：朝日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "亀田の柿の種をを買ったら可愛い漫画がついていたので読んでみたら「ラブリーすぎてと",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ガチで効く健康的で健全なストレス解消法10選｜tom!0.／とみお。",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
     },
     {
       "title": "東京大学を「国際卓越研究大学」に認定せず 文科省が結果公表 | NHKニュース",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "【分析】ホワイトハウスが抱える「ナタリー・ハープ」問題　病歴に疑念、FRBに利下",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「僕はいつか武道館に行きます！」と言っていた路上ミュージシャン、彼は売れなかった",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "早川書房の3,700点超の電子書籍が最大50％割引の年末年始セールがきたので、S",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "氷河期新卒時代は妙に圧迫面接が流行っていた話…「社名こそ出せないが」からほのめか",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "夫が『ノーベル賞の晩餐会って4時間くらいあるらしい、耐えられへん…知らん人に囲ま",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
