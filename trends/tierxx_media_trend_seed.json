@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-11T20:04:24+0900",
+    "generated_at": "2026-12-12T03:33:21+0900",
     "record_count": 29,
-    "source_total_in_db": 1859,
+    "source_total_in_db": 1860,
     "provenance_breakdown": {
-      "evidence": 1211,
+      "evidence": 1212,
       "pain_seed": 648
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_ce7cf2274482",
+      "trend_term": "韓国発hADM配合スキンブースター",
+      "raw_title": "【2026年ベンスクリニック名古屋院】韓国で話題のhADM配合スキンブースター「リトゥオ（Re2O）」に続き「ティシボ（TISSIVO）」の導入 - 美ST ONLINE",
+      "summary": "ベンスクリニック名古屋院が韓国発のhADM配合スキンブースター「ティシボ（TISSIVO）」を2026年に導入。同院は「リトゥオ（Re2O）」に続く導入。",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QYVlOQVF0ejBTaVJPRG1zSG1LNUhmdUExTlJGSTZELUFxVHNqZDZ2UkJ5NnhFLUY0aTdyRmxhQ1FGYVU4QUhYT1RtQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QYVlOQVF0ejBTaVJPRG1zSG1LNUhmdUExTlJGSTZELUFxVHNqZDZ2UkJ5NnhFLUY0aTdyRmxhQ1FGYVU4QUhYT1RtQQ?oc=5",
+      "source_name": "美ST ONLINE",
+      "monitor_id": "bm-injection-trend",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-17T03:32:37+0900",
+      "status": "candidate",
+      "created_at": "2026-12-12T03:32:37+0900"
+    },
     {
       "seed_id": "seed_0974a1f3112a",
       "trend_term": "新院開院の相次ぐ展開",
@@ -407,24 +425,6 @@
       "valid_until": "2026-12-14T15:01:39+0900",
       "status": "candidate",
       "created_at": "2026-12-09T15:01:39+0900"
-    },
-    {
-      "seed_id": "seed_f35b8d50e1fc",
-      "trend_term": "ハラール認証ボトックス",
-      "raw_title": "CKD BiO、ハラール認証ボトックス製剤がインドネシアで承認 - Chosunbiz",
-      "summary": "CKD BiOのハラール認証ボトックス製剤がインドネシアで承認。宗教的配慮を施した医療用製剤の市場展開事例。",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcG15U015QmN2c3gwSFJJV0NGUnotNl8yNHc2NTF1YnZIZHowNzJhWENEQzVZb05pdnZEZlNCOG5KclI1b1FpdFpQb3V4UzRTMjNVMEx5SldHUXZvT2RTQzJJcG5pYWx6b1JPdVNzRWQ2NnE1bkZmNFROdkljX3Q1MtIBlAFBVV95cUxNNkNzSy1DdGI2SWVoZ0lyeTk3SzA4Ukp2YUtzUzA0aGtQVDZ2SGlpSjJQMEdmZFVydlFvNFFIdjZ4d0JLVnM3U3lDYTFoQlF6b2NWd2ZWOW1vZFZ2UmkzazFKcmUtTlU3V0Z2Q2FqYTdlYXlVQWxVZHJtaXZVZ1kxU1NNbDc2aHNubEZOdEdjZWJsaTZB?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcG15U015QmN2c3gwSFJJV0NGUnotNl8yNHc2NTF1YnZIZHowNzJhWENEQzVZb05pdnZEZlNCOG5KclI1b1FpdFpQb3V4UzRTMjNVMEx5SldHUXZvT2RTQzJJcG5pYWx6b1JPdVNzRWQ2NnE1bkZmNFROdkljX3Q1MtIBlAFBVV95cUxNNkNzSy1DdGI2SWVoZ0lyeTk3SzA4Ukp2YUtzUzA0aGtQVDZ2SGlpSjJQMEdmZFVydlFvNFFIdjZ4d0JLVnM3U3lDYTFoQlF6b2NWd2ZWOW1vZFZ2UmkzazFKcmUtTlU3V0Z2Q2FqYTdlYXlVQWxVZHJtaXZVZ1kxU1NNbDc2aHNubEZOdEdjZWJsaTZB?oc=5",
-      "source_name": "Chosunbiz",
-      "monitor_id": "bm-injection-trend",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-14T15:01:32+0900",
-      "status": "candidate",
-      "created_at": "2026-12-09T15:01:32+0900"
     },
     {
       "seed_id": "seed_7c8dedcefd79",
