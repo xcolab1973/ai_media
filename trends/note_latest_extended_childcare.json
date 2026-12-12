@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T16:38:37+09:00",
- "valid_until": "2026-12-25T16:36:39+09:00",
+ "generated_at": "2026-12-13T06:28:58+09:00",
+ "valid_until": "2026-12-27T06:26:57+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
  "account_id": "default",
@@ -258,6 +258,36 @@
   },
   {
    "source_category": "news_web",
+   "raw_title": "出産育児一時金｜出産育児一時金・出産手当金｜給付と手続き｜協会けんぽ",
+   "url": "https://www.kyoukaikenpo.or.jp/benefit/childbirth/002/index.html",
+   "summary": "産科医療補償制度加入施設で22週以降の出産は1児50万円。直接支払制度は退院までに同意が必要で、費用が一時金より少なければ差額を申請して受け取れる。超過分は窓口で支払う。（本文確認済）",
+   "signal_type": "trend",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "official_instruction",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "childcare-pregnancy",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "協会けんぽ",
+    "expert_origin": true,
+    "search_query": "年末 出産予定 年内に出産 医療費控除 出産育児一時金 差額 手続き 産休前 年明け",
+    "freshness": "fresh",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-27T06:26:57+09:00",
+   "validity_days": 14
+  },
+  {
+   "source_category": "news_web",
    "raw_title": "国民年金の育児期間保険料免除（日本年金機構）",
    "url": "https://www.nenkin.go.jp/tokusetsu/ikujimenjo.html",
    "summary": "2026年10月から始まった制度。子を養育する国民年金第1号被保険者（自営業・農業者・学生・無職など）の実父母・養父母が対象で、子が1歳になるまでの保険料が所得に関係なく免除され、老齢基礎年金額には納付済みとして反映される。申請が必要。（本文確認済）",
@@ -464,36 +494,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-19T06:26:44+09:00",
-   "validity_days": 14
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "出産準備はいつから始める？妊娠5〜9ヶ月の月別スケジュールと早すぎ後悔パターン｜キッズ・ラボラトリー",
-   "url": "https://kids-laboratory.co.jp/content/maternity-pre-moms/when-to-start-preparing-for-the-birth/",
-   "summary": "出産準備を始める時期と、早く買いすぎて後悔するパターンを月別に扱う記事。プレママが何をいつ買うか迷うペインの種。",
-   "signal_type": "evergreen",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "opinion",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "childcare-pregnancy",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "キッズ・ラボラトリー",
-    "expert_origin": false,
-    "search_query": "知恵袋 妊娠初期 出産準備 いつから 何を買う 里帰り 悩み",
-    "freshness": "evergreen",
-    "integrity_warning": null,
-    "provenance_kind": "pain_seed",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-15T06:26:42+09:00",
    "validity_days": 14
   }
  ]

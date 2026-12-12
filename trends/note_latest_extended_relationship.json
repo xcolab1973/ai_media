@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:38:37+09:00",
+ "generated_at": "2026-12-13T06:28:59+09:00",
  "valid_until": "2026-12-25T16:37:45+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
@@ -9,9 +9,9 @@
  "merge": {
   "parent": "relationship",
   "from_current": 24,
-  "from_new": 1,
+  "from_new": 0,
   "expired_pruned": 0,
-  "retention_dropped": 1,
+  "retention_dropped": 0,
   "genres": 3,
   "retention_per_genre": 8
  },
