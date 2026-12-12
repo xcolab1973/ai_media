@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:05:00+09:00",
+  "generated_at": "2026-12-13T08:23:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,46 +7,48 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 122,
+  "raw_pool_total": 132,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 30,
+      "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 7,
-    "dedup_excluded": 9,
-    "passed_total": 106,
+    "neg_excluded": 10,
+    "dedup_excluded": 12,
+    "passed_total": 110,
     "b2b_category_counts": {
-      "yahoo_realtime": 27,
+      "yahoo_realtime": 36,
+      "x_realtime": 5,
       "google_trends": 10,
-      "news_web": 16,
-      "x_realtime": 9,
-      "yahoo_news_ranking": 8
+      "news_web": 14,
+      "yahoo_news_ranking": 5
     }
   },
   "note_category_counts": {
-    "social_reaction": 20,
-    "policy": 6,
+    "social_reaction": 30,
+    "personal_story": 1,
     "opinion": 10,
-    "hard_fact": 29,
-    "medical_science": 5
+    "policy": 5,
+    "medical_science": 6,
+    "hard_fact": 18
   },
   "b2b_topic_category_counts": {
-    "policy": 6,
-    "social_reaction": 20,
-    "hard_fact": 32,
+    "social_reaction": 30,
+    "policy": 5,
     "opinion": 10,
-    "medical_science": 2
+    "hard_fact": 21,
+    "personal_story": 1,
+    "medical_science": 3
   },
   "b2b_top10": [
     {
-      "title": "ジャガイモ病害、米で別型発生　日本侵入なら被害深刻 | NEWSjp",
+      "title": "北朝鮮、日本を「重要標的」に　12月の重要会議で決定と表明 | 毎日新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
+      "topic_category": "social_reaction"
     },
     {
       "title": "かつて廃止が相次いだ大学の夜間学部に注目…学費は「昼」の半額、私立大の入試難化も",
@@ -55,49 +57,49 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "JR函館線黒岩駅、山越駅も存続危機：北海道新聞デジタル",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
+      "title": "INMU KINGを禁止しようとする親世代はいるが、その親世代は尊師マーチを吹い",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     },
     {
-      "title": "防衛費迷走「高市首相は4日間電卓たたいただけ」　増税ダメ、兵器は爆買い…身内から",
+      "title": "ジャガイモ病害、米で別型発生　日本侵入なら被害深刻 | NEWSjp",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "policy"
     },
     {
-      "title": "俺 たち の 箱根 駅伝 視聴 率",
+      "title": "盛り塩による深刻な塩害の様子「鉄が錆びるなんて強力な悪霊がいるにちがいない」「直",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "army navy game",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "goty",
+      "title": "芸備線",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "パリsg 対 パリfc",
+      "title": "ジャイアント カンチレバー クレーン",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ジャイアント・カンチレバークレーン",
+      "title": "今年の漢字 2026",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "北朝鮮",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "大山悠輔",
+      "title": "妙義山",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -111,55 +113,55 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "玄関前に置いていた廃油入りのエンジンオイル缶が盗まれた→防犯カメラを確認した結果",
+      "title": "INMU KINGを禁止しようとする親世代はいるが、その親世代は尊師マーチを吹い",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "北朝鮮、日本を「重要標的」に　12月の重要会議で決定と表明 | 毎日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "盛り塩による深刻な塩害の様子「鉄が錆びるなんて強力な悪霊がいるにちがいない」「直",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
       "title": "教師へ水を浴びせ、「死ね」と暴言、火遊びまで……京都市内の中学校で相次ぐ校内暴力",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「社内のバンクシー」職場の機材を清掃中、A4用紙に「清掃中」という文字と1分で描",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "有馬温泉で川を見ながら「ゲロみたい」と繰り返すご婦人がいて「どこがやねん」と思っ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "次期ドラフト候補と目され、「お前は野球で生きていくんだ」と監督に言われた花巻東の",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "玄関前に置いていた廃油入りのエンジンオイル缶が盗まれた→防犯カメラを確認した結果",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
       "title": "父に龍角散を買ってくるようお願いしたらガチの粉の方を買ってきた、のど飴の味を想像",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "有馬温泉で川を見ながら「ゲロみたい」と繰り返すご婦人がいて「どこがやねん」と思っ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "就活のカスライフハックなんだけど、志望企業の株を買って株主総会で経営課題や今後の",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ジャガイモ病害、米で別型発生　日本侵入なら被害深刻 | NEWSjp",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "俺 たち の 箱根 駅伝 視聴 率",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "自衛隊OBらの「指摘訓練」によるリンチ死事件、 「連合赤軍みたいだな」と..",
+      "title": "賞味期限が切れたパン。 - ひきこもりポンコツメンヘラ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
