@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:29:00+09:00",
+  "generated_at": "2026-12-13T01:05:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,48 +7,58 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 10,
-    "dedup_excluded": 7,
-    "passed_total": 115,
+    "neg_excluded": 7,
+    "dedup_excluded": 9,
+    "passed_total": 106,
     "b2b_category_counts": {
-      "x_realtime": 9,
-      "yahoo_realtime": 37,
+      "yahoo_realtime": 27,
       "google_trends": 10,
-      "news_web": 10,
-      "yahoo_news_ranking": 4
+      "news_web": 16,
+      "x_realtime": 9,
+      "yahoo_news_ranking": 8
     }
   },
   "note_category_counts": {
-    "social_reaction": 30,
-    "personal_story": 6,
-    "opinion": 9,
-    "medical_science": 4,
-    "hard_fact": 16,
-    "policy": 5
+    "social_reaction": 20,
+    "policy": 6,
+    "opinion": 10,
+    "hard_fact": 29,
+    "medical_science": 5
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 30,
-    "policy": 5,
-    "hard_fact": 19,
-    "opinion": 9,
-    "personal_story": 6,
-    "medical_science": 1
+    "policy": 6,
+    "social_reaction": 20,
+    "hard_fact": 32,
+    "opinion": 10,
+    "medical_science": 2
   },
   "b2b_top10": [
     {
-      "title": "やたらと会費が高い新入社員歓迎会、部長と幹事が他部署の女性をタダで誘っていたこと",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "ジャガイモ病害、米で別型発生　日本侵入なら被害深刻 | NEWSjp",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "かつて廃止が相次いだ大学の夜間学部に注目…学費は「昼」の半額、私立大の入試難化も",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "JR函館線黒岩駅、山越駅も存続危機：北海道新聞デジタル",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
     },
     {
       "title": "防衛費迷走「高市首相は4日間電卓たたいただけ」　増税ダメ、兵器は爆買い…身内から",
@@ -57,49 +67,37 @@
       "topic_category": "policy"
     },
     {
-      "title": "ウィシュマさん死亡事件",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "グランプリファイナル",
+      "title": "俺 たち の 箱根 駅伝 視聴 率",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "グランプリファイナル 2026 結果",
+      "title": "goty",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "大泉洋",
+      "title": "パリsg 対 パリfc",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ブラタモリ",
+      "title": "ジャイアント・カンチレバークレーン",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "逃走中",
+      "title": "北朝鮮",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "vivant 特番",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "エボラ出血熱",
+      "title": "大山悠輔",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,63 +105,63 @@
   ],
   "note_top10": [
     {
-      "title": "やたらと会費が高い新入社員歓迎会、部長と幹事が他部署の女性をタダで誘っていたこと",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "LBGTは、LGBT嫌いの居場所のない世界を作ろうとしていませんか？ - 世の中",
+      "title": "かつて廃止が相次いだ大学の夜間学部に注目…学費は「昼」の半額、私立大の入試難化も",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "大阪のマンション地下にデータセンターができ、水道水が40℃に…酒屋では「コルクが",
+      "title": "玄関前に置いていた廃油入りのエンジンオイル缶が盗まれた→防犯カメラを確認した結果",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "スタバで「いつものご注文でよろしいですか？」と聞かれたが、飲食業経験者なので「十",
+      "title": "教師へ水を浴びせ、「死ね」と暴言、火遊びまで……京都市内の中学校で相次ぐ校内暴力",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました | ギズ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "なぜ、「金持ち父さん」と「イシューからはじめよ」は読む価値が無いのか？",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「効くわけないだろ こんな民間療法が オカルトだ 効いとる」小指に湿布を貼ったら",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "セルビアで大規模爆発、爆薬メーカーがある町　「非常に多くの負傷者」",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "夜にピンポーンと鳴ったのでインターホンに出たら「◯◯で回ってまして、玄関まで来て",
+      "title": "「社内のバンクシー」職場の機材を清掃中、A4用紙に「清掃中」という文字と1分で描",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "緊張から仕事中に泣いてしまい、教育係に「なんで泣くの！？」と呆れられることを繰り",
+      "title": "有馬温泉で川を見ながら「ゲロみたい」と繰り返すご婦人がいて「どこがやねん」と思っ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "次期ドラフト候補と目され、「お前は野球で生きていくんだ」と監督に言われた花巻東の",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "父に龍角散を買ってくるようお願いしたらガチの粉の方を買ってきた、のど飴の味を想像",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ジャガイモ病害、米で別型発生　日本侵入なら被害深刻 | NEWSjp",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "俺 たち の 箱根 駅伝 視聴 率",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "自衛隊OBらの「指摘訓練」によるリンチ死事件、 「連合赤軍みたいだな」と..",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     }
   ]
