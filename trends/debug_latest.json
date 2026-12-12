@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:50:00+09:00",
+  "generated_at": "2026-12-12T15:11:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,90 +16,90 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 6,
-    "dedup_excluded": 7,
-    "passed_total": 119,
+    "neg_excluded": 8,
+    "dedup_excluded": 9,
+    "passed_total": 115,
     "b2b_category_counts": {
-      "yahoo_realtime": 34,
+      "yahoo_realtime": 36,
       "google_trends": 10,
-      "news_web": 14,
-      "x_realtime": 10,
-      "yahoo_news_ranking": 2
+      "yahoo_news_ranking": 3,
+      "x_realtime": 9,
+      "news_web": 12
     }
   },
   "note_category_counts": {
-    "social_reaction": 26,
+    "social_reaction": 32,
     "opinion": 10,
     "personal_story": 1,
-    "medical_science": 6,
+    "medical_science": 4,
     "policy": 6,
-    "hard_fact": 21
+    "hard_fact": 17
   },
   "b2b_topic_category_counts": {
-    "policy": 7,
+    "social_reaction": 32,
+    "policy": 6,
     "opinion": 10,
-    "hard_fact": 23,
-    "social_reaction": 24,
-    "medical_science": 5,
-    "personal_story": 1
+    "hard_fact": 19,
+    "personal_story": 1,
+    "medical_science": 2
   },
   "b2b_top10": [
     {
-      "title": "防衛費5年間66.3兆円、首相が表明　法人税増税を検討 - 日本経済新聞",
+      "title": "濃口醤油と薄口醤油で、分量もレシピも同じ豚丼を作ってみたら、見た目も味も劇的に違",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "防衛費迷走「高市首相は4日間電卓たたいただけ」　増税ダメ、兵器は爆買い…身内から",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "policy"
     },
     {
-      "title": "astra 6.3",
+      "title": "防衛費66兆円表明、使えるのは実質31兆円、現行計画の1.1倍、装備品契約は先送",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "芦田愛菜 薬屋のひとりごと",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "日テレ「沸騰ワード10」来春終了",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_topics",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "受信料",
+      "title": "劇場版 薬屋のひとりごと 亡妃の秘宝",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "高木菜那",
+      "title": "清宮虎多朗",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "天皇杯 チケット",
+      "title": "雪かきしてたら大学生くらいの若者が息を切らしながら「すみません、キツネの追い払い",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "須賀川市",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "澤穂希",
+      "title": "国立競技場",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "北斗晶",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "セルティックス 対 スパーズ",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "baba嵐 ババ抜き最弱王決定戦",
+      "title": "船越英一郎",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,61 +107,61 @@
   ],
   "note_top10": [
     {
-      "title": "すき家に行ってみたら器が使い捨てになっていて、箸も割り箸に…箸が器に擦れるたびに",
+      "title": "濃口醤油と薄口醤油で、分量もレシピも同じ豚丼を作ってみたら、見た目も味も劇的に違",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ドイツ総領事館が本場のドレスナー・シュトレンの画像と定められたレシピを紹介→「ト",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "3歳児健診、おさるのジョージに激ハマりしていた時期で、保健師さんからの質問に「ハ",
+      "title": "雪かきしてたら大学生くらいの若者が息を切らしながら「すみません、キツネの追い払い",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ここ最近は熱海が若者に人気らしいけど、お土産に絶対おすすめなのが三木製菓の『ネコ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ボイジャー1号、データ送信再開も根本原因は分からず　往復48時間の遠隔トラブルシ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「バニーガールバーで働いてみたぞ！」というレポ漫画、面接からわずか15分でこの姿",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ジョジョって今でこそ国民的コンテンツみたいになってるけど、キッズの頃は「ジャンプ",
+      "title": "メンタルヘルスの講師が「メンタルの病気は努力不足や能力不足だ」と思うか質問、挙手",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "子どもが高校生の頃、行方不明になり色々ほのめかすLINEを残してたから警察を呼ん",
+      "title": "昼寝を邪魔されるジェンツーペンギンのヒナ、仲間に踏まれたときのリアクションがかわ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "歯ブラシを咥えたまま壁にぶつかって喉に穴が開いたって新患で電話が…そんなん歯科じ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "エナジー飲料、16歳未満の子どもに販売禁止　カナダ・ケベック州 - 日本経済新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "車内や車窓が撮影禁止…なんなら路上でバスが画角に入ると怒りに来るシャイガイみたい",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "職場の先輩が急に「モスラ〜 ヤ モスラ〜」と口ずさんだので歌の続きを返したら大喜",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "人生最悪のペアリングは「梅酒ソーダ×明太子」なので誰かにやってみてほしい話…「ワ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "精肉コーナーを歩いていたらポップに「キモッ♡」と煽られたかと思った…よく見たら違",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "astra 6.3",
+      "title": "芦田愛菜 薬屋のひとりごと",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
