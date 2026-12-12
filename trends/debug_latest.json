@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:09:00+09:00",
+  "generated_at": "2026-12-12T09:50:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -17,30 +17,31 @@
       "x_realtime": 10
     },
     "neg_excluded": 6,
-    "dedup_excluded": 11,
-    "passed_total": 115,
+    "dedup_excluded": 7,
+    "passed_total": 119,
     "b2b_category_counts": {
-      "yahoo_realtime": 36,
+      "yahoo_realtime": 34,
       "google_trends": 10,
-      "x_realtime": 7,
-      "yahoo_news_ranking": 3,
-      "news_web": 14
+      "news_web": 14,
+      "x_realtime": 10,
+      "yahoo_news_ranking": 2
     }
   },
   "note_category_counts": {
-    "social_reaction": 22,
-    "personal_story": 3,
-    "opinion": 9,
+    "social_reaction": 26,
+    "opinion": 10,
+    "personal_story": 1,
+    "medical_science": 6,
     "policy": 6,
-    "hard_fact": 29,
-    "medical_science": 1
+    "hard_fact": 21
   },
   "b2b_topic_category_counts": {
-    "policy": 8,
-    "social_reaction": 22,
-    "hard_fact": 28,
-    "opinion": 9,
-    "personal_story": 3
+    "policy": 7,
+    "opinion": 10,
+    "hard_fact": 23,
+    "social_reaction": 24,
+    "medical_science": 5,
+    "personal_story": 1
   },
   "b2b_top10": [
     {
@@ -50,55 +51,55 @@
       "topic_category": "policy"
     },
     {
-      "title": "資〇堂の面接の時、「社会人として相応しい格好で」と言われスーツで言ったら人事部長",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "title": "astra 6.3",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     },
     {
-      "title": "車に忘れ物を取りに行ったらブレーキランプが光ってる→ふと運転席の足元を見て驚愕「",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "講談社の「懸賞未発送」報道に、かつて講談社の編集部でバイトしていたという人が実情",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "日テレ「沸騰ワード10」来春終了",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_topics",
       "topic_category": "hard_fact"
     },
     {
-      "title": "東出昌大",
+      "title": "受信料",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "大学受験",
+      "title": "高木菜那",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "近くのお寺で巫女さんの募集をしていたので電話で応募→年齢を聞かれ正直に答えたら「",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "彼女いる男とめっちゃ仲良くて、彼女の方とも仲良いし他の人にも何も言われなかったか",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ジャンプフェスタ 2027",
+      "title": "天皇杯 チケット",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "坂元達裕",
+      "title": "澤穂希",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "北斗晶",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "セルティックス 対 スパーズ",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "baba嵐 ババ抜き最弱王決定戦",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -106,64 +107,64 @@
   ],
   "note_top10": [
     {
-      "title": "資〇堂の面接の時、「社会人として相応しい格好で」と言われスーツで言ったら人事部長",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "車に忘れ物を取りに行ったらブレーキランプが光ってる→ふと運転席の足元を見て驚愕「",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "近くのお寺で巫女さんの募集をしていたので電話で応募→年齢を聞かれ正直に答えたら「",
+      "title": "すき家に行ってみたら器が使い捨てになっていて、箸も割り箸に…箸が器に擦れるたびに",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "彼女いる男とめっちゃ仲良くて、彼女の方とも仲良いし他の人にも何も言われなかったか",
+      "title": "3歳児健診、おさるのジョージに激ハマりしていた時期で、保健師さんからの質問に「ハ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "なぜ頭の悪い人は東京に住みたがるのか｜✹✹☆",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "パンチくん死ぬ「そばにはお母さん代わりのぬいぐるみが…」今月9日ごろから食欲不振",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "マンション地下にデータセンター　住民が室温・水温上昇を業者に訴え：朝日新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "亀田の柿の種をを買ったら可愛い漫画がついていたので読んでみたら「ラブリーすぎてと",
+      "title": "ジョジョって今でこそ国民的コンテンツみたいになってるけど、キッズの頃は「ジャンプ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ガチで効く健康的で健全なストレス解消法10選｜tom!0.／とみお。",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
+      "title": "子どもが高校生の頃、行方不明になり色々ほのめかすLINEを残してたから警察を呼ん",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     },
     {
-      "title": "東京大学を「国際卓越研究大学」に認定せず 文科省が結果公表 | NHKニュース",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "歯ブラシを咥えたまま壁にぶつかって喉に穴が開いたって新患で電話が…そんなん歯科じ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "車内や車窓が撮影禁止…なんなら路上でバスが画角に入ると怒りに来るシャイガイみたい",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "職場の先輩が急に「モスラ〜 ヤ モスラ〜」と口ずさんだので歌の続きを返したら大喜",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "人生最悪のペアリングは「梅酒ソーダ×明太子」なので誰かにやってみてほしい話…「ワ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "精肉コーナーを歩いていたらポップに「キモッ♡」と煽られたかと思った…よく見たら違",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "astra 6.3",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ]
 }
