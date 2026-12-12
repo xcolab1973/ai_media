@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:11:00+09:00",
+  "generated_at": "2026-12-12T20:29:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,38 +16,38 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 8,
-    "dedup_excluded": 9,
+    "neg_excluded": 10,
+    "dedup_excluded": 7,
     "passed_total": 115,
     "b2b_category_counts": {
-      "yahoo_realtime": 36,
-      "google_trends": 10,
-      "yahoo_news_ranking": 3,
       "x_realtime": 9,
-      "news_web": 12
+      "yahoo_realtime": 37,
+      "google_trends": 10,
+      "news_web": 10,
+      "yahoo_news_ranking": 4
     }
   },
   "note_category_counts": {
-    "social_reaction": 32,
-    "opinion": 10,
-    "personal_story": 1,
+    "social_reaction": 30,
+    "personal_story": 6,
+    "opinion": 9,
     "medical_science": 4,
-    "policy": 6,
-    "hard_fact": 17
+    "hard_fact": 16,
+    "policy": 5
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 32,
-    "policy": 6,
-    "opinion": 10,
+    "social_reaction": 30,
+    "policy": 5,
     "hard_fact": 19,
-    "personal_story": 1,
-    "medical_science": 2
+    "opinion": 9,
+    "personal_story": 6,
+    "medical_science": 1
   },
   "b2b_top10": [
     {
-      "title": "濃口醤油と薄口醤油で、分量もレシピも同じ豚丼を作ってみたら、見た目も味も劇的に違",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "やたらと会費が高い新入社員歓迎会、部長と幹事が他部署の女性をタダで誘っていたこと",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
@@ -57,49 +57,49 @@
       "topic_category": "policy"
     },
     {
-      "title": "防衛費66兆円表明、使えるのは実質31兆円、現行計画の1.1倍、装備品契約は先送",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
+      "title": "ウィシュマさん死亡事件",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "hard_fact"
     },
     {
-      "title": "芦田愛菜 薬屋のひとりごと",
+      "title": "グランプリファイナル",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+      "title": "グランプリファイナル 2026 結果",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "清宮虎多朗",
+      "title": "大泉洋",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "雪かきしてたら大学生くらいの若者が息を切らしながら「すみません、キツネの追い払い",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "須賀川市",
+      "title": "ブラタモリ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "国立競技場",
+      "title": "逃走中",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "船越英一郎",
+      "title": "vivant 特番",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "エボラ出血熱",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,64 +107,64 @@
   ],
   "note_top10": [
     {
-      "title": "濃口醤油と薄口醤油で、分量もレシピも同じ豚丼を作ってみたら、見た目も味も劇的に違",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ドイツ総領事館が本場のドレスナー・シュトレンの画像と定められたレシピを紹介→「ト",
+      "title": "やたらと会費が高い新入社員歓迎会、部長と幹事が他部署の女性をタダで誘っていたこと",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "雪かきしてたら大学生くらいの若者が息を切らしながら「すみません、キツネの追い払い",
+      "title": "LBGTは、LGBT嫌いの居場所のない世界を作ろうとしていませんか？ - 世の中",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ここ最近は熱海が若者に人気らしいけど、お土産に絶対おすすめなのが三木製菓の『ネコ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ボイジャー1号、データ送信再開も根本原因は分からず　往復48時間の遠隔トラブルシ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「バニーガールバーで働いてみたぞ！」というレポ漫画、面接からわずか15分でこの姿",
+      "title": "大阪のマンション地下にデータセンターができ、水道水が40℃に…酒屋では「コルクが",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "メンタルヘルスの講師が「メンタルの病気は努力不足や能力不足だ」と思うか質問、挙手",
+      "title": "スタバで「いつものご注文でよろしいですか？」と聞かれたが、飲食業経験者なので「十",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "昼寝を邪魔されるジェンツーペンギンのヒナ、仲間に踏まれたときのリアクションがかわ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "title": "自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました | ギズ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
     },
     {
-      "title": "エナジー飲料、16歳未満の子どもに販売禁止　カナダ・ケベック州 - 日本経済新聞",
+      "title": "なぜ、「金持ち父さん」と「イシューからはじめよ」は読む価値が無いのか？",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "芦田愛菜 薬屋のひとりごと",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "「効くわけないだろ こんな民間療法が オカルトだ 効いとる」小指に湿布を貼ったら",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "セルビアで大規模爆発、爆薬メーカーがある町　「非常に多くの負傷者」",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "夜にピンポーンと鳴ったのでインターホンに出たら「◯◯で回ってまして、玄関まで来て",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "緊張から仕事中に泣いてしまい、教育係に「なんで泣くの！？」と呆れられることを繰り",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     }
   ]
 }
