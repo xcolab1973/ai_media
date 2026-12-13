@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:56:00+09:00",
+  "generated_at": "2026-12-13T18:16:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,51 +16,59 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 9,
-    "dedup_excluded": 14,
+    "neg_excluded": 12,
+    "dedup_excluded": 11,
     "passed_total": 109,
     "b2b_category_counts": {
       "yahoo_realtime": 31,
-      "news_web": 19,
       "google_trends": 10,
+      "news_web": 19,
       "x_realtime": 7,
       "yahoo_news_ranking": 3
     }
   },
   "note_category_counts": {
-    "social_reaction": 25,
-    "personal_story": 1,
-    "opinion": 10,
+    "social_reaction": 22,
     "medical_science": 5,
-    "hard_fact": 25,
-    "policy": 4
+    "analysis": 1,
+    "personal_story": 3,
+    "opinion": 9,
+    "policy": 4,
+    "hard_fact": 26
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 25,
-    "hard_fact": 26,
-    "opinion": 10,
-    "medical_science": 3,
+    "social_reaction": 22,
     "policy": 5,
-    "personal_story": 1
+    "opinion": 9,
+    "medical_science": 3,
+    "analysis": 1,
+    "hard_fact": 27,
+    "personal_story": 3
   },
   "b2b_top10": [
     {
-      "title": "墓じまいで「住職が400万要求」　件数が最高更新の裏でトラブルも（朝日新聞） -",
+      "title": "本日開催されているコミティア158、来場者の一人が刃物で自分自身を刺す事件が発生",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "九州南部や沖縄など 竜巻に注意",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_domestic",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "2026年本屋大賞受賞作、発売前から「本屋大賞を取ります！」と宣言していた出版社",
+      "title": "ビル解体で忍術書を発見、死期知る方法も水遁の術も　大学に寄贈：朝日新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「高市首相、外に出よ」　中国発の“日本危険説”を拡散させる総理の出不精 | 米ア",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "墓じまいで「住職が400万要求」　件数が最高更新の裏でトラブルも（朝日新聞） -",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
     },
     {
       "title": "北朝鮮、日本を「重要標的」に　12月の重要会議で決定と表明 | 毎日新聞",
@@ -69,59 +77,77 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "触ると◯◯菌が伝染するいじめ、あらゆる所に◯◯菌を塗布した結果、言い出した女子達",
+      "title": "ユニクロ フリースジャケット",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "吉岡里帆",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "京都イオンモール",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "話題の「小指湿布」に科学的根拠はある？自律神経への効果やかぶれリスク、眠れない夜",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "medical_science"
     },
     {
-      "title": "ufc",
+      "title": "オリコンランキング",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "広島 対 鹿島",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "岡山 対 柏",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "京都 対 千葉",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ハラミちゃんの青森公演でチケットに書かれたS列が会場に存在せず、席がない人は全員",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "analysis"
     }
   ],
   "note_top10": [
     {
+      "title": "本日開催されているコミティア158、来場者の一人が刃物で自分自身を刺す事件が発生",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ビル解体で忍術書を発見、死期知る方法も水遁の術も　大学に寄贈：朝日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "墓じまいで「住職が400万要求」　件数が最高更新の裏でトラブルも（朝日新聞） -",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "触ると◯◯菌が伝染するいじめ、あらゆる所に◯◯菌を塗布した結果、言い出した女子達",
+      "title": "話題の「小指湿布」に科学的根拠はある？自律神経への効果やかぶれリスク、眠れない夜",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "medical_science"
+    },
+    {
+      "title": "オリコンランキング",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "analysis"
+    },
+    {
+      "title": "「みんなで就職活動やめて田舎で野菜作りませんか？」という呼びかけに、「就職活動や",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ハラミちゃんの青森公演でチケットに書かれたS列が会場に存在せず、席がない人は全員",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "「失敗すれば人類滅亡、空から落ちてくる巨大な敵を受け止めろ」Netflixがヱヴ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
@@ -131,40 +157,16 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "インスタストーリーで『お席空いてます！来て〜！』と見かけたので行ってみたお店、「",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「これを買ってから読書生活が変わった」というものを教えてください→フィルム付箋、",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
       "title": "17万円近く入った財布を拾った人、持ち主が現れるもお礼の連絡も謝礼も無かったこと",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "次女が児童書を読みながら「針子ってなに？」「ブタ箱ってなに？」と次々質問「どんな",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「著者経歴に『天皇即位』あるのアツすぎる」1行目から始まる圧倒的な経歴が話題に「",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "偽名で大学4年間生活してみて｜156-0042",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
+    },
+    {
+      "title": "韓国人『日本のドン・キホーテに行ったらこれは絶対に買って、すごく美味しい』日本人",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     }
   ]
 }
