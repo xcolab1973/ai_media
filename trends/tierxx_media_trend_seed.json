@@ -2,16 +2,52 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-13T18:15:01+0900",
-    "record_count": 30,
-    "source_total_in_db": 1872,
+    "generated_at": "2026-12-14T01:28:45+0900",
+    "record_count": 31,
+    "source_total_in_db": 1874,
     "provenance_breakdown": {
-      "evidence": 1221,
-      "pain_seed": 651
+      "evidence": 1222,
+      "pain_seed": 652
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_2496c0cdc0ff",
+      "trend_term": "美容医療の費用実態",
+      "raw_title": "美容医療「年10万円以上」は3割 経験者500人調査 情報氾濫で不安も - 日経クロストレンド",
+      "summary": "経験者500人の調査で、美容医療に年10万円以上費やす層が3割を占めることが判明。情報過多による不安も課題として浮上。",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Nc2VhSUs0WWpfdEhwNndoNk1tNlBxc1ZNdk1ONmVhOU9waVJXdktpQV85RlViWEl1YTE5R0FDRW91LUxJSk5maWNRaVA3R3RMcDhQcjVDX1pBU1BWTHhOSnQta3hDdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Nc2VhSUs0WWpfdEhwNndoNk1tNlBxc1ZNdk1ONmVhOU9waVJXdktpQV85RlViWEl1YTE5R0FDRW91LUxJSk5maWNRaVA3R3RMcDhQcjVDX1pBU1BWTHhOSnQta3hDdw?oc=5",
+      "source_name": "日経クロストレンド",
+      "monitor_id": "bm-sns-trend",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-19T01:28:38+0900",
+      "status": "candidate",
+      "created_at": "2026-12-14T01:28:38+0900"
+    },
+    {
+      "seed_id": "seed_15ade280fb7c",
+      "trend_term": "咬筋ボトックス",
+      "raw_title": "「3万円超えだけど」かむ力が強くボトックス注射を決断！施術中に起きた謎の処置＜と...｜ベビーカレンダー - Howl.Link",
+      "summary": "咀嚼力が強い悩みを持つ利用者がボトックス注射を施術。3万円超の費用で施術中の処置についての記事",
+      "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5yLVRKYWZOMnlGYVpiT0dlRjNjUUljVXJBVERpNGNsRHN1bDd1aEN6cnI4bEZZTHFZMmdV?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5yLVRKYWZOMnlGYVpiT0dlRjNjUUljVXJBVERpNGNsRHN1bDd1aEN6cnI4bEZZTHFZMmdV?oc=5",
+      "source_name": "Howl.Link",
+      "monitor_id": "bm-injection-trend",
+      "provenance_kind": "pain_seed",
+      "claim_type_hint": "soft_fact",
+      "freshness": "evergreen",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-28T01:28:21+0900",
+      "status": "candidate",
+      "created_at": "2026-12-14T01:28:21+0900"
+    },
     {
       "seed_id": "seed_8204e38942b2",
       "trend_term": "iPS細胞由来まつ毛ケア",
@@ -425,24 +461,6 @@
       "valid_until": "2026-12-16T02:07:46+0900",
       "status": "candidate",
       "created_at": "2026-12-11T02:07:46+0900"
-    },
-    {
-      "seed_id": "seed_e121049aa1de",
-      "trend_term": "次世代スキンブースター",
-      "raw_title": "【ベンスクリニック新宿院】次世代ECMスキンブースター「Re2O（リトゥオ）」の施術を開始 - 時事メディカル",
-      "summary": "ベンスクリニック新宿院が次世代ECMスキンブースター「Re2O」の施術を開始。新技術導入による肌改善施術の選択肢拡大。",
-      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ua2x1V1N4RzA3Y19tZEJjTGJxallnRzZEZkY2U3hSVVRiUm1HOWVzSGM5VHNrbVFYRi0tQ2NDLS16UlFMMEpON0NmT2hKQU120gFWQVVfeXFMT1VJMmhXUzRSQklfdVY1ekZsaFJvSmlZWkRVS1picTZ5cDBYRkpCTFlnR0x0UjR1eGxMT01JbG9VTC1vMk5HSVpGcFF6dl9nLTRWTnJoelE?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ua2x1V1N4RzA3Y19tZEJjTGJxallnRzZEZkY2U3hSVVRiUm1HOWVzSGM5VHNrbVFYRi0tQ2NDLS16UlFMMEpON0NmT2hKQU120gFWQVVfeXFMT1VJMmhXUzRSQklfdVY1ekZsaFJvSmlZWkRVS1picTZ5cDBYRkpCTFlnR0x0UjR1eGxMT01JbG9VTC1vMk5HSVpGcFF6dl9nLTRWTnJoelE?oc=5",
-      "source_name": "時事メディカル",
-      "monitor_id": "bm-injection-trend",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-16T02:07:38+0900",
-      "status": "candidate",
-      "created_at": "2026-12-11T02:07:38+0900"
     },
     {
       "seed_id": "seed_25b347ec2a3d",
