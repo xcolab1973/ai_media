@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T06:28:58+09:00",
+ "generated_at": "2026-12-13T16:38:41+09:00",
  "valid_until": "2026-12-24T06:26:52+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
@@ -9,13 +9,43 @@
  "merge": {
   "parent": "biz",
   "from_current": 24,
-  "from_new": 0,
+  "from_new": 1,
   "expired_pruned": 0,
-  "retention_dropped": 0,
+  "retention_dropped": 1,
   "genres": 3,
   "retention_per_genre": 8
  },
  "candidates": [
+  {
+   "source_category": "news_web",
+   "raw_title": "【EC・Shopify】年末年始プロモーションの考え方と施策まとめ",
+   "url": "https://tsun.ec/blogs/ec-tips/new-year-promotion-tips",
+   "summary": "年末年始の売り方（福袋・セール・配送案内の出し方など）をShopifyショップ向けにまとめた記事。配送遅延と販促の両立という二次的な悩みの入口になるが、数値は本文未確認。",
+   "signal_type": "evergreen",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "opinion",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "biz-ec-shop",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "tsun.ec",
+    "expert_origin": false,
+    "search_query": "ネットショップ 年末年始 配送 休業 お知らせ 返品 クレーム 対策 2026",
+    "freshness": "evergreen",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": true,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-18T16:36:39+09:00",
+   "validity_days": 5
+  },
   {
    "source_category": "news_web",
    "raw_title": "【令和8年10月1日～】インボイス制度の経過措置が変わります - IMAS総合会計事務所",
@@ -224,36 +254,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-15T16:36:19+09:00",
-   "validity_days": 5
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "ECサイト・ネットショップで使える補助金ガイド｜IT導入補助金（デジタル化・AI導入補助金）は対象外？",
-   "url": "https://stock-sun.com/column/it-hojokin-ecsite/",
-   "summary": "ネットショップで使える補助金と、IT導入補助金（現在はデジタル化・AI導入補助金）の対象可否を整理した記事。",
-   "signal_type": "trend",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "soft_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "biz-ec-shop",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "stock-sun",
-    "expert_origin": false,
-    "search_query": "ネットショップ 補助金 IT導入補助金 2026",
-    "freshness": "fresh",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-15T06:26:52+09:00",
    "validity_days": 5
   },
   {

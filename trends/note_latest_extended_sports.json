@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T06:28:59+09:00",
+ "generated_at": "2026-12-13T16:38:42+09:00",
  "valid_until": "2026-12-24T06:28:03+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
@@ -258,6 +258,36 @@
   },
   {
    "source_category": "news_web",
+   "raw_title": "2026-27シーズンの競技規則はここが変わった ― 観る側から見た6つの改正",
+   "url": "https://j-mikata.net/rule-changes-2026/",
+   "summary": "サッカー競技規則の改正を観る側の視点で整理。交代は10秒以内、スローインの5秒カウント、治療後1分の場外待機、VAR対象拡大など。J1は2026年8月7日から適用。（本文確認済）",
+   "signal_type": "trend",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "soft_fact",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "sports-watch",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "j-mikata.net",
+    "expert_origin": false,
+    "search_query": "2027 スポーツ 観戦 ルール改正 施行 令和9年 見方がわからない",
+    "freshness": "fresh",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-18T16:38:02+09:00",
+   "validity_days": 5
+  },
+  {
+   "source_category": "news_web",
    "raw_title": "天皇杯ラウンド16（4回戦）はどこでみられる？テレビ中継/ネット配信予定・無料視聴方法",
    "url": "https://www.dazn.com/ja-JP/news/%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC/emperor-cup-round16-how-to-watch-20261209/2z4r3cgkfe7y1wrfaivr1kxmd",
    "summary": "天皇杯ラウンド16は12月9日開催。一部はNHK BS、他はスカパー！の放送・配信が中心で、DAZNは配信対象外とされる。どこで観られるか迷う読者が多い題材（本文確認済）",
@@ -464,36 +494,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-14T18:36:07+09:00",
-   "validity_days": 5
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "B.LEAGUE 2026-27 リーグ戦前半の試合時間および開幕WEEKに関するお知らせ（ALL-STAR GAME WEEKEND 2027 情報含む）",
-   "url": "https://www.bleague.jp/news_detail/id=614229",
-   "summary": "ALL-STARは2027年1/15〜17にIGアリーナで開催。DAY3は予定枚数が完売、12/10 12:15から追加席種を販売。日程は変更の可能性あり（本文確認済）",
-   "signal_type": "trend",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "soft_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "sports-watch",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "B.LEAGUE公式",
-    "expert_origin": true,
-    "search_query": "Bリーグ 2026-27 チケット",
-    "freshness": "fresh",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-14T06:28:40+09:00",
    "validity_days": 5
   }
  ]
