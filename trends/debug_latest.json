@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:16:00+09:00",
+  "generated_at": "2026-12-14T00:01:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,41 +16,45 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 12,
-    "dedup_excluded": 11,
+    "neg_excluded": 13,
+    "dedup_excluded": 10,
     "passed_total": 109,
     "b2b_category_counts": {
-      "yahoo_realtime": 31,
-      "google_trends": 10,
+      "yahoo_realtime": 32,
       "news_web": 19,
-      "x_realtime": 7,
-      "yahoo_news_ranking": 3
+      "google_trends": 10,
+      "x_realtime": 8,
+      "yahoo_news_ranking": 1
     }
   },
   "note_category_counts": {
-    "social_reaction": 22,
-    "medical_science": 5,
-    "analysis": 1,
-    "personal_story": 3,
-    "opinion": 9,
-    "policy": 4,
-    "hard_fact": 26
+    "social_reaction": 25,
+    "opinion": 10,
+    "personal_story": 2,
+    "policy": 7,
+    "medical_science": 1,
+    "hard_fact": 25
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 22,
-    "policy": 5,
-    "opinion": 9,
-    "medical_science": 3,
-    "analysis": 1,
-    "hard_fact": 27,
-    "personal_story": 3
+    "policy": 8,
+    "hard_fact": 24,
+    "social_reaction": 25,
+    "opinion": 10,
+    "personal_story": 2,
+    "medical_science": 1
   },
   "b2b_top10": [
     {
-      "title": "本日開催されているコミティア158、来場者の一人が刃物で自分自身を刺す事件が発生",
+      "title": "原付きバイク市場「大減速」…排ガス「新基準」対応で値上がり、免許不要の電動自転車",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "policy"
+    },
+    {
+      "title": "モーニングサージ 血圧上昇に注意",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_topics",
+      "topic_category": "hard_fact"
     },
     {
       "title": "ビル解体で忍術書を発見、死期知る方法も水遁の術も　大学に寄贈：朝日新聞",
@@ -65,51 +69,45 @@
       "topic_category": "policy"
     },
     {
+      "title": "本日開催されているコミティア158、来場者の一人が刃物で自分自身を刺す事件が発生",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "墓じまいで「住職が400万要求」　件数が最高更新の裏でトラブルも（朝日新聞） -",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "北朝鮮、日本を「重要標的」に　12月の重要会議で決定と表明 | 毎日新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ユニクロ フリースジャケット",
+      "title": "京都イオンモール 不審物",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "吉岡里帆",
+      "title": "大森元貴",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "京都イオンモール",
+      "title": "リール サッカー",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "話題の「小指湿布」に科学的根拠はある？自律神経への効果やかぶれリスク、眠れない夜",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
-    },
-    {
-      "title": "オリコンランキング",
+      "title": "中村江里子",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
-      "topic_category": "analysis"
+      "topic_category": "opinion"
     }
   ],
   "note_top10": [
     {
-      "title": "本日開催されているコミティア158、来場者の一人が刃物で自分自身を刺す事件が発生",
+      "title": "墓じまいで「住職が400万要求」　件数が最高更新の裏でトラブルも（朝日新聞） -",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -121,49 +119,49 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "墓じまいで「住職が400万要求」　件数が最高更新の裏でトラブルも（朝日新聞） -",
+      "title": "本日開催されているコミティア158、来場者の一人が刃物で自分自身を刺す事件が発生",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "話題の「小指湿布」に科学的根拠はある？自律神経への効果やかぶれリスク、眠れない夜",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
-    },
-    {
-      "title": "オリコンランキング",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "analysis"
-    },
-    {
-      "title": "「みんなで就職活動やめて田舎で野菜作りませんか？」という呼びかけに、「就職活動や",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「失敗すれば人類滅亡、空から落ちてくる巨大な敵を受け止めろ」Netflixがヱヴ",
+      "title": "「おまえ幸せだったか？」43年間ワニと暮らした飼い主の言葉が泣ける…人生の半分以",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "北朝鮮、日本を「重要標的」に　12月の重要会議で決定と表明 | 毎日新聞",
+      "title": "アニメファンの皆さん見逃してませんか？　『めざめざ』の魅力にハマったライターが語",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "17万円近く入った財布を拾った人、持ち主が現れるもお礼の連絡も謝礼も無かったこと",
+      "title": "韓国人『日本のドン・キホーテに行ったらこれは絶対に買って、すごく美味しい』日本人",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
+      "topic_category": "social_reaction"
     },
     {
-      "title": "韓国人『日本のドン・キホーテに行ったらこれは絶対に買って、すごく美味しい』日本人",
+      "title": "ガソスタで窓拭いてたら隣で給油してたおじさんがタバコ吸いだして大横転、大声出して",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "夜行列車の切符片手に手汗が止まらない→もしかしてこのサンライズってもう発車してま",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「千葉の学校は京都奈良出禁だから修学旅行で行ったことない」みたいなポストを見かけ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "トラックの違法路駐取締りが強化されつつあるが早着も遅刻も許されない時間指定や待機",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
