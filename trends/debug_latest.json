@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:23:00+09:00",
+  "generated_at": "2026-12-13T13:56:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,34 +16,52 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 10,
-    "dedup_excluded": 12,
-    "passed_total": 110,
+    "neg_excluded": 9,
+    "dedup_excluded": 14,
+    "passed_total": 109,
     "b2b_category_counts": {
-      "yahoo_realtime": 36,
-      "x_realtime": 5,
+      "yahoo_realtime": 31,
+      "news_web": 19,
       "google_trends": 10,
-      "news_web": 14,
-      "yahoo_news_ranking": 5
+      "x_realtime": 7,
+      "yahoo_news_ranking": 3
     }
   },
   "note_category_counts": {
-    "social_reaction": 30,
+    "social_reaction": 25,
     "personal_story": 1,
     "opinion": 10,
-    "policy": 5,
-    "medical_science": 6,
-    "hard_fact": 18
+    "medical_science": 5,
+    "hard_fact": 25,
+    "policy": 4
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 30,
-    "policy": 5,
+    "social_reaction": 25,
+    "hard_fact": 26,
     "opinion": 10,
-    "hard_fact": 21,
-    "personal_story": 1,
-    "medical_science": 3
+    "medical_science": 3,
+    "policy": 5,
+    "personal_story": 1
   },
   "b2b_top10": [
+    {
+      "title": "墓じまいで「住職が400万要求」　件数が最高更新の裏でトラブルも（朝日新聞） -",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "九州南部や沖縄など 竜巻に注意",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_domestic",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "2026年本屋大賞受賞作、発売前から「本屋大賞を取ります！」と宣言していた出版社",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
     {
       "title": "北朝鮮、日本を「重要標的」に　12月の重要会議で決定と表明 | 毎日新聞",
       "source_category": "yahoo_realtime",
@@ -51,71 +69,59 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "かつて廃止が相次いだ大学の夜間学部に注目…学費は「昼」の半額、私立大の入試難化も",
+      "title": "触ると◯◯菌が伝染するいじめ、あらゆる所に◯◯菌を塗布した結果、言い出した女子達",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "INMU KINGを禁止しようとする親世代はいるが、その親世代は尊師マーチを吹い",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "title": "ufc",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     },
     {
-      "title": "ジャガイモ病害、米で別型発生　日本侵入なら被害深刻 | NEWSjp",
+      "title": "広島 対 鹿島",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "岡山 対 柏",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "京都 対 千葉",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ハラミちゃんの青森公演でチケットに書かれたS列が会場に存在せず、席がない人は全員",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "盛り塩による深刻な塩害の様子「鉄が錆びるなんて強力な悪霊がいるにちがいない」「直",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
-    },
-    {
-      "title": "army navy game",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "芸備線",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ジャイアント カンチレバー クレーン",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "今年の漢字 2026",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "妙義山",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
     }
   ],
   "note_top10": [
     {
-      "title": "かつて廃止が相次いだ大学の夜間学部に注目…学費は「昼」の半額、私立大の入試難化も",
+      "title": "墓じまいで「住職が400万要求」　件数が最高更新の裏でトラブルも（朝日新聞） -",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "INMU KINGを禁止しようとする親世代はいるが、その親世代は尊師マーチを吹い",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "触ると◯◯菌が伝染するいじめ、あらゆる所に◯◯菌を塗布した結果、言い出した女子達",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ハラミちゃんの青森公演でチケットに書かれたS列が会場に存在せず、席がない人は全員",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
@@ -125,46 +131,40 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "盛り塩による深刻な塩害の様子「鉄が錆びるなんて強力な悪霊がいるにちがいない」「直",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "教師へ水を浴びせ、「死ね」と暴言、火遊びまで……京都市内の中学校で相次ぐ校内暴力",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "玄関前に置いていた廃油入りのエンジンオイル缶が盗まれた→防犯カメラを確認した結果",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "父に龍角散を買ってくるようお願いしたらガチの粉の方を買ってきた、のど飴の味を想像",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "有馬温泉で川を見ながら「ゲロみたい」と繰り返すご婦人がいて「どこがやねん」と思っ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "就活のカスライフハックなんだけど、志望企業の株を買って株主総会で経営課題や今後の",
+      "title": "インスタストーリーで『お席空いてます！来て〜！』と見かけたので行ってみたお店、「",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "賞味期限が切れたパン。 - ひきこもりポンコツメンヘラ",
+      "title": "「これを買ってから読書生活が変わった」というものを教えてください→フィルム付箋、",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "17万円近く入った財布を拾った人、持ち主が現れるもお礼の連絡も謝礼も無かったこと",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "次女が児童書を読みながら「針子ってなに？」「ブタ箱ってなに？」と次々質問「どんな",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「著者経歴に『天皇即位』あるのアツすぎる」1行目から始まる圧倒的な経歴が話題に「",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "偽名で大学4年間生活してみて｜156-0042",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "personal_story"
     }
   ]
 }
