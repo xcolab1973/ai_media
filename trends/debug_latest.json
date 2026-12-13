@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:01:00+09:00",
+  "generated_at": "2026-12-14T08:12:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,34 +16,46 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 13,
-    "dedup_excluded": 10,
-    "passed_total": 109,
+    "neg_excluded": 7,
+    "dedup_excluded": 15,
+    "passed_total": 110,
     "b2b_category_counts": {
-      "yahoo_realtime": 32,
-      "news_web": 19,
+      "yahoo_realtime": 34,
       "google_trends": 10,
-      "x_realtime": 8,
-      "yahoo_news_ranking": 1
+      "news_web": 19,
+      "yahoo_news_ranking": 2,
+      "x_realtime": 5
     }
   },
   "note_category_counts": {
-    "social_reaction": 25,
+    "social_reaction": 26,
     "opinion": 10,
-    "personal_story": 2,
-    "policy": 7,
-    "medical_science": 1,
-    "hard_fact": 25
+    "medical_science": 3,
+    "personal_story": 1,
+    "policy": 8,
+    "hard_fact": 22
   },
   "b2b_topic_category_counts": {
+    "social_reaction": 26,
     "policy": 8,
-    "hard_fact": 24,
-    "social_reaction": 25,
     "opinion": 10,
-    "personal_story": 2,
-    "medical_science": 1
+    "hard_fact": 22,
+    "medical_science": 3,
+    "personal_story": 1
   },
   "b2b_top10": [
+    {
+      "title": "『VIVANT』が暴いたテレビドラマ｢30年間の誤算｣､SNSで熱を帯びる｢面白",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ビル解体で忍術書を発見、死期知る方法も水遁の術も　大学に寄贈：朝日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
     {
       "title": "原付きバイク市場「大減速」…排ガス「新基準」対応で値上がり、免許不要の電動自転車",
       "source_category": "yahoo_realtime",
@@ -51,55 +63,43 @@
       "topic_category": "policy"
     },
     {
-      "title": "モーニングサージ 血圧上昇に注意",
+      "title": "表彰台独占",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "今日の天気は",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "関東は真冬のような寒さに 対策を",
       "source_category": "news_web",
       "raw_source_key": "yahoo_news_topics",
       "topic_category": "hard_fact"
     },
     {
-      "title": "ビル解体で忍術書を発見、死期知る方法も水遁の術も　大学に寄贈：朝日新聞",
+      "title": "無表情で足に噛みついてくるハモの様子に驚きの声「陸上でこの噛みつき」「妖怪だよと",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「高市首相、外に出よ」　中国発の“日本危険説”を拡散させる総理の出不精 | 米ア",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "本日開催されているコミティア158、来場者の一人が刃物で自分自身を刺す事件が発生",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "墓じまいで「住職が400万要求」　件数が最高更新の裏でトラブルも（朝日新聞） -",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "京都イオンモール 不審物",
+      "title": "山口組",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "大森元貴",
+      "title": "alianza lima - universitario",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "リール サッカー",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "中村江里子",
+      "title": "長崎市天気",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,7 +107,7 @@
   ],
   "note_top10": [
     {
-      "title": "墓じまいで「住職が400万要求」　件数が最高更新の裏でトラブルも（朝日新聞） -",
+      "title": "『VIVANT』が暴いたテレビドラマ｢30年間の誤算｣､SNSで熱を帯びる｢面白",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -119,7 +119,25 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "本日開催されているコミティア158、来場者の一人が刃物で自分自身を刺す事件が発生",
+      "title": "無表情で足に噛みついてくるハモの様子に驚きの声「陸上でこの噛みつき」「妖怪だよと",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「千葉の学校は京都奈良出禁だから修学旅行で行ったことない」みたいなポストを見かけ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "息子がインフルエンザなので2階の子供部屋に隔離してるけど、2階の階段から息子が膨",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "妊娠してから行けてなかった喫茶店に娘と入店した人、店員さんに「小さいお子さんはお",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -131,40 +149,22 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "アニメファンの皆さん見逃してませんか？　『めざめざ』の魅力にハマったライターが語",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "韓国人『日本のドン・キホーテに行ったらこれは絶対に買って、すごく美味しい』日本人",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ガソスタで窓拭いてたら隣で給油してたおじさんがタバコ吸いだして大横転、大声出して",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "夜行列車の切符片手に手汗が止まらない→もしかしてこのサンライズってもう発車してま",
+      "title": "高校の時に教室で一緒にランチしてる仲間に「Ⅰ型糖尿病」の子がいたときに変に気を使",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「千葉の学校は京都奈良出禁だから修学旅行で行ったことない」みたいなポストを見かけ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "「551は普通の豚まん」という声に「普通でも騙されててもええから、普段食ってるそ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "トラックの違法路駐取締りが強化されつつあるが早着も遅刻も許されない時間指定や待機",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "title": "表彰台独占",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ]
 }
