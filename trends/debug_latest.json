@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:00:00+09:00",
+  "generated_at": "2026-12-14T18:40:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,161 +7,161 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 122,
+  "raw_pool_total": 132,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 30,
+      "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 9,
-    "dedup_excluded": 9,
-    "passed_total": 104,
+    "neg_excluded": 4,
+    "dedup_excluded": 11,
+    "passed_total": 117,
     "b2b_category_counts": {
-      "yahoo_realtime": 24,
+      "yahoo_realtime": 26,
       "google_trends": 10,
-      "x_realtime": 8,
-      "news_web": 22,
-      "yahoo_news_ranking": 6
+      "news_web": 19,
+      "x_realtime": 7,
+      "yahoo_news_ranking": 8
     }
   },
   "note_category_counts": {
-    "social_reaction": 17,
-    "personal_story": 3,
-    "opinion": 9,
-    "medical_science": 2,
-    "policy": 9,
-    "hard_fact": 30
+    "social_reaction": 25,
+    "personal_story": 4,
+    "opinion": 10,
+    "medical_science": 3,
+    "policy": 8,
+    "hard_fact": 20
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 17,
-    "policy": 10,
-    "opinion": 9,
-    "personal_story": 3,
-    "medical_science": 1,
-    "hard_fact": 30
+    "policy": 6,
+    "social_reaction": 19,
+    "opinion": 10,
+    "hard_fact": 32,
+    "medical_science": 2,
+    "personal_story": 1
   },
   "b2b_top10": [
     {
-      "title": "因習はびこる田舎に住んでいたけど、地域で少しでも浮くとポストの中にこういう手紙が",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "原付きバイク市場「大減速」…排ガス「新基準」対応で値上がり、免許不要の電動自転車",
+      "title": "メーク費用で物議醸した高市首相、批判の陰にある問題の本質とは？",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "policy"
     },
     {
-      "title": "クマ捕獲に意見3300件　前橋市、対策への理解促進を国に要望 | 毎日新聞",
+      "title": "〈男性専用車両が“物議”〉「女性が引きずり込まれて性犯罪の温床に」初開催時には抗",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "消費税減税法案",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "policy"
-    },
-    {
-      "title": "松嶋菜々子",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ネルソンベラスケス",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "泥酔して自宅玄関前でうつ伏せで寝ていたら、上の階から降りてきた人に「ﾋｯ！死んで",
+      "title": "冬のメンズ向けフリース4選！アウター＆室内着兼用OKや2,000円台のコスパのも",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
+      "topic_category": "social_reaction"
     },
     {
-      "title": "スペースx",
+      "title": "『VIVANT』が暴いたテレビドラマ｢30年間の誤算｣､SNSで熱を帯びる｢面白",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "山下 航 汰",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "アストンマーティン・コグニザント・フォーミュラワンチーム",
+      "title": "news every.",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "東海オンエア",
+      "title": "葉山奨之",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
+    },
+    {
+      "title": "なかよしで中止の連載 2話で終了",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_entertainment",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "ドミノ・ピザである商品を注文しようとしたら「調査目的のため注文できません。がっか",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「親の介護において子どものすることは、実際に親の面倒をみることではない」高齢の親",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     }
   ],
   "note_top10": [
     {
-      "title": "クマ捕獲に意見3300件　前橋市、対策への理解促進を国に要望 | 毎日新聞",
+      "title": "冬のメンズ向けフリース4選！アウター＆室内着兼用OKや2,000円台のコスパのも",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "泥酔して自宅玄関前でうつ伏せで寝ていたら、上の階から降りてきた人に「ﾋｯ！死んで",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "因習はびこる田舎に住んでいたけど、地域で少しでも浮くとポストの中にこういう手紙が",
+      "title": "〈男性専用車両が“物議”〉「女性が引きずり込まれて性犯罪の温床に」初開催時には抗",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "みなさんの2026年逆ベストバイは何ですか？買ってよかったものもいいけど、買わな",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "personal_story"
+      "title": "『VIVANT』が暴いたテレビドラマ｢30年間の誤算｣､SNSで熱を帯びる｢面白",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
     },
     {
-      "title": "就職氷河期の頃、隣町のお弁当屋の求人に応募、面接で「包丁使えるの？」「おままごと",
+      "title": "ドミノ・ピザである商品を注文しようとしたら「調査目的のため注文できません。がっか",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「こうなることは誰でもわかっていたし、現にこうなった」新潟県の教員採用予定者、1",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "職場で低血糖を起こして慌てて口にラムネを放り込んでいたら、同僚の多くは心配してく",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「親の介護において子どものすることは、実際に親の面倒をみることではない」高齢の親",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "やかましい関西弁執事って良いと思いませんか「お嬢様！起きてもろてええですか！今日",
+      "title": "今年の漢字は「嵐」に決定…嵐ファンから歓喜の声も「『漏』じゃないのか」との意見も",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "四国新幹線の必要論、四国は「現状維持」すらいかに難しいかを理解すべきで、夢を見る",
+      "title": "14人で29,800円、小鉢や単品まで……2024年にロケットニュース編集部が松",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「マジで金返せや」SwitchBotが作動する様子が予想外過ぎて草「6日目の蝉か",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "日本人は長年、海外のようにディベートの授業がないから議論が下手だと思っていたけど",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "配達エリアで駐禁の取り締まりが厳格化…時間がかかるマンションに「敷地内に停めさせ",
+      "title": "シュトーレンが『ドーナツの姿』で定着しつつあり、日本人の魔改造もここまできたかと",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
