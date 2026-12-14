@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T06:28:15+09:00",
+ "generated_at": "2026-12-15T06:29:14+09:00",
  "valid_until": "2026-12-28T06:27:48+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
@@ -9,9 +9,9 @@
  "merge": {
   "parent": "sports",
   "from_current": 16,
-  "from_new": 5,
+  "from_new": 1,
   "expired_pruned": 0,
-  "retention_dropped": 5,
+  "retention_dropped": 1,
   "genres": 2,
   "retention_per_genre": 8
  },
@@ -258,6 +258,36 @@
   },
   {
    "source_category": "news_web",
+   "raw_title": "2026年2月2日以降の利用プラン一覧",
+   "url": "https://www.dazn.com/ja-JP/help/articles/16308524311581-2026%E5%B9%B42%E6%9C%882%E6%97%A5%E4%BB%A5%E9%99%8D%E3%81%AE%E5%88%A9%E7%94%A8%E3%83%95%E3%83%A9%E3%83%B3%E4%B8%80%E8%A6%A7",
+   "summary": "DAZN公式のプラン一覧(2026年2月2日以降)。STANDARDは月間4,200円、年間一括32,000円、年間月々払い3,200円/月(合計38,400円)。BASEBALLは年間27,600円。見たい競技に合わせた契約の見直し材料になる。（本文確認済）",
+   "signal_type": "trend",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "hard_fact",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "sports-watch",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "DAZN公式ヘルプ",
+    "expert_origin": true,
+    "search_query": "スポーツ配信 DAZN 料金 改定 2026 2027 視聴 契約 見直し",
+    "freshness": "fresh",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-20T06:28:08+09:00",
+   "validity_days": 5
+  },
+  {
+   "source_category": "news_web",
    "raw_title": "箱根駅伝（TVer特設チャンネル）",
    "url": "https://tver.jp/channels/hakone-ekiden",
    "summary": "TVerの箱根駅伝特設ページ。テレビ以外で箱根駅伝を見たい人が配信の入口として確認できる。",
@@ -464,36 +494,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-16T06:28:05+09:00",
-   "validity_days": 5
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "第105回高校サッカー選手権（2026年度）の配信・無料視聴まとめ",
-   "url": "https://mikasupo.com/high-school-soccer-streaming/",
-   "summary": "2026年12月28日開幕、決勝は2027年1月11日予定。全国大会はTVerとSPORTS BULLで無料ライブ配信と案内。見逃し配信は第105回では明記なし、公式で要確認（本文確認済）",
-   "signal_type": "trend",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "soft_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "sports-watch",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "mikasupo.com",
-    "expert_origin": false,
-    "search_query": "年末年始 スポーツ観戦 配信 見逃し 高校サッカー 有馬記念 2026",
-    "freshness": "fresh",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-15T16:38:10+09:00",
    "validity_days": 5
   }
  ]

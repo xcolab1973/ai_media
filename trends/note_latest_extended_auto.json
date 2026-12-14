@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T06:28:14+09:00",
+ "generated_at": "2026-12-15T06:29:14+09:00",
  "valid_until": "2026-12-28T06:26:43+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
@@ -8,14 +8,44 @@
  "total_count": 15,
  "merge": {
   "parent": "auto",
-  "from_current": 14,
-  "from_new": 7,
-  "expired_pruned": 1,
-  "retention_dropped": 5,
+  "from_current": 15,
+  "from_new": 1,
+  "expired_pruned": 0,
+  "retention_dropped": 1,
   "genres": 2,
   "retention_per_genre": 8
  },
  "candidates": [
+  {
+   "source_category": "news_web",
+   "raw_title": "【衝撃】初売りはおまけがスゴい!! でも本気で安く新車買うなら11月と12月が狙い目説",
+   "url": "https://bestcarweb.jp/feature/740550",
+   "summary": "初売りは特典が多い分、値引き幅が抑えられることがあり、商談で得をしやすいのは11〜12月という見立て。納期3〜4か月程度の車が狙い目とする。2023年公開記事のため時期・年度の数字は今期に読み替えが必要。（本文確認済）",
+   "signal_type": "evergreen",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "soft_fact",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "auto-choose-review",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "ベストカーWeb",
+    "expert_origin": true,
+    "search_query": "新車 納車待ち 2026年12月 年内納車 年式変更 値引き 年末商戦 買い時",
+    "freshness": "evergreen",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-22T06:26:37+09:00",
+   "validity_days": 7
+  },
   {
    "source_category": "news_web",
    "raw_title": "納車待ちで値上げされたらどうなる!? キャンセルや下取りの疑問を販売店に直撃！ 長納期で知っておきたい注意点とは",
@@ -224,36 +254,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-20T06:26:53+09:00",
-   "validity_days": 7
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "車買い替えは月によって損する？一番お得なタイミング・時期",
-   "url": "https://kuruma-urunara-doko.com/kaikae-tuki",
-   "summary": "買い替えの月ごとの得・損をタイミング別に整理した記事。読者の「いつ買えば得か」という迷いの角度の種として扱う。",
-   "signal_type": "evergreen",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "opinion",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "auto-choose-review",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "kuruma-urunara-doko",
-    "expert_origin": false,
-    "search_query": "車 買い替え 年末 ボーナス 新車 値引き 納期 2026年12月 失敗しない選び方",
-    "freshness": "evergreen",
-    "integrity_warning": null,
-    "provenance_kind": "pain_seed",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-18T16:36:28+09:00",
    "validity_days": 7
   },
   {
