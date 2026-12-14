@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:12:00+09:00",
+  "generated_at": "2026-12-14T13:00:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,51 +7,45 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 7,
-    "dedup_excluded": 15,
-    "passed_total": 110,
+    "neg_excluded": 9,
+    "dedup_excluded": 9,
+    "passed_total": 104,
     "b2b_category_counts": {
-      "yahoo_realtime": 34,
+      "yahoo_realtime": 24,
       "google_trends": 10,
-      "news_web": 19,
-      "yahoo_news_ranking": 2,
-      "x_realtime": 5
+      "x_realtime": 8,
+      "news_web": 22,
+      "yahoo_news_ranking": 6
     }
   },
   "note_category_counts": {
-    "social_reaction": 26,
-    "opinion": 10,
-    "medical_science": 3,
-    "personal_story": 1,
-    "policy": 8,
-    "hard_fact": 22
+    "social_reaction": 17,
+    "personal_story": 3,
+    "opinion": 9,
+    "medical_science": 2,
+    "policy": 9,
+    "hard_fact": 30
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 26,
-    "policy": 8,
-    "opinion": 10,
-    "hard_fact": 22,
-    "medical_science": 3,
-    "personal_story": 1
+    "social_reaction": 17,
+    "policy": 10,
+    "opinion": 9,
+    "personal_story": 3,
+    "medical_science": 1,
+    "hard_fact": 30
   },
   "b2b_top10": [
     {
-      "title": "『VIVANT』が暴いたテレビドラマ｢30年間の誤算｣､SNSで熱を帯びる｢面白",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ビル解体で忍術書を発見、死期知る方法も水遁の術も　大学に寄贈：朝日新聞",
+      "title": "因習はびこる田舎に住んでいたけど、地域で少しでも浮くとポストの中にこういう手紙が",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -63,43 +57,49 @@
       "topic_category": "policy"
     },
     {
-      "title": "表彰台独占",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "今日の天気は",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "関東は真冬のような寒さに 対策を",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_topics",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "無表情で足に噛みついてくるハモの様子に驚きの声「陸上でこの噛みつき」「妖怪だよと",
+      "title": "クマ捕獲に意見3300件　前橋市、対策への理解促進を国に要望 | 毎日新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "山口組",
+      "title": "消費税減税法案",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "policy"
+    },
+    {
+      "title": "松嶋菜々子",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "alianza lima - universitario",
+      "title": "ネルソンベラスケス",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "長崎市天気",
+      "title": "泥酔して自宅玄関前でうつ伏せで寝ていたら、上の階から降りてきた人に「ﾋｯ！死んで",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "スペースx",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "アストンマーティン・コグニザント・フォーミュラワンチーム",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "東海オンエア",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,64 +107,64 @@
   ],
   "note_top10": [
     {
-      "title": "『VIVANT』が暴いたテレビドラマ｢30年間の誤算｣､SNSで熱を帯びる｢面白",
+      "title": "クマ捕獲に意見3300件　前橋市、対策への理解促進を国に要望 | 毎日新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ビル解体で忍術書を発見、死期知る方法も水遁の術も　大学に寄贈：朝日新聞",
+      "title": "泥酔して自宅玄関前でうつ伏せで寝ていたら、上の階から降りてきた人に「ﾋｯ！死んで",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "因習はびこる田舎に住んでいたけど、地域で少しでも浮くとポストの中にこういう手紙が",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "無表情で足に噛みついてくるハモの様子に驚きの声「陸上でこの噛みつき」「妖怪だよと",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "title": "みなさんの2026年逆ベストバイは何ですか？買ってよかったものもいいけど、買わな",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "personal_story"
     },
     {
-      "title": "「千葉の学校は京都奈良出禁だから修学旅行で行ったことない」みたいなポストを見かけ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "息子がインフルエンザなので2階の子供部屋に隔離してるけど、2階の階段から息子が膨",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "妊娠してから行けてなかった喫茶店に娘と入店した人、店員さんに「小さいお子さんはお",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「おまえ幸せだったか？」43年間ワニと暮らした飼い主の言葉が泣ける…人生の半分以",
+      "title": "就職氷河期の頃、隣町のお弁当屋の求人に応募、面接で「包丁使えるの？」「おままごと",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "高校の時に教室で一緒にランチしてる仲間に「Ⅰ型糖尿病」の子がいたときに変に気を使",
+      "title": "やかましい関西弁執事って良いと思いませんか「お嬢様！起きてもろてええですか！今日",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「551は普通の豚まん」という声に「普通でも騙されててもええから、普段食ってるそ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "四国新幹線の必要論、四国は「現状維持」すらいかに難しいかを理解すべきで、夢を見る",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "表彰台独占",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "「マジで金返せや」SwitchBotが作動する様子が予想外過ぎて草「6日目の蝉か",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "日本人は長年、海外のようにディベートの授業がないから議論が下手だと思っていたけど",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "配達エリアで駐禁の取り締まりが厳格化…時間がかかるマンションに「敷地内に停めさせ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     }
   ]
 }
