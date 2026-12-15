@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:41:00+09:00",
+  "generated_at": "2026-12-16T05:53:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,32 +16,32 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 9,
-    "dedup_excluded": 7,
-    "passed_total": 116,
+    "neg_excluded": 7,
+    "dedup_excluded": 8,
+    "passed_total": 117,
     "b2b_category_counts": {
-      "yahoo_realtime": 32,
-      "yahoo_news_ranking": 5,
+      "yahoo_realtime": 39,
       "google_trends": 10,
-      "x_realtime": 9,
-      "news_web": 14
+      "x_realtime": 8,
+      "yahoo_news_ranking": 4,
+      "news_web": 9
     }
   },
   "note_category_counts": {
-    "social_reaction": 21,
-    "personal_story": 5,
-    "opinion": 10,
+    "social_reaction": 23,
+    "personal_story": 4,
+    "opinion": 9,
     "medical_science": 5,
-    "hard_fact": 23,
-    "policy": 6
+    "policy": 8,
+    "hard_fact": 21
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 21,
-    "personal_story": 5,
-    "hard_fact": 28,
-    "opinion": 10,
-    "policy": 3,
-    "medical_science": 3
+    "social_reaction": 23,
+    "personal_story": 4,
+    "opinion": 9,
+    "policy": 8,
+    "hard_fact": 22,
+    "medical_science": 4
   },
   "b2b_top10": [
     {
@@ -57,52 +57,52 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "3COINS「スリコ」がボードゲームの盗用疑惑で炎上。ゲームは盗用されても泣き寝",
+      "title": "笑顔が印象的だった30歳の新入職者、初日に「お昼休憩いただきます☺️」と出ていっ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "森永製菓 おっとっとなど値上げへ",
-      "source_category": "yahoo_news_ranking",
-      "raw_source_key": "yahoo_news_business",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "同僚の若い子が手荒れに悩んでいたのでよく使ってるハンドクリームをすすめたら「回し",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "夜の音",
+      "title": "二階堂ふみ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "天気予報 雪",
+      "title": "man city vs bradford city",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "砂川リチャード",
+      "title": "広島東洋カープ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "小野田大臣",
+      "title": "ヘンリー王子",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "雑誌「装苑」定期刊行を終了へ",
-      "source_category": "yahoo_news_ranking",
-      "raw_source_key": "yahoo_news_business",
-      "topic_category": "hard_fact"
+      "title": "南鳥島",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ロサンゼルス・ドジャース",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "nvidia",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ],
   "note_top10": [
@@ -119,7 +119,7 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "3COINS「スリコ」がボードゲームの盗用疑惑で炎上。ゲームは盗用されても泣き寝",
+      "title": "笑顔が印象的だった30歳の新入職者、初日に「お昼休憩いただきます☺️」と出ていっ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -131,39 +131,39 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "「ぼく西洋からきたよ！」って顔のクリームシチュー、実は日本料理だったことに「第二",
+      "title": "「まずい、変なものが撮れた」ガチ天体アカウントがふたご座流星群撮影時に不可思議な",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "かたや恋人つなぎに、もう肩や腰に手を回す……女二人に男一人が挟まった一行を描写し",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "専門外の仕事もやってみたくて、憧れていたパン工場のライン作業にバイトで入ってみた",
+      "title": "「映画監督デビュー」は4カ月かけたドッキリだった…親友も加担した悪質番組に放送中",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "株式会社スマートバンクを退職します | stenyan[.]dev",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "斎藤環『いじめ後遺症』（岩波新書）　８点 : 山下ゆの新書ランキング Blogス",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "食後にヨドバシの家電階にある試飲でコーヒーをタダ飲み、普通に旨かったのでデロンギ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
     },
     {
       "title": "『3COINS』新作ボードゲーム商品の発売中止に関するお詫びとお知らせ | 3C",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ドイツのマリア・ヴァルト修道院で食べた豆スープと修道院特製のビール…かつて巡礼者",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "元職場の避難訓練でパートのおばちゃんが逃げ遅れたお客さん役に…制限時間内に見つけ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
