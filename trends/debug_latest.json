@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:21:00+09:00",
+  "generated_at": "2026-12-16T00:41:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,48 +7,54 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 122,
+  "raw_pool_total": 132,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 30,
+      "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 8,
-    "dedup_excluded": 8,
-    "passed_total": 106,
+    "neg_excluded": 9,
+    "dedup_excluded": 7,
+    "passed_total": 116,
     "b2b_category_counts": {
-      "yahoo_realtime": 26,
+      "yahoo_realtime": 32,
+      "yahoo_news_ranking": 5,
       "google_trends": 10,
       "x_realtime": 9,
-      "news_web": 17,
-      "yahoo_news_ranking": 8
+      "news_web": 14
     }
   },
   "note_category_counts": {
-    "social_reaction": 15,
-    "personal_story": 2,
+    "social_reaction": 21,
+    "personal_story": 5,
     "opinion": 10,
-    "medical_science": 4,
-    "hard_fact": 34,
-    "policy": 5
+    "medical_science": 5,
+    "hard_fact": 23,
+    "policy": 6
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 15,
+    "social_reaction": 21,
+    "personal_story": 5,
+    "hard_fact": 28,
     "opinion": 10,
-    "hard_fact": 34,
-    "policy": 5,
-    "personal_story": 2,
-    "medical_science": 4
+    "policy": 3,
+    "medical_science": 3
   },
   "b2b_top10": [
     {
-      "title": "紀伊國屋ホールの消防設備トラブルで客が汚水を被った一件、「スプリンクラーの水は循",
+      "title": "【お知らせ】雑誌『装苑』の定期刊行終了と、「装苑ONLINE」への完全移行につい",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "もうふるさと納税やめようかな - 四十一歳の日記",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
     },
     {
       "title": "3COINS「スリコ」がボードゲームの盗用疑惑で炎上。ゲームは盗用されても泣き寝",
@@ -57,65 +63,83 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "蓮池透",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "【速報】自衛隊私的訓練の詳細について、陸幕長は防衛相に対し、報道後に報告したと明",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "森永製菓 おっとっとなど値上げへ",
+      "source_category": "yahoo_news_ranking",
+      "raw_source_key": "yahoo_news_business",
       "topic_category": "hard_fact"
     },
     {
-      "title": "フォンデアライエン",
+      "title": "同僚の若い子が手荒れに悩んでいたのでよく使ってるハンドクリームをすすめたら「回し",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "夜の音",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "デジモンアオノアカシ",
+      "title": "天気予報 雪",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "usj",
+      "title": "砂川リチャード",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "vivant チンギス 編",
+      "title": "小野田大臣",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "村松治樹",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "アベンジャーズ ビックリマン",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "雑誌「装苑」定期刊行を終了へ",
+      "source_category": "yahoo_news_ranking",
+      "raw_source_key": "yahoo_news_business",
+      "topic_category": "hard_fact"
     }
   ],
   "note_top10": [
     {
-      "title": "紀伊國屋ホールの消防設備トラブルで客が汚水を被った一件、「スプリンクラーの水は循",
+      "title": "【お知らせ】雑誌『装苑』の定期刊行終了と、「装苑ONLINE」への完全移行につい",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
+      "title": "もうふるさと納税やめようかな - 四十一歳の日記",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
       "title": "3COINS「スリコ」がボードゲームの盗用疑惑で炎上。ゲームは盗用されても泣き寝",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "同僚の若い子が手荒れに悩んでいたのでよく使ってるハンドクリームをすすめたら「回し",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「ぼく西洋からきたよ！」って顔のクリームシチュー、実は日本料理だったことに「第二",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "かたや恋人つなぎに、もう肩や腰に手を回す……女二人に男一人が挟まった一行を描写し",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
@@ -125,43 +149,19 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "「IHではできないこと、1選！」と言いながらコンロで海苔を炙って暮らしてる→とこ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ラジオで読まれてた「会社の仕事内容を実はよく分かっておらず勘と経験で何とかやりく",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "あかね噺のすごいところは父親が死んでないのに死んでる感じでずっと進んでいるところ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「昔飲食店で働いてたけど、最近飲食店で働いてる人って以前なら雇われてなかったタイ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "57歳のタイ人がロシアで1年間、溶接工として月給約47万円の仕事を契約…業者の手",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "『3COINS』新作ボードゲーム商品の発売中止に関するお詫びとお知らせ | 3C",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
       "title": "ドイツのマリア・ヴァルト修道院で食べた豆スープと修道院特製のビール…かつて巡礼者",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "食後にヨドバシの家電階にある試飲でコーヒーをタダ飲み、普通に旨かったのでデロンギ",
+      "title": "元職場の避難訓練でパートのおばちゃんが逃げ遅れたお客さん役に…制限時間内に見つけ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
