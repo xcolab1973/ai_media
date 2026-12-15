@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:22:00+09:00",
+  "generated_at": "2026-12-15T13:05:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,155 +16,155 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 2,
-    "dedup_excluded": 10,
-    "passed_total": 120,
+    "neg_excluded": 4,
+    "dedup_excluded": 12,
+    "passed_total": 116,
     "b2b_category_counts": {
-      "yahoo_realtime": 38,
-      "x_realtime": 9,
-      "news_web": 10,
-      "yahoo_news_ranking": 3,
-      "google_trends": 10
+      "yahoo_realtime": 37,
+      "google_trends": 10,
+      "yahoo_news_ranking": 5,
+      "x_realtime": 6,
+      "news_web": 12
     }
   },
   "note_category_counts": {
-    "social_reaction": 27,
-    "personal_story": 2,
+    "social_reaction": 17,
+    "personal_story": 6,
     "opinion": 10,
     "medical_science": 5,
-    "hard_fact": 18,
-    "policy": 8
+    "hard_fact": 27,
+    "policy": 5
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 27,
-    "hard_fact": 18,
+    "social_reaction": 17,
+    "hard_fact": 27,
+    "personal_story": 6,
     "opinion": 10,
-    "medical_science": 5,
-    "policy": 8,
-    "personal_story": 2
+    "policy": 5,
+    "medical_science": 5
   },
   "b2b_top10": [
     {
-      "title": "[第114話]限界OL霧切ギリ子 - ミートスパ土本 | 少年ジャンプ＋",
+      "title": "悪しき習慣を断ち切る｜沖縄と映画と社会と（沖映社）",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "[60話]MAD - 大鳥雄介 | 少年ジャンプ＋",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "星乃珈琲公式がXでバズっている過去の問題のある接客に対して謝罪、連鎖するように最",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「孤独のグルメ 大晦日スペシャル」で松重豊のコメントが公開、「飛行機はビジネス」",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "今年の漢字は「嵐」 アイドル活動終了や災害受け | NHKニュース",
+      "title": "別の「受講者」の負傷も判明　「私的訓練」参加後に陸自3尉死亡",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "hard_fact"
     },
     {
-      "title": "「電気工の技能試験終了！」→2日後に試験失格を報告…Xに投稿した試験前の会場の写",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「賃上げ促進税制」廃止見送りへ",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_topics",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "韓国の無料国産AIサービス 詳細",
-      "source_category": "yahoo_news_ranking",
-      "raw_source_key": "yahoo_news_it",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "知床ヒグマ担当 悩みは「人対策」",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_local",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "中国から取り寄せたアニメグッズ、購入特典に「芽が出る」と書いてある…？→とっさに",
+      "title": "本屋大賞騒動、早川書房が4年前に出していた正解を見ると日経BPが何を間違えたのか",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "宝くじ",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "スリーコインズで販売されるボードゲームにパクリ疑惑、多くのボドゲ愛好家やファンか",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "『成瀬は天下を取りにいく』で｢本屋大賞｣を取りにいく！～部署横断「チーム成天」座",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "多摩動物公園",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "小日向文世",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ぷにぷに",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ブルース・キャリントン",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ],
   "note_top10": [
     {
-      "title": "[第114話]限界OL霧切ギリ子 - ミートスパ土本 | 少年ジャンプ＋",
+      "title": "悪しき習慣を断ち切る｜沖縄と映画と社会と（沖映社）",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "星乃珈琲公式がXでバズっている過去の問題のある接客に対して謝罪、連鎖するように最",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "title": "本屋大賞騒動、早川書房が4年前に出していた正解を見ると日経BPが何を間違えたのか",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
     },
     {
-      "title": "「孤独のグルメ 大晦日スペシャル」で松重豊のコメントが公開、「飛行機はビジネス」",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "title": "スリーコインズで販売されるボードゲームにパクリ疑惑、多くのボドゲ愛好家やファンか",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
     },
     {
-      "title": "[60話]MAD - 大鳥雄介 | 少年ジャンプ＋",
+      "title": "元の家の建材をリユースした建築家夫妻の自邸、グッドデザイン金賞を受賞！ 100年",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「電気工の技能試験終了！」→2日後に試験失格を報告…Xに投稿した試験前の会場の写",
+      "title": "食後にヨドバシの家電階にある試飲でコーヒーをタダ飲み、普通に旨かったのでデロンギ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "中国から取り寄せたアニメグッズ、購入特典に「芽が出る」と書いてある…？→とっさに",
+      "title": "ガチャガチャしたらキモすぎるバーバパパ出てきて泣いてる→有識者「これは素敵なシー",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "講談社「なかよし」にて2話で「連載中止」となった作品について、作者が声明→編集部",
+      "title": "実家に強盗の下見っぽい人が来たので110番して「強盗だー」と叫んでゴルフクラブを",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「なーにが『とりあえず9巻…9巻まででいいから…』だよ！！鬼みたいな勧め方しやが",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "名古屋駅前モニュメント「飛翔」、再建かなわず処分　35年の歴史に幕 - 日本経済",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "【重要】「さくらのSSL」JPRS社SSLサーバー証明書の失効に伴う再発行・更新",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ファミレスで隣の席の制服の男女が5～6皿食べ終わり、女子が「この中で一番好きなの",
+      "title": "アメリカ人「アメリカでジャパニーズステーキハウスに行くと、いつも“ヤムヤムソース",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "宝くじ",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ]
 }
