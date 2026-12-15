@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:05:00+09:00",
+  "generated_at": "2026-12-15T19:21:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,99 +7,99 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 4,
-    "dedup_excluded": 12,
-    "passed_total": 116,
+    "neg_excluded": 8,
+    "dedup_excluded": 8,
+    "passed_total": 106,
     "b2b_category_counts": {
-      "yahoo_realtime": 37,
+      "yahoo_realtime": 26,
       "google_trends": 10,
-      "yahoo_news_ranking": 5,
-      "x_realtime": 6,
-      "news_web": 12
+      "x_realtime": 9,
+      "news_web": 17,
+      "yahoo_news_ranking": 8
     }
   },
   "note_category_counts": {
-    "social_reaction": 17,
-    "personal_story": 6,
+    "social_reaction": 15,
+    "personal_story": 2,
     "opinion": 10,
-    "medical_science": 5,
-    "hard_fact": 27,
+    "medical_science": 4,
+    "hard_fact": 34,
     "policy": 5
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 17,
-    "hard_fact": 27,
-    "personal_story": 6,
+    "social_reaction": 15,
     "opinion": 10,
+    "hard_fact": 34,
     "policy": 5,
-    "medical_science": 5
+    "personal_story": 2,
+    "medical_science": 4
   },
   "b2b_top10": [
     {
-      "title": "悪しき習慣を断ち切る｜沖縄と映画と社会と（沖映社）",
+      "title": "紀伊國屋ホールの消防設備トラブルで客が汚水を被った一件、「スプリンクラーの水は循",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "別の「受講者」の負傷も判明　「私的訓練」参加後に陸自3尉死亡",
+      "title": "3COINS「スリコ」がボードゲームの盗用疑惑で炎上。ゲームは盗用されても泣き寝",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "蓮池透",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "【速報】自衛隊私的訓練の詳細について、陸幕長は防衛相に対し、報道後に報告したと明",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "hard_fact"
     },
     {
-      "title": "本屋大賞騒動、早川書房が4年前に出していた正解を見ると日経BPが何を間違えたのか",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "宝くじ",
+      "title": "フォンデアライエン",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "スリーコインズで販売されるボードゲームにパクリ疑惑、多くのボドゲ愛好家やファンか",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "『成瀬は天下を取りにいく』で｢本屋大賞｣を取りにいく！～部署横断「チーム成天」座",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "多摩動物公園",
+      "title": "デジモンアオノアカシ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "小日向文世",
+      "title": "usj",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ぷにぷに",
+      "title": "vivant チンギス 編",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ブルース・キャリントン",
+      "title": "村松治樹",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "アベンジャーズ ビックリマン",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,27 +107,57 @@
   ],
   "note_top10": [
     {
-      "title": "悪しき習慣を断ち切る｜沖縄と映画と社会と（沖映社）",
+      "title": "紀伊國屋ホールの消防設備トラブルで客が汚水を被った一件、「スプリンクラーの水は循",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "本屋大賞騒動、早川書房が4年前に出していた正解を見ると日経BPが何を間違えたのか",
+      "title": "3COINS「スリコ」がボードゲームの盗用疑惑で炎上。ゲームは盗用されても泣き寝",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "専門外の仕事もやってみたくて、憧れていたパン工場のライン作業にバイトで入ってみた",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "スリーコインズで販売されるボードゲームにパクリ疑惑、多くのボドゲ愛好家やファンか",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
+      "title": "「IHではできないこと、1選！」と言いながらコンロで海苔を炙って暮らしてる→とこ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     },
     {
-      "title": "元の家の建材をリユースした建築家夫妻の自邸、グッドデザイン金賞を受賞！ 100年",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "ラジオで読まれてた「会社の仕事内容を実はよく分かっておらず勘と経験で何とかやりく",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "あかね噺のすごいところは父親が死んでないのに死んでる感じでずっと進んでいるところ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「昔飲食店で働いてたけど、最近飲食店で働いてる人って以前なら雇われてなかったタイ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "57歳のタイ人がロシアで1年間、溶接工として月給約47万円の仕事を契約…業者の手",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ドイツのマリア・ヴァルト修道院で食べた豆スープと修道院特製のビール…かつて巡礼者",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
@@ -135,36 +165,6 @@
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
-    },
-    {
-      "title": "ガチャガチャしたらキモすぎるバーバパパ出てきて泣いてる→有識者「これは素敵なシー",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "実家に強盗の下見っぽい人が来たので110番して「強盗だー」と叫んでゴルフクラブを",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「なーにが『とりあえず9巻…9巻まででいいから…』だよ！！鬼みたいな勧め方しやが",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "アメリカ人「アメリカでジャパニーズステーキハウスに行くと、いつも“ヤムヤムソース",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "宝くじ",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
     }
   ]
 }
