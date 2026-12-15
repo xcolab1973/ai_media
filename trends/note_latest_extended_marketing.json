@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-15T06:29:14+09:00",
+ "generated_at": "2026-12-15T16:38:51+09:00",
  "valid_until": "2026-12-29T06:27:10+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
  "account_id": "default",
  "parent": "marketing",
- "total_count": 39,
+ "total_count": 38,
  "merge": {
   "parent": "marketing",
-  "from_current": 40,
-  "from_new": 5,
+  "from_current": 39,
+  "from_new": 0,
   "expired_pruned": 1,
-  "retention_dropped": 5,
+  "retention_dropped": 0,
   "genres": 5,
   "retention_per_genre": 8
  },
@@ -1154,36 +1154,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-16T06:27:14+09:00",
-   "validity_days": 5
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "SNS運用代行とステマ規制｜PR表記のルールと責任の所在",
-   "url": "https://sns-unyo-kouza.atlas-gyousei.com/stema-kisei/",
-   "summary": "SNS運用代行を使う場合のPR表記と責任の所在を扱う解説（タイトルベース）。",
-   "signal_type": "evergreen",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "soft_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "marketing-sns",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "アトラス行政書士",
-    "expert_origin": false,
-    "search_query": "SNS運用 ステマ規制 景品表示法 2026 施行 改正 広告表記 PR表記",
-    "freshness": "evergreen",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-15T16:37:06+09:00",
    "validity_days": 5
   }
  ]

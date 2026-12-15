@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T06:29:14+09:00",
+ "generated_at": "2026-12-15T16:38:51+09:00",
  "valid_until": "2026-12-29T06:28:31+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
@@ -8,10 +8,10 @@
  "total_count": 40,
  "merge": {
   "parent": "skill",
-  "from_current": 44,
-  "from_new": 5,
-  "expired_pruned": 7,
-  "retention_dropped": 2,
+  "from_current": 40,
+  "from_new": 0,
+  "expired_pruned": 0,
+  "retention_dropped": 0,
   "genres": 6,
   "retention_per_genre": 8
  },

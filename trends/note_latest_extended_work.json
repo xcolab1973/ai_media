@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T06:29:14+09:00",
- "valid_until": "2026-12-29T06:28:14+09:00",
+ "generated_at": "2026-12-15T16:38:51+09:00",
+ "valid_until": "2026-12-29T16:38:17+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
  "account_id": "default",
@@ -8,14 +8,44 @@
  "total_count": 29,
  "merge": {
   "parent": "work",
-  "from_current": 30,
-  "from_new": 3,
-  "expired_pruned": 2,
-  "retention_dropped": 2,
+  "from_current": 29,
+  "from_new": 1,
+  "expired_pruned": 0,
+  "retention_dropped": 1,
   "genres": 4,
   "retention_per_genre": 8
  },
  "candidates": [
+  {
+   "source_category": "news_web",
+   "raw_title": "早期選考とは？28卒の公式日程と月別の動き、12月からやることと例文",
+   "url": "https://rikuruba.jp/media/souki-senkou-28sotsu-shikumi-hantan/",
+   "summary": "28卒の政府要請日程は広報開始が2027年3月1日以降、選考開始が6月1日以降、正式内定が10月1日以降。ただし全企業が従うとは限らない。12月は人事のフィードバックが得られるイベントが中旬頃までに集中し、1分志望動機や面接練習の準備が要る。（本文確認済）",
+   "signal_type": "trend",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "soft_fact",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "work-jobhunt",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "rikuruba.jp",
+    "expert_origin": false,
+    "search_query": "28卒 就活 冬インターン 早期選考 スケジュール 2026年12月",
+    "freshness": "fresh",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-29T16:38:17+09:00",
+   "validity_days": 14
+  },
   {
    "source_category": "news_web",
    "raw_title": "雇用保険法改正 施行期日（厚生労働省）",
@@ -224,36 +254,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-23T01:51:13+09:00",
-   "validity_days": 14
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "【28卒】インターンに落ちた人必見！秋冬・早期選考・本選考で巻き返す方法",
-   "url": "https://digmee.jp/article/317644",
-   "summary": "冬インターンに落ちた後に、早期選考や本選考で巻き返す方法を扱う就活メディアの記事。",
-   "signal_type": "evergreen",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "opinion",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "work-jobhunt",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "Digmedia",
-    "expert_origin": false,
-    "search_query": "就活 28卒 冬インターン 選考 落ちた 原因 エントリーシート 2026年12月",
-    "freshness": "evergreen",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-21T16:38:37+09:00",
    "validity_days": 14
   },
   {
