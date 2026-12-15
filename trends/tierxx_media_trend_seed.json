@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-15T02:53:25+0900",
+    "generated_at": "2026-12-15T12:58:41+0900",
     "record_count": 37,
-    "source_total_in_db": 1888,
+    "source_total_in_db": 1889,
     "provenance_breakdown": {
       "evidence": 1228,
-      "pain_seed": 660
+      "pain_seed": 661
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_8c7d7a86e0c9",
+      "trend_term": "ボトックス代替トレンド",
+      "raw_title": "ボトックスより手軽にリフトアップ？ 51歳エヴァ・ロンゴリアが証明した、輪郭を引き締める「大人の若見え前髪」の秘密 - TRILL",
+      "summary": "ボトックスより手軽な施術選択肢への関心。リフトアップ効果を求める読者の悩みが顕在化。セレブ事例による信頼性構築の角度あり。",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VUURwNlVQUkFNRzBFdzVvZU1oVWN0LXpvM1kzeWVDTl9laTFmQWZGYW1aSzdxd09XNFNXbnNudENhN1ZtMzQzMng0UWxyQXM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VUURwNlVQUkFNRzBFdzVvZU1oVWN0LXpvM1kzeWVDTl9laTFmQWZGYW1aSzdxd09XNFNXbnNudENhN1ZtMzQzMng0UWxyQXM?oc=5",
+      "source_name": "TRILL",
+      "monitor_id": "bm-injection-trend",
+      "provenance_kind": "pain_seed",
+      "claim_type_hint": "soft_fact",
+      "freshness": "evergreen",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-29T12:58:20+0900",
+      "status": "candidate",
+      "created_at": "2026-12-15T12:58:20+0900"
+    },
     {
       "seed_id": "seed_b5e859783a6c",
       "trend_term": "小児整形の倫理・法的課題",
@@ -443,24 +461,6 @@
       "valid_until": "2026-12-17T20:23:32+0900",
       "status": "candidate",
       "created_at": "2026-12-12T20:23:32+0900"
-    },
-    {
-      "seed_id": "seed_e5b9ea32a7fa",
-      "trend_term": "切らない美容医療と手術リスク",
-      "raw_title": "ヒアルロン酸注入や「切らない美容医療」、その後の目もとの手術に影響も 国際美容外科学会が安全性に関する声明 まぶたの手術などで施術歴の把握が重要に (1/1) - 女性セブンプラス",
-      "summary": "国際美容外科学会が、ヒアルロン酸注入などの切らない美容医療が、その後のまぶた手術などに影響を与える可能性があることについて安全性声明を発表。施術歴の把握が重要との指摘。",
-      "source_url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE5HbENOenN1elFwaVpmalhJOHNGWkYtYTFhMmtvTkcxYU16bHlVTHlYaFljRTdDSWtW?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE5HbENOenN1elFwaVpmalhJOHNGWkYtYTFhMmtvTkcxYU16bHlVTHlYaFljRTdDSWtW?oc=5",
-      "source_name": "女性セブンプラス",
-      "monitor_id": "bm-injection-trend",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "safety_claim",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-17T20:23:26+0900",
-      "status": "candidate",
-      "created_at": "2026-12-12T20:23:26+0900"
     },
     {
       "seed_id": "seed_3423bd6561d4",
