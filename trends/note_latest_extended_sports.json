@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:39:28+09:00",
+ "generated_at": "2026-12-17T06:29:06+09:00",
  "valid_until": "2026-12-30T06:28:05+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
@@ -9,9 +9,9 @@
  "merge": {
   "parent": "sports",
   "from_current": 16,
-  "from_new": 2,
+  "from_new": 1,
   "expired_pruned": 0,
-  "retention_dropped": 2,
+  "retention_dropped": 1,
   "genres": 2,
   "retention_per_genre": 8
  },
@@ -258,6 +258,36 @@
   },
   {
    "source_category": "news_web",
+   "raw_title": "プロ野球 第５回現役ドラフトが非公開で午後１時スタート 移籍活性化へ一部規定改正",
+   "url": "https://www.daily.co.jp/baseball/2026/12/09/0021118589.shtml",
+   "summary": "第5回現役ドラフトが12月9日に非公開で実施され、移籍活性化のため一部規定が改正されたと報じる記事。出番に恵まれない選手の移籍の仕組みを知りたい観戦者向け。",
+   "signal_type": "trend",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "soft_fact",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "sports-watch",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "デイリースポーツ",
+    "expert_origin": true,
+    "search_query": "プロ野球 現役ドラフト 2026 12月 ルール 対象選手 いつ",
+    "freshness": "fresh",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-22T06:28:25+09:00",
+   "validity_days": 5
+  },
+  {
+   "source_category": "news_web",
    "raw_title": "箱根駅伝の当日の区間エントリー選手の変更について、スタート時間の1時間10分前に発表とありますが、応援する選手がどこを走るのか...",
    "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13323801193",
    "summary": "応援する選手がどの区間を走るか、当日の区間変更の発表タイミングが分からないという質問。初見の観戦者がつまずく点の種。",
@@ -464,36 +494,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-20T16:38:05+09:00",
-   "validity_days": 5
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "2026年2月2日以降の利用プラン一覧",
-   "url": "https://www.dazn.com/ja-JP/help/articles/16308524311581-2026%E5%B9%B42%E6%9C%882%E6%97%A5%E4%BB%A5%E9%99%8D%E3%81%AE%E5%88%A9%E7%94%A8%E3%83%95%E3%83%A9%E3%83%B3%E4%B8%80%E8%A6%A7",
-   "summary": "DAZN公式のプラン一覧(2026年2月2日以降)。STANDARDは月間4,200円、年間一括32,000円、年間月々払い3,200円/月(合計38,400円)。BASEBALLは年間27,600円。見たい競技に合わせた契約の見直し材料になる。（本文確認済）",
-   "signal_type": "trend",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "hard_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "sports-watch",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "DAZN公式ヘルプ",
-    "expert_origin": true,
-    "search_query": "スポーツ配信 DAZN 料金 改定 2026 2027 視聴 契約 見直し",
-    "freshness": "fresh",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-20T06:28:08+09:00",
    "validity_days": 5
   }
  ]

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:39:28+09:00",
+ "generated_at": "2026-12-17T06:29:07+09:00",
  "valid_until": "2026-12-30T16:38:32+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
@@ -8,14 +8,44 @@
  "total_count": 12,
  "merge": {
   "parent": "travel",
-  "from_current": 11,
-  "from_new": 2,
+  "from_current": 12,
+  "from_new": 1,
   "expired_pruned": 1,
   "retention_dropped": 0,
   "genres": 2,
   "retention_per_genre": 8
  },
  "candidates": [
+  {
+   "source_category": "news_web",
+   "raw_title": "「カード付帯の保険があるから…」でも大丈夫じゃない！クレカ付帯『海外旅行保険』の落とし穴",
+   "url": "https://friday.kodansha.co.jp/article/433485",
+   "summary": "カード付帯の海外旅行保険は自動付帯か利用付帯か、補償額や家族の扱いなどに条件があり、思ったほど守られないケースがあるという注意喚起記事。出発前に条件確認が必要という角度の種。",
+   "signal_type": "evergreen",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "opinion",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "travel-abroad",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "FRIDAYデジタル",
+    "expert_origin": false,
+    "search_query": "海外旅行 クレジットカード 海外旅行保険 付帯 自動付帯 利用付帯 条件 落とし穴",
+    "freshness": "evergreen",
+    "integrity_warning": null,
+    "provenance_kind": "pain_seed",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-24T06:28:27+09:00",
+   "validity_days": 7
+  },
   {
    "source_category": "news_web",
    "raw_title": "【2026年7月1日施行】出国税が3倍に！金額・対象者・非課税条件を完全解説",
@@ -164,36 +194,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-18T06:28:09+09:00",
-   "validity_days": 7
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "年末年始を利用して海外に渡航される方への注意喚起",
-   "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
-   "summary": "外務省が2026年12月1日に発表。渡航前のたびレジ登録・海外旅行保険加入、パスポート残存期間が1年未満なら切替推奨（国内申請は約2週間）、多くの国は残存3〜6か月以上を要求、電子渡航認証は公式サイトで申請、と案内（本文確認済）",
-   "signal_type": "trend",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "official_instruction",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "travel-abroad",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "外務省 海外安全ホームページ",
-    "expert_origin": true,
-    "search_query": "年末年始 海外旅行 出発前 パスポート 残存期間 つまずき 2026",
-    "freshness": "fresh",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-17T06:28:01+09:00",
    "validity_days": 7
   },
   {
