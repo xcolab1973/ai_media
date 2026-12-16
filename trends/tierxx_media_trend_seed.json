@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-16T06:59:40+0900",
+    "generated_at": "2026-12-16T12:05:02+0900",
     "record_count": 34,
-    "source_total_in_db": 1891,
+    "source_total_in_db": 1892,
     "provenance_breakdown": {
-      "evidence": 1229,
+      "evidence": 1230,
       "pain_seed": 662
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_1ccca391ad95",
+      "trend_term": "注入治療×美容医療コスメ融合",
+      "raw_title": "【エテルナム】「施術の先にある美」まで考える。注入治療×美容医療コスメの新たな可能性を提案する「MIXTURE 2026 TOKYO」に出展 - PR TIMES",
+      "summary": "エテルナムが注入治療と美容医療コスメの組み合わせ提案を「MIXTURE 2026 TOKYO」で展開。施術後のケアまで含めた総合美容アプローチの動き。",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pNFNMdWk0THlGLTJiQkhiR0JOb0JEVnFJQmMwQzh5OXM3X2xaLUVZYUZQUVdDcTNOSlJ3d0dVUUhGRkt6VldZMzc3MDBwS0taN3ExaThLOWJqd0Y3ckFFckEwbWtVXzhoWEE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pNFNMdWk0THlGLTJiQkhiR0JOb0JEVnFJQmMwQzh5OXM3X2xaLUVZYUZQUVdDcTNOSlJ3d0dVUUhGRkt6VldZMzc3MDBwS0taN3ExaThLOWJqd0Y3ckFFckEwbWtVXzhoWEE?oc=5",
+      "source_name": "PR TIMES",
+      "monitor_id": "bm-regen-news",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "soft_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-21T12:04:52+0900",
+      "status": "candidate",
+      "created_at": "2026-12-16T12:04:52+0900"
+    },
     {
       "seed_id": "seed_5caaa190770a",
       "trend_term": "セレブのボトックス告白と効果疑問",
@@ -551,24 +569,6 @@
       "valid_until": "2026-12-16T20:04:19+0900",
       "status": "candidate",
       "created_at": "2026-12-11T20:04:19+0900"
-    },
-    {
-      "seed_id": "seed_15a99e1115e1",
-      "trend_term": "再生医療発想スキンケア",
-      "raw_title": "【展示会出展】再生医療発想のスキンケア『エテルナム』が日本最大級の”化粧品最新トレンドが掴める展示会”第16回 COSME Week 東京［第14回 国際化粧品］に出展！ - PR TIMES",
-      "summary": "再生医療の発想を応用したスキンケア製品『エテルナム』が、COSME Week東京の国際化粧品展に出展される。再生医療とコスメの融合トレンドを示す。",
-      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84UTJwOThRMUZsa3hUR21lVlFlMnRwMlZsTktENEhUbkZSX1Vlc0ZlQTVGQ1IzZEMxN0tUb1Z2MzYwaU5rdjdTVUlqN0x4ZzRkeHpPTWhleDUzME40OW9hZ0hWWWcwRmkwTkE?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84UTJwOThRMUZsa3hUR21lVlFlMnRwMlZsTktENEhUbkZSX1Vlc0ZlQTVGQ1IzZEMxN0tUb1Z2MzYwaU5rdjdTVUlqN0x4ZzRkeHpPTWhleDUzME40OW9hZ0hWWWcwRmkwTkE?oc=5",
-      "source_name": "PR TIMES",
-      "monitor_id": "bm-regen-news",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "soft_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-16T20:04:09+0900",
-      "status": "candidate",
-      "created_at": "2026-12-11T20:04:09+0900"
     },
     {
       "seed_id": "seed_d0089a7c5272",
