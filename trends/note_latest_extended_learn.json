@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T06:29:14+09:00",
- "valid_until": "2026-12-29T06:26:41+09:00",
+ "generated_at": "2026-12-16T16:39:28+09:00",
+ "valid_until": "2026-12-30T16:36:48+09:00",
  "extended_schema_version": "ext-1.0",
  "origin": "pre_collector_extended",
  "account_id": "default",
@@ -10,8 +10,8 @@
   "parent": "learn",
   "from_current": 16,
   "from_new": 1,
-  "expired_pruned": 0,
-  "retention_dropped": 1,
+  "expired_pruned": 1,
+  "retention_dropped": 0,
   "genres": 2,
   "retention_per_genre": 8
  },
@@ -258,6 +258,36 @@
   },
   {
    "source_category": "news_web",
+   "raw_title": "【2027年共通テスト予想】世界史探究はこう出る｢暗記｣より資料読解と比較で差がつく理由",
+   "url": "https://www.e-yobi.com/e-yobi/7082/",
+   "summary": "2027年共通テスト世界史探究は用語暗記より資料読解・比較が重視されるとの予想。初見資料を既習知識とつなぐ力、時代地域を横断した比較、資料の立場への気づきが問われ、概念テーマの大問が中心と見込まれる。あくまで塾の予想。大人の歴史学び直しでも『年号暗記でなく比較と視点』という角度に転用できる。（本文確認済）",
+   "signal_type": "trend",
+   "engagement_signal": false,
+   "approx_traffic": "100+",
+   "preliminary_claim_type": "soft_fact",
+   "relevance_to_niche": "high",
+   "topic_category": null,
+   "primary_genre": "learn-liberal",
+   "karte_matched_category": null,
+   "karte_aligned": false,
+   "account_id": "default",
+   "origin": "pre_collector_extended",
+   "provenance": {
+    "source_name": "EIMEI予備校",
+    "expert_origin": false,
+    "search_query": "大学入学共通テスト 2027 世界史 日本史 暗記 教養 歴史 学び直し 大人 つまずく",
+    "freshness": "fresh",
+    "integrity_warning": null,
+    "provenance_kind": "evidence",
+    "opportunity_gap": false,
+    "discovered_angle": null,
+    "rescued": false
+   },
+   "valid_until": "2026-12-30T16:36:48+09:00",
+   "validity_days": 14
+  },
+  {
+   "source_category": "news_web",
    "raw_title": "哲学を独学で学びたいのですが何から入ればいいでしょうか？",
    "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13246566453",
    "summary": "哲学を独学で始めたいが入口が分からないという質問。何から読むかの迷いが読者ペインの種。",
@@ -464,36 +494,6 @@
     "rescued": false
    },
    "valid_until": "2026-12-20T16:36:50+09:00",
-   "validity_days": 14
-  },
-  {
-   "source_category": "news_web",
-   "raw_title": "【2027年大河・逆賊の幕臣】主人公は小栗上野介忠順！歴史の闇に葬られた勝海舟のライバル",
-   "url": "https://kusanomido.com/study/history/japan/bakumatu/gyakuzoku/103129/",
-   "summary": "2027年NHK大河『逆賊の幕臣』の主人公は旗本・小栗忠順（上野介）で、主演は松坂桃李。史実の小栗は1860年の遣米使節で欧米を視察し、横須賀製鉄所の建設や洋式軍制導入に取り組んだが、1868年に捕らえられ斬首された。勝海舟のライバルとされる。（本文確認済）",
-   "signal_type": "trend",
-   "engagement_signal": false,
-   "approx_traffic": "100+",
-   "preliminary_claim_type": "soft_fact",
-   "relevance_to_niche": "high",
-   "topic_category": null,
-   "primary_genre": "learn-liberal",
-   "karte_matched_category": null,
-   "karte_aligned": false,
-   "account_id": "default",
-   "origin": "pre_collector_extended",
-   "provenance": {
-    "source_name": "草の実堂",
-    "expert_origin": false,
-    "search_query": "2027年大河ドラマ 逆賊の幕臣 小栗忠順 史実 予習 幕末 初心者",
-    "freshness": "fresh",
-    "integrity_warning": null,
-    "provenance_kind": "evidence",
-    "opportunity_gap": false,
-    "discovered_angle": null,
-    "rescued": false
-   },
-   "valid_until": "2026-12-16T16:37:00+09:00",
    "validity_days": 14
   }
  ]
