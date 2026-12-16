@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:36:00+09:00",
+  "generated_at": "2026-12-16T21:53:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,54 +7,43 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 4,
-    "dedup_excluded": 12,
-    "passed_total": 116,
+    "neg_excluded": 5,
+    "dedup_excluded": 8,
+    "passed_total": 109,
     "b2b_category_counts": {
+      "yahoo_realtime": 27,
       "google_trends": 10,
-      "news_web": 16,
-      "yahoo_realtime": 28,
-      "x_realtime": 8,
-      "yahoo_news_ranking": 8
+      "yahoo_news_ranking": 8,
+      "x_realtime": 10,
+      "news_web": 15
     }
   },
   "note_category_counts": {
-    "social_reaction": 27,
-    "medical_science": 7,
-    "opinion": 9,
+    "social_reaction": 21,
     "personal_story": 1,
-    "hard_fact": 23,
+    "medical_science": 6,
+    "opinion": 9,
+    "hard_fact": 30,
     "policy": 3
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 24,
-    "medical_science": 6,
-    "hard_fact": 29,
+    "medical_science": 5,
+    "social_reaction": 21,
     "opinion": 9,
-    "policy": 2
+    "hard_fact": 30,
+    "policy": 4,
+    "personal_story": 1
   },
   "b2b_top10": [
-    {
-      "title": "炎上",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "無料でPC配布した「電脳村」の今",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_topics",
-      "topic_category": "medical_science"
-    },
     {
       "title": "住民にＰＣを無料配布した「電脳村」、３０年が過ぎ人口も半減し静かな集落に…それで",
       "source_category": "yahoo_realtime",
@@ -62,43 +51,55 @@
       "topic_category": "medical_science"
     },
     {
+      "title": "「両腕にタトゥーを入れたミリオタ」〈自衛隊リンチ事件〉主宰者（35）の素顔　「被",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "イギリス料理をやたら馬鹿にする世間の風潮に対して、不快感をうっすら抱えてるイギリ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "夫が1人の時に車が故障、JAFを検索してトップにあったサイトに電話、実際に来たけ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "クマ対策 狩猟税免除の対象拡大へ",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_domestic",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "JR東日本で“みかん撤去事件”　年末年始に働く乗務員への差し入れ、旧国鉄時代から",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「人間の所業とは思えない」陸自の「私的訓練」事件、死亡した三等陸尉は訓練主催者か",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "2027",
+      "title": "j1 順位",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "鹿島 対 町田",
+      "title": "群馬クレインサンダーズ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "g大阪 対 柏",
+      "title": "ザ!鉄腕!dash!!",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "小泉孝太郎",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "二刀流選手",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "東北楽天ゴールデンイーグルス",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -106,9 +107,15 @@
   ],
   "note_top10": [
     {
-      "title": "炎上",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
+      "title": "「両腕にタトゥーを入れたミリオタ」〈自衛隊リンチ事件〉主宰者（35）の素顔　「被",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "イギリス料理をやたら馬鹿にする世間の風潮に対して、不快感をうっすら抱えてるイギリ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
@@ -118,51 +125,45 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "JR東日本で“みかん撤去事件”　年末年始に働く乗務員への差し入れ、旧国鉄時代から",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "「弟の検死が終わった。死因はくも膜下出血」タバコも吸わず酒も飲まない、筋トレもし",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「ふざける子は帰ってくれ」小学生の野球教室で桑田真澄さんが放った一言に様々な意見",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "岡山県総社市の市長が捨て猫を保護し、里親探しをすることを報告→どう見ても市長に懐",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「音が全然違う」アフリカ駐在ママさんの、娘が学校で買わされた『ヤハマ』のクラリネ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "高校3年の娘が『冷凍食品の弁当にしてほしい、友達の冷凍グラタンの食べた後に出てく",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "たとえば新人漫画編集者がベテラン作家を受け持ったとして、何もできなくない？→ベテ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
       "title": "昔、小説を読んでいたら「カップに毒を塗っておく殺害方法って成立しないよね」という",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
     },
     {
       "title": "世界で6億3500万人が抱える腰痛、生活に支障を来す原因1位　医師が勧める対処法",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "40年以上も開けられていなかった冷蔵庫、中を開けてみて仰天「奇跡すぎる！」「相当",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「初めて日本語の天地無用という言葉を見たときはかっこいいなと思った、まさか荷物の",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "もしかしてハトを出すマジシャンってハトを飼ってるんですか？大人しくしているのは慣",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "新幹線で「今から急ブレーキをかけます。かなりの大きな衝撃が予想されますので何かに",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
