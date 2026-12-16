@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:08:00+09:00",
+  "generated_at": "2026-12-16T18:36:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,45 +16,50 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 6,
-    "dedup_excluded": 13,
-    "passed_total": 113,
+    "neg_excluded": 4,
+    "dedup_excluded": 12,
+    "passed_total": 116,
     "b2b_category_counts": {
-      "yahoo_realtime": 36,
       "google_trends": 10,
-      "news_web": 12,
-      "x_realtime": 7,
-      "yahoo_news_ranking": 5
+      "news_web": 16,
+      "yahoo_realtime": 28,
+      "x_realtime": 8,
+      "yahoo_news_ranking": 8
     }
   },
   "note_category_counts": {
-    "social_reaction": 29,
-    "opinion": 10,
+    "social_reaction": 27,
+    "medical_science": 7,
+    "opinion": 9,
     "personal_story": 1,
-    "medical_science": 5,
-    "hard_fact": 22,
+    "hard_fact": 23,
     "policy": 3
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 29,
-    "opinion": 10,
-    "hard_fact": 23,
-    "medical_science": 4,
-    "personal_story": 1,
-    "policy": 3
+    "social_reaction": 24,
+    "medical_science": 6,
+    "hard_fact": 29,
+    "opinion": 9,
+    "policy": 2
   },
   "b2b_top10": [
     {
-      "title": "イギリス料理をやたら馬鹿にする世間の風潮に対して、不快感をうっすら抱えてるイギリ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "炎上",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「両腕にタトゥーを入れたミリオタ」〈自衛隊リンチ事件〉主宰者（35）の素顔　「被",
+      "title": "無料でPC配布した「電脳村」の今",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_topics",
+      "topic_category": "medical_science"
+    },
+    {
+      "title": "住民にＰＣを無料配布した「電脳村」、３０年が過ぎ人口も半減し静かな集落に…それで",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "medical_science"
     },
     {
       "title": "夫が1人の時に車が故障、JAFを検索してトップにあったサイトに電話、実際に来たけ",
@@ -63,10 +68,10 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "都営バス5本連続の満員通過、豊洲に「乗れない」停留所　都は対策へ（朝日新聞） -",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "title": "クマ対策 狩猟税免除の対象拡大へ",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_domestic",
+      "topic_category": "hard_fact"
     },
     {
       "title": "JR東日本で“みかん撤去事件”　年末年始に働く乗務員への差し入れ、旧国鉄時代から",
@@ -75,31 +80,25 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "重岡大毅",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "星乃珈琲店",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "「ふざける子は帰ってくれ」小学生の野球教室で桑田真澄さんが放った一言に様々な意見",
+      "title": "「人間の所業とは思えない」陸自の「私的訓練」事件、死亡した三等陸尉は訓練主催者か",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "hard_fact"
     },
     {
-      "title": "anan",
+      "title": "2027",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "gre4n boyz マタウタイタイ",
+      "title": "鹿島 対 町田",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "g大阪 対 柏",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,21 +106,9 @@
   ],
   "note_top10": [
     {
-      "title": "イギリス料理をやたら馬鹿にする世間の風潮に対して、不快感をうっすら抱えてるイギリ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「両腕にタトゥーを入れたミリオタ」〈自衛隊リンチ事件〉主宰者（35）の素顔　「被",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "都営バス5本連続の満員通過、豊洲に「乗れない」停留所　都は対策へ（朝日新聞） -",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "炎上",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
       "topic_category": "social_reaction"
     },
     {
@@ -143,25 +130,37 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "日本に7年住んでたアメリカ人「どれだけ長く住んでも“外国人”で悲しかった…どうし",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "私的“殺人”訓練を首謀した自衛官3人の正体　ミリタリー店経営自衛官OBの「タトゥ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "絵の世界では「エアブラシを使えるだけで一生食いっぱぐれない」と言われた時代があり",
+      "title": "昔、小説を読んでいたら「カップに毒を塗っておく殺害方法って成立しないよね」という",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「ウッス、日本固有の野菜代表やらせてもらってます」みたいな顔してる白菜はセロリよ",
+      "title": "世界で6億3500万人が抱える腰痛、生活に支障を来す原因1位　医師が勧める対処法",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "40年以上も開けられていなかった冷蔵庫、中を開けてみて仰天「奇跡すぎる！」「相当",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「初めて日本語の天地無用という言葉を見たときはかっこいいなと思った、まさか荷物の",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "もしかしてハトを出すマジシャンってハトを飼ってるんですか？大人しくしているのは慣",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "新幹線で「今から急ブレーキをかけます。かなりの大きな衝撃が予想されますので何かに",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
