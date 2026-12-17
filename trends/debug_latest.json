@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:39:00+09:00",
+  "generated_at": "2026-12-18T03:05:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,43 +7,49 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 122,
+  "raw_pool_total": 132,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 30,
+      "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 21,
+    "neg_excluded": 16,
     "dedup_excluded": 7,
-    "passed_total": 94,
+    "passed_total": 109,
     "b2b_category_counts": {
+      "yahoo_realtime": 31,
       "x_realtime": 9,
-      "news_web": 26,
-      "yahoo_realtime": 15,
       "google_trends": 10,
-      "yahoo_news_ranking": 10
+      "news_web": 15,
+      "yahoo_news_ranking": 5
     }
   },
   "note_category_counts": {
-    "social_reaction": 15,
+    "social_reaction": 23,
     "personal_story": 3,
-    "opinion": 10,
-    "medical_science": 2,
-    "policy": 6,
-    "hard_fact": 34
+    "opinion": 7,
+    "medical_science": 4,
+    "policy": 12,
+    "hard_fact": 21
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 15,
-    "policy": 7,
-    "personal_story": 3,
-    "opinion": 10,
-    "hard_fact": 33,
-    "medical_science": 2
+    "policy": 12,
+    "social_reaction": 23,
+    "opinion": 7,
+    "hard_fact": 21,
+    "medical_science": 4,
+    "personal_story": 3
   },
   "b2b_top10": [
+    {
+      "title": "英、貴族院を廃止して公選制の上院に　首相が発表",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
     {
       "title": "社内での打ち合わせ中、肩にブランケットをかけて参加する後輩にモヤモヤ…「だらしな",
       "source_category": "x_realtime",
@@ -51,55 +57,49 @@
       "topic_category": "social_reaction"
     },
     {
+      "title": "ニュース - 角川シネマ有楽町",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ノルウェーサーモン",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ロト6当選番号速報",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "hard_fact"
+    },
+    {
       "title": "非公選制の貴族院廃止 英首相計画",
       "source_category": "news_web",
-      "raw_source_key": "yahoo_news_world",
+      "raw_source_key": "yahoo_news_topics",
       "topic_category": "policy"
     },
     {
-      "title": "低収入や貯金のために実家暮らしを続けてきたが、親が老いて弱気になり頼られがちにな",
+      "title": "日本に1歳から住んでいる中国人、出生届やパスポートは「女」なのに2007年に誰か",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
+      "topic_category": "social_reaction"
     },
     {
-      "title": "山手線",
+      "title": "意外と知らない鳥のネタ漫画がトリビアいっぱいで楽しい…「カラスは意外と人が怖い」",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "epic games",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "dune 3",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ターコイズステークス",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "zara 閉店",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "早稲田大学競走部",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ドゥーム",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "vivant 黒須",
+      "title": "濃霧",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -113,57 +113,57 @@
       "topic_category": "social_reaction"
     },
     {
+      "title": "ニュース - 角川シネマ有楽町",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "日本に1歳から住んでいる中国人、出生届やパスポートは「女」なのに2007年に誰か",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "意外と知らない鳥のネタ漫画がトリビアいっぱいで楽しい…「カラスは意外と人が怖い」",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "【レシピあり】イギリス人「日本で暮らしていて特に苦労することの一つが、本格的なス",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "低収入や貯金のために実家暮らしを続けてきたが、親が老いて弱気になり頼られがちにな",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "二瓶連なった鮭ほぐしを買ったのですが、外装フィルムを取ってみたらこれ一瓶で済んだ",
+      "title": "「お母さん、オンドゥル語って知ってる？」今中学校でレジェンド級ネットミームが広ま",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "40年前の性被害でPTSDを負った女性への誹謗中傷があまりにも多い",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "「異世界転生もので右翼をやる展開を見てみたい」の願望に、安徳天皇モデルの異世界転",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "自転車に乗った小学生が5人で並走していて邪魔だったのでクラクションを鳴らしたら「",
+      "title": "能面を参考に「お歯黒メイクをやってみた」という人のメイク動画、実際に見るとなぜ当",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "YouTubeショートで「ポケモンショック」のような点滅動画が拡散。SNSで小学",
+      "title": "マクドナルドのレギュラーメニュー格付け",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "超大手製薬会社に訪問、薬「携帯は持ち込みますか？」私「はい」薬「ではコレをレンズ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "@tsujimotokiyomi のポスト on X（2026-12-17 18",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "日本に1歳から住んでいる中国人、出生届やパスポートは「女」なのに2007年に誰か",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "中学校から高校への出願書類が提出されていませんでした。締め切りはとっくにすぎてま",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
