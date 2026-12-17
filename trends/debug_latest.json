@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:46:00+09:00",
+  "generated_at": "2026-12-17T23:39:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,99 +7,99 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 18,
-    "dedup_excluded": 10,
-    "passed_total": 104,
+    "neg_excluded": 21,
+    "dedup_excluded": 7,
+    "passed_total": 94,
     "b2b_category_counts": {
-      "yahoo_realtime": 28,
-      "news_web": 22,
+      "x_realtime": 9,
+      "news_web": 26,
+      "yahoo_realtime": 15,
       "google_trends": 10,
-      "x_realtime": 6,
-      "yahoo_news_ranking": 4
+      "yahoo_news_ranking": 10
     }
   },
   "note_category_counts": {
-    "social_reaction": 21,
-    "personal_story": 2,
-    "opinion": 9,
-    "medical_science": 4,
-    "hard_fact": 29,
-    "policy": 5
+    "social_reaction": 15,
+    "personal_story": 3,
+    "opinion": 10,
+    "medical_science": 2,
+    "policy": 6,
+    "hard_fact": 34
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 21,
-    "hard_fact": 29,
-    "personal_story": 2,
-    "opinion": 9,
-    "medical_science": 4,
-    "policy": 5
+    "social_reaction": 15,
+    "policy": 7,
+    "personal_story": 3,
+    "opinion": 10,
+    "hard_fact": 33,
+    "medical_science": 2
   },
   "b2b_top10": [
     {
-      "title": "「老後不安」を解消するために読みたい　老後資金・相続・終活の良書12冊",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "社内での打ち合わせ中、肩にブランケットをかけて参加する後輩にモヤモヤ…「だらしな",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ニュース - 角川シネマ有楽町",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「ドイツの《モナ・リザ》」は誰が描いた？ 調査報道が再燃させた作者論争 | AR",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "明治 来年2月から100品値上げへ",
+      "title": "非公選制の貴族院廃止 英首相計画",
       "source_category": "news_web",
-      "raw_source_key": "yahoo_news_topics",
-      "topic_category": "hard_fact"
+      "raw_source_key": "yahoo_news_world",
+      "topic_category": "policy"
     },
     {
-      "title": "日経平均株価",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "能面を参考に「お歯黒メイクをやってみた」という人のメイク動画、実際に見るとなぜ当",
+      "title": "低収入や貯金のために実家暮らしを続けてきたが、親が老いて弱気になり頼られがちにな",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "9歳の長男に朝食を出したら「こんなもん食ってる時間無ぇよ」「こんな不味いもん食え",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "東京新聞",
+      "title": "山手線",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ドコモ 通信障害",
+      "title": "dune 3",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "舟山瑠泉",
+      "title": "ターコイズステークス",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "zara 閉店",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "早稲田大学競走部",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ドゥーム",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "vivant 黒須",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,63 +107,63 @@
   ],
   "note_top10": [
     {
-      "title": "「老後不安」を解消するために読みたい　老後資金・相続・終活の良書12冊",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "社内での打ち合わせ中、肩にブランケットをかけて参加する後輩にモヤモヤ…「だらしな",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ニュース - 角川シネマ有楽町",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「ドイツの《モナ・リザ》」は誰が描いた？ 調査報道が再燃させた作者論争 | AR",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "能面を参考に「お歯黒メイクをやってみた」という人のメイク動画、実際に見るとなぜ当",
+      "title": "低収入や貯金のために実家暮らしを続けてきたが、親が老いて弱気になり頼られがちにな",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "【レシピあり】イギリス人「日本で暮らしていて特に苦労することの一つが、本格的なス",
+      "title": "二瓶連なった鮭ほぐしを買ったのですが、外装フィルムを取ってみたらこれ一瓶で済んだ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "9歳の長男に朝食を出したら「こんなもん食ってる時間無ぇよ」「こんな不味いもん食え",
+      "title": "40年前の性被害でPTSDを負った女性への誹謗中傷があまりにも多い",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「まいばすけっとは、東京の民が願ったことをあまりにも正確に叶えた神である」合理性",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「僕は子どもを信じて作っています」絵本作家が描いた救急車の絵本が車体の内部構造ま",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "自転車に乗った小学生が5人で並走していて邪魔だったのでクラクションを鳴らしたら「",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "ロンドンを席巻する英国旗のニット帽、ありふれた観光土産が一番人気のファッションア",
+      "title": "YouTubeショートで「ポケモンショック」のような点滅動画が拡散。SNSで小学",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "大阪土産「点天」の一口餃子は東京でも買える　家で焼けば焼きたてのパリパリ感が味わ",
+      "title": "超大手製薬会社に訪問、薬「携帯は持ち込みますか？」私「はい」薬「ではコレをレンズ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "@tsujimotokiyomi のポスト on X（2026-12-17 18",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "日本に1歳から住んでいる中国人、出生届やパスポートは「女」なのに2007年に誰か",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "中学校から高校への出願書類が提出されていませんでした。締め切りはとっくにすぎてま",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
