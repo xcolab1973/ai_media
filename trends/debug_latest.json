@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:54:00+09:00",
+  "generated_at": "2026-12-17T16:46:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,88 +16,90 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 15,
+    "neg_excluded": 18,
     "dedup_excluded": 10,
-    "passed_total": 107,
+    "passed_total": 104,
     "b2b_category_counts": {
-      "yahoo_realtime": 33,
+      "yahoo_realtime": 28,
+      "news_web": 22,
       "google_trends": 10,
-      "x_realtime": 5,
-      "news_web": 18,
+      "x_realtime": 6,
       "yahoo_news_ranking": 4
     }
   },
   "note_category_counts": {
-    "social_reaction": 22,
-    "opinion": 10,
-    "medical_science": 6,
-    "hard_fact": 27,
+    "social_reaction": 21,
+    "personal_story": 2,
+    "opinion": 9,
+    "medical_science": 4,
+    "hard_fact": 29,
     "policy": 5
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 22,
-    "opinion": 10,
-    "hard_fact": 27,
-    "medical_science": 6,
+    "social_reaction": 21,
+    "hard_fact": 29,
+    "personal_story": 2,
+    "opinion": 9,
+    "medical_science": 4,
     "policy": 5
   },
   "b2b_top10": [
     {
-      "title": "幼馴染が大切なリカちゃん人形を親に捨てられ、仕返しに親の結婚式や新婚旅行の写真、",
+      "title": "「老後不安」を解消するために読みたい　老後資金・相続・終活の良書12冊",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ドイツのアパート内でゴミ分別問題が発生、「ドイツ語できない日本人の私が犯人」と濡",
+      "title": "ニュース - 角川シネマ有楽町",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "十国峠「国内唯一」ケーブルカー廃止届出 代替交通はモノレールに | 鉄道ニュース",
+      "title": "「ドイツの《モナ・リザ》」は誰が描いた？ 調査報道が再燃させた作者論争 | AR",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "鬼滅の刃",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "明治 来年2月から100品値上げへ",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_topics",
+      "topic_category": "hard_fact"
     },
     {
-      "title": "百田夏菜子",
+      "title": "日経平均株価",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "topic_category": "hard_fact"
     },
     {
-      "title": "中3の長女の制服とジャージと体操服を来年1年生の子の親から欲しいと言われて了承、",
+      "title": "能面を参考に「お歯黒メイクをやってみた」という人のメイク動画、実際に見るとなぜ当",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "9歳の長男に朝食を出したら「こんなもん食ってる時間無ぇよ」「こんな不味いもん食え",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "プリウス アドベンチャー",
+      "title": "東京新聞",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "日食",
+      "title": "ドコモ 通信障害",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "滝沢カレン",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ミセス 大森元貴",
+      "title": "舟山瑠泉",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -105,61 +107,61 @@
   ],
   "note_top10": [
     {
-      "title": "幼馴染が大切なリカちゃん人形を親に捨てられ、仕返しに親の結婚式や新婚旅行の写真、",
+      "title": "「老後不安」を解消するために読みたい　老後資金・相続・終活の良書12冊",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ドイツのアパート内でゴミ分別問題が発生、「ドイツ語できない日本人の私が犯人」と濡",
+      "title": "ニュース - 角川シネマ有楽町",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "十国峠「国内唯一」ケーブルカー廃止届出 代替交通はモノレールに | 鉄道ニュース",
+      "title": "「ドイツの《モナ・リザ》」は誰が描いた？ 調査報道が再燃させた作者論争 | AR",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "中3の長女の制服とジャージと体操服を来年1年生の子の親から欲しいと言われて了承、",
+      "title": "能面を参考に「お歯黒メイクをやってみた」という人のメイク動画、実際に見るとなぜ当",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "personal_story"
     },
     {
-      "title": "大久保公園でやってるガーリックリスマス、このメニュー見てガーリックシュリンプを注",
+      "title": "【レシピあり】イギリス人「日本で暮らしていて特に苦労することの一つが、本格的なス",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "日本の貧しい農村や漁村には「おめ一人だげ東京さ逃げだら、おめの親兄弟も皆、この村",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ここ10年ほどの間に銭湯で盗まれた下駄箱の松竹錠をXで公開「鍵を持っていかれた方",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "アルゼンチン人の『会社の忘年会が中止になった』というポストに、世界中から共感の反",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "現代哲学と異世界美少女奴隷ハーレムで考える幸福論｜海燕（月刊エンタメ情報誌〈So",
+      "title": "9歳の長男に朝食を出したら「こんなもん食ってる時間無ぇよ」「こんな不味いもん食え",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "小沢一郎グループの参院議員５人が立民離党、近く新党結成…党首は羽田次郎氏・党名「",
+      "title": "「まいばすけっとは、東京の民が願ったことをあまりにも正確に叶えた神である」合理性",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「僕は子どもを信じて作っています」絵本作家が描いた救急車の絵本が車体の内部構造ま",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "ロンドンを席巻する英国旗のニット帽、ありふれた観光土産が一番人気のファッションア",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "大阪土産「点天」の一口餃子は東京でも買える　家で焼けば焼きたてのパリパリ感が味わ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
