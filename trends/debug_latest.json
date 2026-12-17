@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:25:00+09:00",
+  "generated_at": "2026-12-17T10:54:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,90 +16,88 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 6,
-    "dedup_excluded": 8,
-    "passed_total": 118,
+    "neg_excluded": 15,
+    "dedup_excluded": 10,
+    "passed_total": 107,
     "b2b_category_counts": {
-      "x_realtime": 9,
-      "yahoo_realtime": 37,
+      "yahoo_realtime": 33,
       "google_trends": 10,
-      "yahoo_news_ranking": 3,
-      "news_web": 11
+      "x_realtime": 5,
+      "news_web": 18,
+      "yahoo_news_ranking": 4
     }
   },
   "note_category_counts": {
-    "social_reaction": 28,
-    "personal_story": 2,
+    "social_reaction": 22,
     "opinion": 10,
-    "medical_science": 8,
-    "hard_fact": 19,
-    "policy": 3
+    "medical_science": 6,
+    "hard_fact": 27,
+    "policy": 5
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 28,
-    "medical_science": 7,
+    "social_reaction": 22,
     "opinion": 10,
-    "hard_fact": 19,
-    "personal_story": 2,
-    "policy": 4
+    "hard_fact": 27,
+    "medical_science": 6,
+    "policy": 5
   },
   "b2b_top10": [
     {
-      "title": "【注意喚起】小学生が突然けいれんを起こし救急搬送、直前に見ていたのは「ポリゴンシ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "幼馴染が大切なリカちゃん人形を親に捨てられ、仕返しに親の結婚式や新婚旅行の写真、",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "住民にＰＣを無料配布した「電脳村」、３０年が過ぎ人口も半減し静かな集落に…それで",
+      "title": "ドイツのアパート内でゴミ分別問題が発生、「ドイツ語できない日本人の私が犯人」と濡",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
+      "topic_category": "social_reaction"
     },
     {
-      "title": "バステール",
+      "title": "十国峠「国内唯一」ケーブルカー廃止届出 代替交通はモノレールに | 鉄道ニュース",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "鬼滅の刃",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "大和市 大型犬",
+      "title": "百田夏菜子",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "psv 対 フィテッセ",
+      "title": "中3の長女の制服とジャージと体操服を来年1年生の子の親から欲しいと言われて了承、",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "プリウス アドベンチャー",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "谷川萌々子",
+      "title": "日食",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "八王子 天気",
+      "title": "滝沢カレン",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "川合俊一",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "al-fayha vs al-nassr standings",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "weather today",
+      "title": "ミセス 大森元貴",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,61 +105,61 @@
   ],
   "note_top10": [
     {
-      "title": "【注意喚起】小学生が突然けいれんを起こし救急搬送、直前に見ていたのは「ポリゴンシ",
+      "title": "幼馴染が大切なリカちゃん人形を親に捨てられ、仕返しに親の結婚式や新婚旅行の写真、",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ドイツのアパート内でゴミ分別問題が発生、「ドイツ語できない日本人の私が犯人」と濡",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "十国峠「国内唯一」ケーブルカー廃止届出 代替交通はモノレールに | 鉄道ニュース",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "中3の長女の制服とジャージと体操服を来年1年生の子の親から欲しいと言われて了承、",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "大久保公園でやってるガーリックリスマス、このメニュー見てガーリックシュリンプを注",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "河合郁人、STARTO ENTERTAINMENT専属契約を解除「重大なコンプラ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "子供の頃から水銀が憧れの物質だったので中学生の時に温度計や傾斜スイッチを割ってか",
+      "title": "日本の貧しい農村や漁村には「おめ一人だげ東京さ逃げだら、おめの親兄弟も皆、この村",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "丁寧に日記漫画を千枚以上描いてきた漫画家による「いっぱい描けば上手くなる」への個",
+      "title": "ここ10年ほどの間に銭湯で盗まれた下駄箱の松竹錠をXで公開「鍵を持っていかれた方",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
-      "topic_category": "personal_story"
+      "topic_category": "social_reaction"
     },
     {
-      "title": "バステール",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "アルゼンチン人の『会社の忘年会が中止になった』というポストに、世界中から共感の反",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     },
     {
-      "title": "劇場アニメ『ロボット・ドリームズ』Eテレで大晦日に地上波初放送",
+      "title": "現代哲学と異世界美少女奴隷ハーレムで考える幸福論｜海燕（月刊エンタメ情報誌〈So",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "【追悼】麻枝准、その「現実」と「虚構」――彼のいた世界と、続いていく物語",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "注目のローグライト美少女アクション『Bless You Again』来年1月26",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "【公式】水曜日のダウンタウン「名探偵津田」× SCRAP『名探偵〇〇』-友達を津",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ファム・スールが仙狐さんに…ヤンデレ悪魔ゲー『PUKEY GODDESS SHO",
+      "title": "小沢一郎グループの参院議員５人が立民離党、近く新党結成…党首は羽田次郎氏・党名「",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
