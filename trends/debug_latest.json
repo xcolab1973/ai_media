@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:58:00+09:00",
+  "generated_at": "2026-12-18T16:14:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -17,45 +17,33 @@
       "x_realtime": 10
     },
     "neg_excluded": 15,
-    "dedup_excluded": 10,
-    "passed_total": 97,
+    "dedup_excluded": 8,
+    "passed_total": 99,
     "b2b_category_counts": {
-      "x_realtime": 9,
-      "news_web": 25,
-      "yahoo_realtime": 18,
+      "yahoo_realtime": 17,
       "google_trends": 10,
-      "yahoo_news_ranking": 8
+      "news_web": 28,
+      "x_realtime": 9,
+      "yahoo_news_ranking": 6
     }
   },
   "note_category_counts": {
     "personal_story": 3,
-    "social_reaction": 16,
-    "opinion": 9,
-    "medical_science": 2,
+    "social_reaction": 15,
+    "opinion": 10,
+    "medical_science": 1,
     "hard_fact": 35,
-    "policy": 5
+    "policy": 6
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 16,
-    "hard_fact": 35,
     "personal_story": 3,
-    "opinion": 9,
-    "policy": 5,
-    "medical_science": 2
+    "social_reaction": 15,
+    "opinion": 10,
+    "hard_fact": 35,
+    "policy": 6,
+    "medical_science": 1
   },
   "b2b_top10": [
-    {
-      "title": "若手医師が作った紹介状に「かなり言い返してくる人なので注意」とあったので、患者が",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "無人餃子店が激減 ブームなぜ終了",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_topics",
-      "topic_category": "hard_fact"
-    },
     {
       "title": "「ダウン症が陽性なら中絶する」NIPT受検の投稿が25万いいねで炎上。「健常児な",
       "source_category": "yahoo_realtime",
@@ -75,31 +63,43 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "年賀状",
+      "title": "加藤純一",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "トランプ エプスタイン",
+      "title": "ローチケ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "氷河期ワイのパワハラ経験とZ世代のパワハラ基準が違い過ぎて、そよかぜレベルでメン",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ai駆動開発実践ガイドブック",
+      "title": "ドコモ 見舞金",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "朝日杯フューチュリティステークス 過去",
+      "title": "藤井風ライブ映像 無料公開の意義",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_entertainment",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "ウラジーミル・プーチン",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "cve-2026-143945",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "松尾統章",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -113,12 +113,6 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "若手医師が作った紹介状に「かなり言い返してくる人なので注意」とあったので、患者が",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
       "title": "社内での打ち合わせ中、肩にブランケットをかけて参加する後輩にモヤモヤ…「だらしな",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
@@ -131,37 +125,43 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "ガス暖房の代わりにエアコンを使ったらガス代が23,000円減ったが電気代が7,0",
+      "title": "20代に読んだ吉田豪の「サブカル好きは中年になると病む」という言葉の意味を40代",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "氷河期ワイのパワハラ経験とZ世代のパワハラ基準が違い過ぎて、そよかぜレベルでメン",
+      "title": "海外ミステリを読書中、「つまり犯人はあなただ、キャサリン！」と最も盛り上がるシー",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「お代は、ツケで！」創業100余年の老舗和菓子店、今年も一番足を運んでくれた客を",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「これにしよう！」と決めていた子どもの名前、旦那から「友達の子どもにいたから無理",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "韓国視察、写真を改ざん　福岡県議会事務局職員",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "出汁用に買った煮干しの中で、ひときわかっこいい煮干しがあったのでなんとなく捨てら",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "実はカルテは患者自身が見ることはできるけど、医学の基礎知識がない人はぶっちゃけ見",
+      "title": "『トルコライス』とかいう名前なのに豚カツが乗ってるイカれた国産料理(トルコは国民",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "今住んでいる家の退去を考えているけど亡くなった母親が契約、大家さんの連絡先も仲介",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "小6息子が帰宅後「おれ初めて男からナンパされたわw」と…どうやら「道案内をしてほ",
+      "title": "山梨方面に行くと、一升瓶で『ぶどう汁』『ぶどう液』というものが売られている「ぶど",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
