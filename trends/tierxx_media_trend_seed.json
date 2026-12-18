@@ -2,16 +2,52 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-18T17:39:14+0900",
-    "record_count": 32,
-    "source_total_in_db": 1910,
+    "generated_at": "2026-12-18T23:16:47+0900",
+    "record_count": 34,
+    "source_total_in_db": 1912,
     "provenance_breakdown": {
-      "evidence": 1239,
+      "evidence": 1241,
       "pain_seed": 671
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_7ef9195c4ef1",
+      "trend_term": "幹細胞・エクソソーム毛髪再生",
+      "raw_title": "聖心美容クリニック・鎌倉達郎統括院長が韓国の国際学会「ICLAS」で毛髪再生医療について講演｜脂肪由来幹細胞・エクソソームによる薄毛治療の可能性を発表 - Infoseek",
+      "summary": "聖心美容クリニック統括院長が国際学会ICLASで、脂肪由来幹細胞・エクソソームによる薄毛治療の可能性について講演。毛髪再生医療の研究動向を発表。",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvVjdHOU10VGNUV0phSUxNcm1GRmRfbDVKVDh4TlctSXg4c2cwa1lFUUpQY1BkVmwzaFJQNnNmUVhhWnZBVWJhM0hQVFZWUEVfNW9PaXdUR3lKQnViNDQ1QnRzUTYzOHkxcnczMHkxangxZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvVjdHOU10VGNUV0phSUxNcm1GRmRfbDVKVDh4TlctSXg4c2cwa1lFUUpQY1BkVmwzaFJQNnNmUVhhWnZBVWJhM0hQVFZWUEVfNW9PaXdUR3lKQnViNDQ1QnRzUTYzOHkxcnczMHkxangxZw?oc=5",
+      "source_name": "Infoseek",
+      "monitor_id": "bm-regen-news",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "soft_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-23T23:16:32+0900",
+      "status": "candidate",
+      "created_at": "2026-12-18T23:16:32+0900"
+    },
+    {
+      "seed_id": "seed_211912b9be46",
+      "trend_term": "京都HIFU医院選定",
+      "raw_title": "【2026年】京都府の医療ハイフ（HIFU） おすすめしたい6医院 - メディカルドック",
+      "summary": "2026年時点での京都府内のHIFU対応医院6施設がメディカルドックにより整理されている。地域別選定情報として読者の医院探索に値する。",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ia1lHcFR1NFlIN0FXb0ptSVQ0OTdwb1BnazdDQkhwS21FbFRMem15VFo1R3A1RWFGb1dkaS0wNzV4ZGxUN2pIV2R1T3pEbWtzT0EtS0tyWVZMVHc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ia1lHcFR1NFlIN0FXb0ptSVQ0OTdwb1BnazdDQkhwS21FbFRMem15VFo1R3A1RWFGb1dkaS0wNzV4ZGxUN2pIV2R1T3pEbWtzT0EtS0tyWVZMVHc?oc=5",
+      "source_name": "メディカルドック",
+      "monitor_id": "bm-machine-trend",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "soft_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-23T23:16:28+0900",
+      "status": "candidate",
+      "created_at": "2026-12-18T23:16:28+0900"
+    },
     {
       "seed_id": "seed_29cef909bb31",
       "trend_term": "訪韓美容医療予約需要",
