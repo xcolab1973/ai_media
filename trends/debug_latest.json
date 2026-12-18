@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:14:00+09:00",
+  "generated_at": "2026-12-18T23:26:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,43 +7,67 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 122,
+  "raw_pool_total": 132,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 30,
+      "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 15,
+    "neg_excluded": 13,
     "dedup_excluded": 8,
-    "passed_total": 99,
+    "passed_total": 111,
     "b2b_category_counts": {
-      "yahoo_realtime": 17,
+      "x_realtime": 10,
+      "yahoo_realtime": 30,
       "google_trends": 10,
-      "news_web": 28,
-      "x_realtime": 9,
-      "yahoo_news_ranking": 6
+      "news_web": 17,
+      "yahoo_news_ranking": 3
     }
   },
   "note_category_counts": {
-    "personal_story": 3,
-    "social_reaction": 15,
-    "opinion": 10,
-    "medical_science": 1,
-    "hard_fact": 35,
-    "policy": 6
+    "personal_story": 7,
+    "social_reaction": 23,
+    "opinion": 9,
+    "medical_science": 2,
+    "policy": 5,
+    "hard_fact": 24
   },
   "b2b_topic_category_counts": {
-    "personal_story": 3,
-    "social_reaction": 15,
-    "opinion": 10,
-    "hard_fact": 35,
+    "personal_story": 7,
     "policy": 6,
-    "medical_science": 1
+    "social_reaction": 23,
+    "opinion": 9,
+    "hard_fact": 23,
+    "medical_science": 2
   },
   "b2b_top10": [
+    {
+      "title": "最近毎日我が家のブロック塀にオシッコされていて辛い😭わざわざ他人の敷地に入って犬",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "「部外の危険な活動」への参加、当面見合わせを指示　小泉防衛相 | 毎日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "中世から続く貴族院を廃止、英首相の計画にチャールズ国王からも異例の指摘",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "淫夢KINGで学ぶ中国共産党の歴史｜TEN",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
     {
       "title": "「ダウン症が陽性なら中絶する」NIPT受検の投稿が25万いいねで炎上。「健常児な",
       "source_category": "yahoo_realtime",
@@ -51,55 +75,31 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "社内での打ち合わせ中、肩にブランケットをかけて参加する後輩にモヤモヤ…「だらしな",
+      "title": "悠仁さまが「ラーメン二郎」に来店　列に並んでいた客は二度見、自信なさげに“コール",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "特急「サンダーバード」廃止へ　北陸新幹線大阪延伸でJR西が方針 | 新潟日報",
+      "title": "日本サッカー協会",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "張本勲",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "「なぜ、そんなに高い金額になるのか！」高市首相が激怒、防衛費総額「66・3兆円」",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "policy"
     },
     {
-      "title": "加藤純一",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ローチケ",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ドコモ 見舞金",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "藤井風ライブ映像 無料公開の意義",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_entertainment",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "ウラジーミル・プーチン",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "cve-2026-143945",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "松尾統章",
+      "title": "幽 ☆ 遊 ☆ 白書",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,61 +107,61 @@
   ],
   "note_top10": [
     {
+      "title": "最近毎日我が家のブロック塀にオシッコされていて辛い😭わざわざ他人の敷地に入って犬",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "personal_story"
+    },
+    {
       "title": "「ダウン症が陽性なら中絶する」NIPT受検の投稿が25万いいねで炎上。「健常児な",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "社内での打ち合わせ中、肩にブランケットをかけて参加する後輩にモヤモヤ…「だらしな",
+      "title": "淫夢KINGで学ぶ中国共産党の歴史｜TEN",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "特急「サンダーバード」廃止へ　北陸新幹線大阪延伸でJR西が方針 | 新潟日報",
+      "title": "悠仁さまが「ラーメン二郎」に来店　列に並んでいた客は二度見、自信なさげに“コール",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "20代に読んだ吉田豪の「サブカル好きは中年になると病む」という言葉の意味を40代",
+      "title": "「本当ごめんだけど史上最高にヤバい」チェリオから発売中の”クワトロフォルマッジ風",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "topic_category": "personal_story"
     },
     {
-      "title": "海外ミステリを読書中、「つまり犯人はあなただ、キャサリン！」と最も盛り上がるシー",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "title": "塗ってすぐ靴下OKのかかとケア「ネイチャーコンク 薬用 フットケアローション」｜",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
     },
     {
-      "title": "「お代は、ツケで！」創業100余年の老舗和菓子店、今年も一番足を運んでくれた客を",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「これにしよう！」と決めていた子どもの名前、旦那から「友達の子どもにいたから無理",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "韓国視察、写真を改ざん　福岡県議会事務局職員",
+      "title": "米軍上層部、キューバでの軍事作戦を視野に計画立案　特殊部隊投入に重点　情報筋",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "『トルコライス』とかいう名前なのに豚カツが乗ってるイカれた国産料理(トルコは国民",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "小泉進次郎防衛相“逆ギレ会見”で「紅生姜しか食べてない」牛丼動画が再燃「節目で蒸",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "山梨方面に行くと、一升瓶で『ぶどう汁』『ぶどう液』というものが売られている「ぶど",
+      "title": "弘前は、なぜ葡萄の町にならなかったのか｜弘前　熊五郎",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "妹には推し絵師がいるが、そのアカウントは10月くらいから動いていない…という話を",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
