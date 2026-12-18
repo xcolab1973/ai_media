@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:26:00+09:00",
+  "generated_at": "2026-12-19T02:54:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,39 +16,45 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 13,
-    "dedup_excluded": 8,
-    "passed_total": 111,
+    "neg_excluded": 14,
+    "dedup_excluded": 9,
+    "passed_total": 109,
     "b2b_category_counts": {
-      "x_realtime": 10,
-      "yahoo_realtime": 30,
       "google_trends": 10,
-      "news_web": 17,
+      "yahoo_realtime": 29,
+      "x_realtime": 9,
+      "news_web": 19,
       "yahoo_news_ranking": 3
     }
   },
   "note_category_counts": {
-    "personal_story": 7,
-    "social_reaction": 23,
-    "opinion": 9,
-    "medical_science": 2,
-    "policy": 5,
-    "hard_fact": 24
+    "personal_story": 5,
+    "social_reaction": 21,
+    "opinion": 10,
+    "policy": 7,
+    "medical_science": 1,
+    "hard_fact": 26
   },
   "b2b_topic_category_counts": {
-    "personal_story": 7,
-    "policy": 6,
-    "social_reaction": 23,
-    "opinion": 9,
-    "hard_fact": 23,
-    "medical_science": 2
+    "opinion": 10,
+    "policy": 7,
+    "personal_story": 5,
+    "social_reaction": 21,
+    "hard_fact": 26,
+    "medical_science": 1
   },
   "b2b_top10": [
     {
-      "title": "最近毎日我が家のブロック塀にオシッコされていて辛い😭わざわざ他人の敷地に入って犬",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "personal_story"
+      "title": "バズリズム",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "首相、再発防止策の早期検討指示　陸自3尉死亡「大変重い事案」",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
     },
     {
       "title": "「部外の危険な活動」への参加、当面見合わせを指示　小泉防衛相 | 毎日新聞",
@@ -63,34 +69,16 @@
       "topic_category": "policy"
     },
     {
+      "title": "最近毎日我が家のブロック塀にオシッコされていて辛い😭わざわざ他人の敷地に入って犬",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "personal_story"
+    },
+    {
       "title": "淫夢KINGで学ぶ中国共産党の歴史｜TEN",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
-    },
-    {
-      "title": "「ダウン症が陽性なら中絶する」NIPT受検の投稿が25万いいねで炎上。「健常児な",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "悠仁さまが「ラーメン二郎」に来店　列に並んでいた客は二度見、自信なさげに“コール",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "日本サッカー協会",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "張本勲",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
     },
     {
       "title": "「なぜ、そんなに高い金額になるのか！」高市首相が激怒、防衛費総額「66・3兆円」",
@@ -99,7 +87,19 @@
       "topic_category": "policy"
     },
     {
-      "title": "幽 ☆ 遊 ☆ 白書",
+      "title": "北海道三陸沖 後発巨大地震に注意",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_topics",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "橋下徹",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "陸上自衛隊 東千歳駐屯地",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -113,28 +113,28 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "「ダウン症が陽性なら中絶する」NIPT受検の投稿が25万いいねで炎上。「健常児な",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
       "title": "淫夢KINGで学ぶ中国共産党の歴史｜TEN",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "悠仁さまが「ラーメン二郎」に来店　列に並んでいた客は二度見、自信なさげに“コール",
+      "title": "MADE IN YAMATO - 第２８話　望森京一の逆襲 | ヤンマガWeb",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「本当ごめんだけど史上最高にヤバい」チェリオから発売中の”クワトロフォルマッジ風",
+      "title": "賃貸で「排水管の掃除来ましたー、台所と浴室掃除しますので、今いいですか？」と言わ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
-      "topic_category": "personal_story"
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "バズリズム",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     },
     {
       "title": "塗ってすぐ靴下OKのかかとケア「ネイチャーコンク 薬用 フットケアローション」｜",
@@ -143,25 +143,25 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "米軍上層部、キューバでの軍事作戦を視野に計画立案　特殊部隊投入に重点　情報筋",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "title": "「本当ごめんだけど史上最高にヤバい」チェリオから発売中の”クワトロフォルマッジ風",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "personal_story"
     },
     {
-      "title": "小泉進次郎防衛相“逆ギレ会見”で「紅生姜しか食べてない」牛丼動画が再燃「節目で蒸",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "弘前は、なぜ葡萄の町にならなかったのか｜弘前　熊五郎",
+      "title": "XユーザーのBreatheArts staffさん: 「【お詫びとお知らせ】 こ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "妹には推し絵師がいるが、そのアカウントは10月くらいから動いていない…という話を",
+      "title": "深夜2時に福井の闇の中で娘とポケモンGOの「ジム落とし」のため停車していたら、バ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "学童に行かず帰宅した娘に理由を聞いたら「用もないのに絡んでくる男の先生」が原因だ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
