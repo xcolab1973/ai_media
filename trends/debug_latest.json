@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:05:00+09:00",
+  "generated_at": "2026-12-18T09:58:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,99 +7,99 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 16,
-    "dedup_excluded": 7,
-    "passed_total": 109,
+    "neg_excluded": 15,
+    "dedup_excluded": 10,
+    "passed_total": 97,
     "b2b_category_counts": {
-      "yahoo_realtime": 31,
       "x_realtime": 9,
+      "news_web": 25,
+      "yahoo_realtime": 18,
       "google_trends": 10,
-      "news_web": 15,
-      "yahoo_news_ranking": 5
+      "yahoo_news_ranking": 8
     }
   },
   "note_category_counts": {
-    "social_reaction": 23,
     "personal_story": 3,
-    "opinion": 7,
-    "medical_science": 4,
-    "policy": 12,
-    "hard_fact": 21
+    "social_reaction": 16,
+    "opinion": 9,
+    "medical_science": 2,
+    "hard_fact": 35,
+    "policy": 5
   },
   "b2b_topic_category_counts": {
-    "policy": 12,
-    "social_reaction": 23,
-    "opinion": 7,
-    "hard_fact": 21,
-    "medical_science": 4,
-    "personal_story": 3
+    "social_reaction": 16,
+    "hard_fact": 35,
+    "personal_story": 3,
+    "opinion": 9,
+    "policy": 5,
+    "medical_science": 2
   },
   "b2b_top10": [
     {
-      "title": "英、貴族院を廃止して公選制の上院に　首相が発表",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "社内での打ち合わせ中、肩にブランケットをかけて参加する後輩にモヤモヤ…「だらしな",
+      "title": "若手医師が作った紹介状に「かなり言い返してくる人なので注意」とあったので、患者が",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ニュース - 角川シネマ有楽町",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ノルウェーサーモン",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ロト6当選番号速報",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
+      "title": "無人餃子店が激減 ブームなぜ終了",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_topics",
       "topic_category": "hard_fact"
     },
     {
-      "title": "非公選制の貴族院廃止 英首相計画",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_topics",
-      "topic_category": "policy"
+      "title": "「ダウン症が陽性なら中絶する」NIPT受検の投稿が25万いいねで炎上。「健常児な",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
     },
     {
-      "title": "日本に1歳から住んでいる中国人、出生届やパスポートは「女」なのに2007年に誰か",
+      "title": "社内での打ち合わせ中、肩にブランケットをかけて参加する後輩にモヤモヤ…「だらしな",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "意外と知らない鳥のネタ漫画がトリビアいっぱいで楽しい…「カラスは意外と人が怖い」",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "特急「サンダーバード」廃止へ　北陸新幹線大阪延伸でJR西が方針 | 新潟日報",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "epic games",
+      "title": "年賀状",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "濃霧",
+      "title": "トランプ エプスタイン",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "氷河期ワイのパワハラ経験とZ世代のパワハラ基準が違い過ぎて、そよかぜレベルでメン",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ai駆動開発実践ガイドブック",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "朝日杯フューチュリティステークス 過去",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,63 +107,63 @@
   ],
   "note_top10": [
     {
+      "title": "「ダウン症が陽性なら中絶する」NIPT受検の投稿が25万いいねで炎上。「健常児な",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "若手医師が作った紹介状に「かなり言い返してくる人なので注意」とあったので、患者が",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "社内での打ち合わせ中、肩にブランケットをかけて参加する後輩にモヤモヤ…「だらしな",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "特急「サンダーバード」廃止へ　北陸新幹線大阪延伸でJR西が方針 | 新潟日報",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ガス暖房の代わりにエアコンを使ったらガス代が23,000円減ったが電気代が7,0",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ニュース - 角川シネマ有楽町",
+      "title": "氷河期ワイのパワハラ経験とZ世代のパワハラ基準が違い過ぎて、そよかぜレベルでメン",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "日本に1歳から住んでいる中国人、出生届やパスポートは「女」なのに2007年に誰か",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "意外と知らない鳥のネタ漫画がトリビアいっぱいで楽しい…「カラスは意外と人が怖い」",
+      "title": "出汁用に買った煮干しの中で、ひときわかっこいい煮干しがあったのでなんとなく捨てら",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "【レシピあり】イギリス人「日本で暮らしていて特に苦労することの一つが、本格的なス",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "低収入や貯金のために実家暮らしを続けてきたが、親が老いて弱気になり頼られがちにな",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "「お母さん、オンドゥル語って知ってる？」今中学校でレジェンド級ネットミームが広ま",
+      "title": "実はカルテは患者自身が見ることはできるけど、医学の基礎知識がない人はぶっちゃけ見",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「異世界転生もので右翼をやる展開を見てみたい」の願望に、安徳天皇モデルの異世界転",
+      "title": "今住んでいる家の退去を考えているけど亡くなった母親が契約、大家さんの連絡先も仲介",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "能面を参考に「お歯黒メイクをやってみた」という人のメイク動画、実際に見るとなぜ当",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "マクドナルドのレギュラーメニュー格付け",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "小6息子が帰宅後「おれ初めて男からナンパされたわw」と…どうやら「道案内をしてほ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
