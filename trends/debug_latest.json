@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:37:00+09:00",
+  "generated_at": "2026-12-20T02:21:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,38 +16,41 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 9,
-    "dedup_excluded": 10,
-    "passed_total": 113,
+    "neg_excluded": 10,
+    "dedup_excluded": 13,
+    "passed_total": 109,
     "b2b_category_counts": {
-      "yahoo_realtime": 32,
-      "news_web": 17,
+      "yahoo_realtime": 29,
       "google_trends": 10,
-      "x_realtime": 8,
-      "yahoo_news_ranking": 3
+      "news_web": 19,
+      "x_realtime": 6,
+      "yahoo_news_ranking": 6
     }
   },
   "note_category_counts": {
-    "personal_story": 3,
-    "social_reaction": 31,
-    "opinion": 10,
-    "policy": 5,
-    "hard_fact": 20,
-    "medical_science": 1
+    "social_reaction": 28,
+    "personal_story": 2,
+    "analysis": 2,
+    "opinion": 8,
+    "hard_fact": 24,
+    "policy": 4,
+    "medical_science": 2
   },
   "b2b_topic_category_counts": {
-    "personal_story": 3,
-    "social_reaction": 31,
-    "hard_fact": 21,
-    "opinion": 10,
-    "policy": 5
+    "social_reaction": 28,
+    "personal_story": 2,
+    "opinion": 8,
+    "hard_fact": 25,
+    "analysis": 2,
+    "policy": 4,
+    "medical_science": 1
   },
   "b2b_top10": [
     {
-      "title": "ベストバイ2026：中年男性の美容と海外旅行対策｜柳樂光隆",
+      "title": "【閲覧注意】「入隊の儀式をやる」陸自の「私的訓練」事件が大きな議論となる中、自衛",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
+      "topic_category": "social_reaction"
     },
     {
       "title": "2026年ベストバイ｜花",
@@ -56,49 +59,49 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "彼氏と一緒に行った焼き鳥屋で大きいつくねが出てきてかぶりついたら、女性店員さんか",
+      "title": "ベストバイ2026：中年男性の美容と海外旅行対策｜柳樂光隆",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "personal_story"
     },
     {
-      "title": "後発地震情報 冬場避難の注意点",
+      "title": "リヴァプール 対 トッテナム",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "20日関東で積雪恐れ 路面凍結注意",
       "source_category": "news_web",
-      "raw_source_key": "yahoo_news_domestic",
+      "raw_source_key": "yahoo_news_topics",
       "topic_category": "hard_fact"
     },
     {
-      "title": "オンラインで外国人の採用面接をしたら、職務経歴書は流暢な日本語なのに会話すると具",
+      "title": "「メーカー嬉しかっただろうな」ホテルの歯ブラシが良すぎて調べたら専用の業者だった",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「かけそば、素ラーメンがあるのなら、素パスタもあるのではないか」と試しに作ったら",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ブライアン・ノーマン・ジュニア",
+      "title": "アーリング・ブラウト・ハーランド",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "今田耕司",
+      "title": "藤田ニコル",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "アベマ",
+      "title": "fod",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "hulu",
+      "title": "スポティファイ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -106,10 +109,10 @@
   ],
   "note_top10": [
     {
-      "title": "ベストバイ2026：中年男性の美容と海外旅行対策｜柳樂光隆",
+      "title": "【閲覧注意】「入隊の儀式をやる」陸自の「私的訓練」事件が大きな議論となる中、自衛",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
+      "topic_category": "social_reaction"
     },
     {
       "title": "2026年ベストバイ｜花",
@@ -118,13 +121,19 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "彼氏と一緒に行った焼き鳥屋で大きいつくねが出てきてかぶりついたら、女性店員さんか",
+      "title": "ベストバイ2026：中年男性の美容と海外旅行対策｜柳樂光隆",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "「かけそば、素ラーメンがあるのなら、素パスタもあるのではないか」と試しに作ったら",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「かけそば、素ラーメンがあるのなら、素パスタもあるのではないか」と試しに作ったら",
+      "title": "「メーカー嬉しかっただろうな」ホテルの歯ブラシが良すぎて調べたら専用の業者だった",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -136,34 +145,28 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "【ボイスドラマ】明るい幽霊^^の願い事【超かぐや姫！】",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「メーカー嬉しかっただろうな」ホテルの歯ブラシが良すぎて調べたら専用の業者だった",
+      "title": "新築の際、軽い気持ちで庭に『ゴールドクレスト』を植えるのはやめておいた方が良い→",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「捜査にまったく影響しないと言い切れるでしょうか」陸自「私的訓練」事件、メディア",
+      "title": "スーパーで買った魚を頭ごと鍋にして食ってたら、噛めない硬いものが→吐き出したら恐",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "日本の武士はなぜ、あんな奇妙な髪型だったのか? ー 月代の知られざる機能の発見と",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "「すっげー時代」資産のあった古代ローマには飯に香草を山ほど使った→結果、一部が絶",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ドンキの電子マネー「majica」に不正アクセス、顧客情報約75万件漏えい　クレ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "title": "ロックアウトとは",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "analysis"
     }
   ]
 }
