@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:58:00+09:00",
+  "generated_at": "2026-12-19T22:37:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,99 +7,98 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 122,
+  "raw_pool_total": 132,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 30,
+      "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 14,
-    "dedup_excluded": 11,
-    "passed_total": 97,
+    "neg_excluded": 9,
+    "dedup_excluded": 10,
+    "passed_total": 113,
     "b2b_category_counts": {
-      "x_realtime": 7,
-      "yahoo_realtime": 19,
-      "news_web": 28,
+      "yahoo_realtime": 32,
+      "news_web": 17,
       "google_trends": 10,
-      "yahoo_news_ranking": 6
+      "x_realtime": 8,
+      "yahoo_news_ranking": 3
     }
   },
   "note_category_counts": {
-    "social_reaction": 19,
-    "personal_story": 2,
+    "personal_story": 3,
+    "social_reaction": 31,
     "opinion": 10,
-    "medical_science": 2,
-    "hard_fact": 36,
-    "policy": 1
+    "policy": 5,
+    "hard_fact": 20,
+    "medical_science": 1
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 19,
-    "hard_fact": 35,
+    "personal_story": 3,
+    "social_reaction": 31,
+    "hard_fact": 21,
     "opinion": 10,
-    "personal_story": 2,
-    "policy": 2,
-    "medical_science": 2
+    "policy": 5
   },
   "b2b_top10": [
     {
+      "title": "ベストバイ2026：中年男性の美容と海外旅行対策｜柳樂光隆",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "2026年ベストバイ｜花",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "彼氏と一緒に行った焼き鳥屋で大きいつくねが出てきてかぶりついたら、女性店員さんか",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "北海道・別海町で震度５強、北海道から千葉県にかけ「後発地震注意情報」…「特別な備",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "ホームドア 撮り鉄が危険な撮影",
+      "title": "後発地震情報 冬場避難の注意点",
       "source_category": "news_web",
-      "raw_source_key": "yahoo_news_topics",
+      "raw_source_key": "yahoo_news_domestic",
       "topic_category": "hard_fact"
     },
     {
-      "title": "後発地震注意情報 気象庁「周辺では過去にM8級や続発事例も」 | NHKニュース",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "猫猫 壬氏",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "三遠 対 名古屋d",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ブックオフで1,760円の「ある帯」を見つけ、叫びそうになりながら即買い→実はミ",
+      "title": "オンラインで外国人の採用面接をしたら、職務経歴書は流暢な日本語なのに会話すると具",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "シャトレーゼのマルゲリータ、定番商品にリニューアルでアレルギー食品をぶち込んでく",
+      "title": "「かけそば、素ラーメンがあるのなら、素パスタもあるのではないか」と試しに作ったら",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "太陽",
+      "title": "ブライアン・ノーマン・ジュニア",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "rattle",
+      "title": "今田耕司",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "アベマ",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "hulu",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,61 +106,61 @@
   ],
   "note_top10": [
     {
+      "title": "ベストバイ2026：中年男性の美容と海外旅行対策｜柳樂光隆",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "2026年ベストバイ｜花",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "彼氏と一緒に行った焼き鳥屋で大きいつくねが出てきてかぶりついたら、女性店員さんか",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「かけそば、素ラーメンがあるのなら、素パスタもあるのではないか」と試しに作ったら",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "オンラインで外国人の採用面接をしたら、職務経歴書は流暢な日本語なのに会話すると具",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "【ボイスドラマ】明るい幽霊^^の願い事【超かぐや姫！】",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「メーカー嬉しかっただろうな」ホテルの歯ブラシが良すぎて調べたら専用の業者だった",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ブックオフで1,760円の「ある帯」を見つけ、叫びそうになりながら即買い→実はミ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "シャトレーゼのマルゲリータ、定番商品にリニューアルでアレルギー食品をぶち込んでく",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "置き配にしない理由は一人暮らしだと仕事を終えて帰るまで回収できないから…「盗まれ",
+      "title": "「捜査にまったく影響しないと言い切れるでしょうか」陸自「私的訓練」事件、メディア",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "アメリカで弁護士をしている実父、実母が私を身ごもった時に妻子がいるからと逃げたが",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "@mo39ma のポスト on X（2026-12-19 09:43） / X",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "数年前にスマホを排水溝に落としてマジックハンドで助けてもらった…その経験から弟の",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "バイトで客の話を聞いてる時に無意識に後ろで手を組んだら「随分と客を舐めて下に見て",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "大手銀行の口座から不正引き出し　アプリ操作か　県内の会社員が数百万円の被害",
+      "title": "日本の武士はなぜ、あんな奇妙な髪型だったのか? ー 月代の知られざる機能の発見と",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「お客様お一人につき各種類1個まで」と書かれていたのでコンビニでポーチとエコバッ",
+      "title": "ドンキの電子マネー「majica」に不正アクセス、顧客情報約75万件漏えい　クレ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
