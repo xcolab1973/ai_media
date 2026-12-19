@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:52:00+09:00",
+  "generated_at": "2026-12-19T15:58:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,99 +7,99 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 13,
-    "dedup_excluded": 10,
-    "passed_total": 109,
+    "neg_excluded": 14,
+    "dedup_excluded": 11,
+    "passed_total": 97,
     "b2b_category_counts": {
-      "yahoo_realtime": 29,
+      "x_realtime": 7,
+      "yahoo_realtime": 19,
+      "news_web": 28,
       "google_trends": 10,
-      "news_web": 17,
-      "x_realtime": 8,
       "yahoo_news_ranking": 6
     }
   },
   "note_category_counts": {
-    "personal_story": 4,
-    "social_reaction": 18,
+    "social_reaction": 19,
+    "personal_story": 2,
     "opinion": 10,
     "medical_science": 2,
-    "hard_fact": 30,
-    "policy": 6
+    "hard_fact": 36,
+    "policy": 1
   },
   "b2b_topic_category_counts": {
-    "hard_fact": 30,
+    "social_reaction": 19,
+    "hard_fact": 35,
     "opinion": 10,
-    "policy": 6,
-    "personal_story": 4,
-    "social_reaction": 18,
+    "personal_story": 2,
+    "policy": 2,
     "medical_science": 2
   },
   "b2b_top10": [
     {
-      "title": "「北海道・三陸沖後発地震注意情報」 発表 | NHKニュース",
+      "title": "彼氏と一緒に行った焼き鳥屋で大きいつくねが出てきてかぶりついたら、女性店員さんか",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "北海道・別海町で震度５強、北海道から千葉県にかけ「後発地震注意情報」…「特別な備",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "hard_fact"
     },
     {
-      "title": "松井秀喜",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "「質問の趣旨を正確にくみ取って下さい」異例の注意勧告も…小泉防衛相　“格闘技イベ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "「部外の危険な活動」への参加、当面見合わせを指示　小泉防衛相 | 毎日新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "アメリカで弁護士をしている実父、実母が私を身ごもった時に妻子がいるからと逃げたが",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "「女性化（Feminisation）」論争――女性の社会進出が西洋文明の機能不全",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "his",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "介護報酬 実質5%台に引き上げへ",
+      "title": "ホームドア 撮り鉄が危険な撮影",
       "source_category": "news_web",
       "raw_source_key": "yahoo_news_topics",
       "topic_category": "hard_fact"
     },
     {
-      "title": "MAO ZEDONG(繁体字訳、解説付き）",
+      "title": "後発地震注意情報 気象庁「周辺では過去にM8級や続発事例も」 | NHKニュース",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "猫猫 壬氏",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "三遠 対 名古屋d",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ブックオフで1,760円の「ある帯」を見つけ、叫びそうになりながら即買い→実はミ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "受信料",
+      "title": "シャトレーゼのマルゲリータ、定番商品にリニューアルでアレルギー食品をぶち込んでく",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "太陽",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "rattle",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,63 +107,63 @@
   ],
   "note_top10": [
     {
+      "title": "彼氏と一緒に行った焼き鳥屋で大きいつくねが出てきてかぶりついたら、女性店員さんか",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ブックオフで1,760円の「ある帯」を見つけ、叫びそうになりながら即買い→実はミ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "シャトレーゼのマルゲリータ、定番商品にリニューアルでアレルギー食品をぶち込んでく",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "置き配にしない理由は一人暮らしだと仕事を終えて帰るまで回収できないから…「盗まれ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "アメリカで弁護士をしている実父、実母が私を身ごもった時に妻子がいるからと逃げたが",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "「女性化（Feminisation）」論争――女性の社会進出が西洋文明の機能不全",
+      "title": "@mo39ma のポスト on X（2026-12-19 09:43） / X",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "数年前にスマホを排水溝に落としてマジックハンドで助けてもらった…その経験から弟の",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "バイトで客の話を聞いてる時に無意識に後ろで手を組んだら「随分と客を舐めて下に見て",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "大手銀行の口座から不正引き出し　アプリ操作か　県内の会社員が数百万円の被害",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "MAO ZEDONG(繁体字訳、解説付き）",
+      "title": "「お客様お一人につき各種類1個まで」と書かれていたのでコンビニでポーチとエコバッ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "友達が湯葉の作り方を知らず豆乳鍋をして出来る湯葉を「ぶよぶよで食感がキモい膜」扱",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "勤務先のスナックでお客に「春から大学院行くんです」と話したら「来年30やろ？いつ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "パーソナルトレーナー業を始めたら、お客さんのあまりの運動のできなさに「思っていた",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "街録chで空き巣、金庫破り、ひったくりなどの指示役をしていたとかつて語った件に関",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "18時の約束に来ないので連絡、「連絡するの遅くない？普通に30分前について連絡す",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "小学5年生の娘から「××を嫌い組」というLINEグループに勝手に入れられたと相談",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「あの、最近の映画から入ったのでやっぱりゼロゴジで……」ゴジラにハマって一番好き",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
