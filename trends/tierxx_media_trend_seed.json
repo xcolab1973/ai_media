@@ -2,16 +2,52 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-18T23:16:47+0900",
-    "record_count": 34,
-    "source_total_in_db": 1912,
+    "generated_at": "2026-12-19T17:21:32+0900",
+    "record_count": 33,
+    "source_total_in_db": 1914,
     "provenance_breakdown": {
-      "evidence": 1241,
-      "pain_seed": 671
+      "evidence": 1242,
+      "pain_seed": 672
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_b2113c5415e1",
+      "trend_term": "美容医療の人材育成",
+      "raw_title": "JAPSA初のサマースクールを開催 ー医学生・若手医師が美容医療に触れる学びと挑戦の２daysー - PR TIMES",
+      "summary": "日本美容外科学会（JAPSA）が医学生・若手医師向けのサマースクールを初開催。美容医療分野への人材流入施策として注目される。",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41a2JuZEd5WmUzYzhPVGxoTzRtOFYyOElZT1E3UkNFdVZDSVd4SW5wZG9rcVc2RzZUalBQWHpaZ3ppejVwVWQ0WDdLcXNBcFVMNzJDRVpNU0RLdUQ3N3lGUW54RW9xRHFsQVE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41a2JuZEd5WmUzYzhPVGxoTzRtOFYyOElZT1E3UkNFdVZDSVd4SW5wZG9rcVc2RzZUalBQWHpaZ3ppejVwVWQ0WDdLcXNBcFVMNzJDRVpNU0RLdUQ3N3lGUW54RW9xRHFsQVE?oc=5",
+      "source_name": "PR TIMES",
+      "monitor_id": "bm-sns-trend",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-24T17:21:32+0900",
+      "status": "candidate",
+      "created_at": "2026-12-19T17:21:32+0900"
+    },
+    {
+      "seed_id": "seed_c62dddf874aa",
+      "trend_term": "セレブの顔面変化告白",
+      "raw_title": "Mattがヒアルロン酸注入で「顎が3cm伸びる」顔面激変を告白 (2026年10月11日掲載) - ライブドアニュース",
+      "summary": "著名人がヒアルロン酸注入による顔面の変化を公表。読者の「注入後の見た目変化」に関する実際の不安や期待値の参考になる情報源。",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3T2ZZTC1VZ2xSWHB4NDRhRjU4QXNwSjBMTkdjX2E2c1hHY1RHN3RBZmtVVlhjWmRzVGZYMlgyMlN2bXBFVGR5WDl1R1dtUUctRVhtVW9GZjVzZ1U1bGc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3T2ZZTC1VZ2xSWHB4NDRhRjU4QXNwSjBMTkdjX2E2c1hHY1RHN3RBZmtVVlhjWmRzVGZYMlgyMlN2bXBFVGR5WDl1R1dtUUctRVhtVW9GZjVzZ1U1bGc?oc=5",
+      "source_name": "ライブドアニュース",
+      "monitor_id": "bm-injection-trend",
+      "provenance_kind": "pain_seed",
+      "claim_type_hint": "soft_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-24T17:21:10+0900",
+      "status": "candidate",
+      "created_at": "2026-12-19T17:21:10+0900"
+    },
     {
       "seed_id": "seed_7ef9195c4ef1",
       "trend_term": "幹細胞・エクソソーム毛髪再生",
@@ -319,24 +355,6 @@
       "created_at": "2026-12-16T22:40:20+0900"
     },
     {
-      "seed_id": "seed_2c3b345d168e",
-      "trend_term": "セレブのボトックス使い分け",
-      "raw_title": "アイドル時代に「足のボトックスはやってた」 板野友美、35歳の今は「顔のボトックスはやらない」 - ライブドアニュース",
-      "summary": "板野友美が35歳現在でボトックス使用の判断基準を語る。部位別・年齢別の施術選択に関する実例",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlMXkyYTZELUFiemstVnZWYmtXa0xGRDdhNzdCVC05UWlWNlNxRElJaENRRno4dE1zYnJaMDNPN21ZX2x1d3FzQTVmSk40RnlaS1VtczRlWjJSZ2RwejVv?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlMXkyYTZELUFiemstVnZWYmtXa0xGRDdhNzdCVC05UWlWNlNxRElJaENRRno4dE1zYnJaMDNPN21ZX2x1d3FzQTVmSk40RnlaS1VtczRlWjJSZ2RwejVv?oc=5",
-      "source_name": "ライブドアニュース",
-      "monitor_id": "bm-injection-trend",
-      "provenance_kind": "pain_seed",
-      "claim_type_hint": "soft_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-21T22:40:01+0900",
-      "status": "candidate",
-      "created_at": "2026-12-16T22:40:01+0900"
-    },
-    {
       "seed_id": "seed_5efdb7260bfe",
       "trend_term": "ヒアルロン酸注入の落とし穴",
       "raw_title": "SNSの流行に左右されないで 「ヒアルロン酸注入」を受ける前に皮膚科医が伝えたいこと (2026年11月28日掲載) - ライブドアニュース",
@@ -535,24 +553,6 @@
       "created_at": "2026-12-14T18:38:41+0900"
     },
     {
-      "seed_id": "seed_7dcdb1e21d6b",
-      "trend_term": "美容医療の倫理問題",
-      "raw_title": "カリスマ美容外科医、女性トラブルを謝罪「配慮を欠いた言動」 未成年への犯罪行為は否定「神に誓う」 - スポニチ Sponichi Annex",
-      "summary": "カリスマ美容外科医が女性トラブルについて謝罪。配慮を欠いた言動を認めつつ、未成年への犯罪行為は否定。美容医療施設での医師の行動規範が問われる事案。",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOS1TeG93ekEtQldnbkV1aGVDSEtYVlhWQVJBa0F5cHZ2d1BjcDJlNDV6U0JScWZycWxpalFnOTl2NnAwZlE4dkhRczQzOEc3MlR0YVdYSUJOelliWEZMazVWcXl3UTdaN21aZ0htVFdTeVh1amNId2RlUG1CTHdFX2ZxbldiTGxxYjZfSk14czJaaDcwTnJFN291RQ?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOS1TeG93ekEtQldnbkV1aGVDSEtYVlhWQVJBa0F5cHZ2d1BjcDJlNDV6U0JScWZycWxpalFnOTl2NnAwZlE4dkhRczQzOEc3MlR0YVdYSUJOelliWEZMazVWcXl3UTdaN21aZ0htVFdTeVh1amNId2RlUG1CTHdFX2ZxbldiTGxxYjZfSk14czJaaDcwTnJFN291RQ?oc=5",
-      "source_name": "スポニチ Sponichi Annex",
-      "monitor_id": "bm-sns-trend",
-      "provenance_kind": "pain_seed",
-      "claim_type_hint": "soft_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-19T08:01:03+0900",
-      "status": "candidate",
-      "created_at": "2026-12-14T08:01:03+0900"
-    },
-    {
       "seed_id": "seed_af320ebf6907",
       "trend_term": "美容医療の医療事故対応",
       "raw_title": "美容整形の新人研修で医療事故の対処を出題→院長の『正解』を聞いた瞬間…「…えぇ」場が凍りついた【マンガ】 - TRILL",
@@ -569,24 +569,6 @@
       "valid_until": "2026-12-28T08:00:56+0900",
       "status": "candidate",
       "created_at": "2026-12-14T08:00:56+0900"
-    },
-    {
-      "seed_id": "seed_2496c0cdc0ff",
-      "trend_term": "美容医療の費用実態",
-      "raw_title": "美容医療「年10万円以上」は3割 経験者500人調査 情報氾濫で不安も - 日経クロストレンド",
-      "summary": "経験者500人の調査で、美容医療に年10万円以上費やす層が3割を占めることが判明。情報過多による不安も課題として浮上。",
-      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Nc2VhSUs0WWpfdEhwNndoNk1tNlBxc1ZNdk1ONmVhOU9waVJXdktpQV85RlViWEl1YTE5R0FDRW91LUxJSk5maWNRaVA3R3RMcDhQcjVDX1pBU1BWTHhOSnQta3hDdw?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Nc2VhSUs0WWpfdEhwNndoNk1tNlBxc1ZNdk1ONmVhOU9waVJXdktpQV85RlViWEl1YTE5R0FDRW91LUxJSk5maWNRaVA3R3RMcDhQcjVDX1pBU1BWTHhOSnQta3hDdw?oc=5",
-      "source_name": "日経クロストレンド",
-      "monitor_id": "bm-sns-trend",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-19T01:28:38+0900",
-      "status": "candidate",
-      "created_at": "2026-12-14T01:28:38+0900"
     },
     {
       "seed_id": "seed_d0089a7c5272",
