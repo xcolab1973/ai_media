@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:54:00+09:00",
+  "generated_at": "2026-12-19T09:52:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,42 +16,48 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 14,
-    "dedup_excluded": 9,
+    "neg_excluded": 13,
+    "dedup_excluded": 10,
     "passed_total": 109,
     "b2b_category_counts": {
-      "google_trends": 10,
       "yahoo_realtime": 29,
-      "x_realtime": 9,
-      "news_web": 19,
-      "yahoo_news_ranking": 3
+      "google_trends": 10,
+      "news_web": 17,
+      "x_realtime": 8,
+      "yahoo_news_ranking": 6
     }
   },
   "note_category_counts": {
-    "personal_story": 5,
-    "social_reaction": 21,
+    "personal_story": 4,
+    "social_reaction": 18,
     "opinion": 10,
-    "policy": 7,
-    "medical_science": 1,
-    "hard_fact": 26
+    "medical_science": 2,
+    "hard_fact": 30,
+    "policy": 6
   },
   "b2b_topic_category_counts": {
+    "hard_fact": 30,
     "opinion": 10,
-    "policy": 7,
-    "personal_story": 5,
-    "social_reaction": 21,
-    "hard_fact": 26,
-    "medical_science": 1
+    "policy": 6,
+    "personal_story": 4,
+    "social_reaction": 18,
+    "medical_science": 2
   },
   "b2b_top10": [
     {
-      "title": "バズリズム",
+      "title": "「北海道・三陸沖後発地震注意情報」 発表 | NHKニュース",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "松井秀喜",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "首相、再発防止策の早期検討指示　陸自3尉死亡「大変重い事案」",
+      "title": "「質問の趣旨を正確にくみ取って下さい」異例の注意勧告も…小泉防衛相　“格闘技イベ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "policy"
@@ -63,43 +69,37 @@
       "topic_category": "policy"
     },
     {
-      "title": "中世から続く貴族院を廃止、英首相の計画にチャールズ国王からも異例の指摘",
+      "title": "アメリカで弁護士をしている実父、実母が私を身ごもった時に妻子がいるからと逃げたが",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "最近毎日我が家のブロック塀にオシッコされていて辛い😭わざわざ他人の敷地に入って犬",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
       "topic_category": "personal_story"
     },
     {
-      "title": "淫夢KINGで学ぶ中国共産党の歴史｜TEN",
+      "title": "「女性化（Feminisation）」論争――女性の社会進出が西洋文明の機能不全",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「なぜ、そんなに高い金額になるのか！」高市首相が激怒、防衛費総額「66・3兆円」",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "北海道三陸沖 後発巨大地震に注意",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_topics",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "橋下徹",
+      "title": "his",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "陸上自衛隊 東千歳駐屯地",
+      "title": "介護報酬 実質5%台に引き上げへ",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_topics",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "MAO ZEDONG(繁体字訳、解説付き）",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "受信料",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,61 +107,61 @@
   ],
   "note_top10": [
     {
-      "title": "最近毎日我が家のブロック塀にオシッコされていて辛い😭わざわざ他人の敷地に入って犬",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "淫夢KINGで学ぶ中国共産党の歴史｜TEN",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "MADE IN YAMATO - 第２８話　望森京一の逆襲 | ヤンマガWeb",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "賃貸で「排水管の掃除来ましたー、台所と浴室掃除しますので、今いいですか？」と言わ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "バズリズム",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "塗ってすぐ靴下OKのかかとケア「ネイチャーコンク 薬用 フットケアローション」｜",
+      "title": "アメリカで弁護士をしている実父、実母が私を身ごもった時に妻子がいるからと逃げたが",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "「本当ごめんだけど史上最高にヤバい」チェリオから発売中の”クワトロフォルマッジ風",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "XユーザーのBreatheArts staffさん: 「【お詫びとお知らせ】 こ",
+      "title": "「女性化（Feminisation）」論争――女性の社会進出が西洋文明の機能不全",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
+      "topic_category": "social_reaction"
     },
     {
-      "title": "深夜2時に福井の闇の中で娘とポケモンGOの「ジム落とし」のため停車していたら、バ",
+      "title": "MAO ZEDONG(繁体字訳、解説付き）",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "友達が湯葉の作り方を知らず豆乳鍋をして出来る湯葉を「ぶよぶよで食感がキモい膜」扱",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "学童に行かず帰宅した娘に理由を聞いたら「用もないのに絡んでくる男の先生」が原因だ",
+      "title": "勤務先のスナックでお客に「春から大学院行くんです」と話したら「来年30やろ？いつ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "パーソナルトレーナー業を始めたら、お客さんのあまりの運動のできなさに「思っていた",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "街録chで空き巣、金庫破り、ひったくりなどの指示役をしていたとかつて語った件に関",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "18時の約束に来ないので連絡、「連絡するの遅くない？普通に30分前について連絡す",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "小学5年生の娘から「××を嫌い組」というLINEグループに勝手に入れられたと相談",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「あの、最近の映画から入ったのでやっぱりゼロゴジで……」ゴジラにハマって一番好き",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
