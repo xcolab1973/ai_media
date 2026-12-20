@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:49:00+09:00",
+  "generated_at": "2026-12-21T02:31:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -21,38 +21,56 @@
     "passed_total": 114,
     "b2b_category_counts": {
       "yahoo_realtime": 35,
-      "x_realtime": 8,
       "google_trends": 10,
-      "news_web": 17
+      "news_web": 17,
+      "x_realtime": 8
     }
   },
   "note_category_counts": {
-    "social_reaction": 26,
+    "social_reaction": 28,
     "personal_story": 2,
+    "policy": 8,
     "opinion": 10,
-    "hard_fact": 23,
-    "medical_science": 3,
-    "policy": 6
+    "medical_science": 1,
+    "hard_fact": 21
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 26,
+    "social_reaction": 28,
+    "policy": 8,
     "personal_story": 2,
     "opinion": 10,
-    "policy": 6,
-    "hard_fact": 23,
-    "medical_science": 3
+    "hard_fact": 21,
+    "medical_science": 1
   },
   "b2b_top10": [
     {
-      "title": "「音楽がオワコンな理由」という動画、炎上狙いかと思いきや音楽好きにも刺さる正論だ",
+      "title": "「ニトリが本気で防犯カメラ調べたらしい」展示ベッドに登った4歳児を店員が大声で注",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「ニトリが本気で防犯カメラ調べたらしい」展示ベッドに登った4歳児を店員が大声で注",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "高年層ほど消費税減税効果を疑問視　若年層は半数が「ゆとり生まれる」　共同通信調査",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "高市内閣支持率、2ポイント低下の58%　消費税減税「効果ない」64% - 日本経",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "突然の路線バス廃止「うそやろ」　市長奔走、委託先の決定に思わず涙：朝日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「音楽がオワコンな理由」という動画、炎上狙いかと思いきや音楽好きにも刺さる正論だ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
@@ -62,7 +80,7 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "ますだおかだ",
+      "title": "クリストス・ツォリス",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -74,47 +92,35 @@
       "topic_category": "policy"
     },
     {
-      "title": "ビヨンセが15万円のレコード収納木箱（空箱）を発売→いざ届くと、全てのアルバムの",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "ブライトン 対 イプスウィッチ",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "サンダーランド 対 クリスタル・パレス",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "関東は平地でも大雪の恐れ 注意",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_topics",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "豪快キャプテン「M-1グランプリ2026」優勝 - お笑いナタリー",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
-    }
-  ],
-  "note_top10": [
-    {
-      "title": "「音楽がオワコンな理由」という動画、炎上狙いかと思いきや音楽好きにも刺さる正論だ",
+      "title": "【記者会見 J1第20節 福岡－清水】「日常ができていない選手がピッチに立つと難",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
+      "title": "益若つばさ",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    }
+  ],
+  "note_top10": [
+    {
       "title": "「ニトリが本気で防犯カメラ調べたらしい」展示ベッドに登った4歳児を店員が大声で注",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "突然の路線バス廃止「うそやろ」　市長奔走、委託先の決定に思わず涙：朝日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「音楽がオワコンな理由」という動画、炎上狙いかと思いきや音楽好きにも刺さる正論だ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
@@ -124,9 +130,21 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "夫からもらったデメルのチョコを会社の冷蔵庫に置いていたら、勝手に食べられ残り2粒",
+      "title": "【記者会見 J1第20節 福岡－清水】「日常ができていない選手がピッチに立つと難",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "『俺、桑田真澄。親友の清原和博を救うために何度も野球人生をループしているが、どう",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "無印で買い物したあとに外で待ってた妻と合流したら、めっちゃ泣いててめちゃくちゃ焦",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
@@ -136,33 +154,15 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "『俺、桑田真澄。親友の清原和博を救うために何度も野球人生をループしているが、どう",
+      "title": "「趣旨とズレるけど理想の一人部屋過ぎる」押入れに一人部屋を作るも2時間後に娘二人",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「猫って本来は枕を使う文化はないはずなので、人間を見て真似してみようかなって思っ",
+      "title": "会社の忘年会で「嫌われている2人は呼んでない」と聞いて衝撃。私もその2人は好きで",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「バレないようにネットのノリを差し込んできてる」M-1グランプリ、真空ジェシカの",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "節約のため毎日、鯛めしとアラ汁を食べている",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "日本の書籍市場は、部数で見れば50年前に戻っている――大量生産、大量販売時代の終",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     }
   ]
