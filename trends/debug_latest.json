@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:06:00+09:00",
+  "generated_at": "2026-12-20T22:49:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,163 +7,162 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 122,
+  "raw_pool_total": 132,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 30,
+      "yahoo_realtime": 40,
       "x_realtime": 10
     },
     "neg_excluded": 8,
     "dedup_excluded": 10,
-    "passed_total": 104,
+    "passed_total": 114,
     "b2b_category_counts": {
-      "x_realtime": 9,
-      "yahoo_realtime": 24,
+      "yahoo_realtime": 35,
+      "x_realtime": 8,
       "google_trends": 10,
-      "news_web": 22,
-      "yahoo_news_ranking": 5
+      "news_web": 17
     }
   },
   "note_category_counts": {
-    "social_reaction": 21,
-    "personal_story": 1,
+    "social_reaction": 26,
+    "personal_story": 2,
     "opinion": 10,
-    "medical_science": 2,
-    "hard_fact": 29,
-    "policy": 7
+    "hard_fact": 23,
+    "medical_science": 3,
+    "policy": 6
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 21,
-    "hard_fact": 30,
+    "social_reaction": 26,
+    "personal_story": 2,
     "opinion": 10,
-    "policy": 7,
-    "medical_science": 1,
-    "personal_story": 1
+    "policy": 6,
+    "hard_fact": 23,
+    "medical_science": 3
   },
   "b2b_top10": [
     {
-      "title": "新幹線に乗車して5時間、我が子がオリジナル楽曲を歌い出したので小声で注意、「ぼく",
+      "title": "「音楽がオワコンな理由」という動画、炎上狙いかと思いきや音楽好きにも刺さる正論だ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「ニトリが本気で防犯カメラ調べたらしい」展示ベッドに登った4歳児を店員が大声で注",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "復興団地６割に津波や土砂の災害リスク…能登半島に平地少なく、かさ上げ地に建設し安",
+      "title": "母がウェディングドレスを勝手に購入、「自分の好きなの着たかった…」と訴えたら、「",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "ますだおかだ",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "最近の円安見てて思うんやが、ワイ、アメリカ人なんやけど、日本って国として結構終わ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "ビヨンセが15万円のレコード収納木箱（空箱）を発売→いざ届くと、全てのアルバムの",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "hard_fact"
     },
     {
-      "title": "ビヨンセが15万円のレコード収納木箱（空箱）を発売→いざ届くと、全てのアルバムの",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "飛行機で前の席の男性から繰り返し嫌がらせを受けたうえ、中指まで立てられた…逃げ場",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "セルビア 爆発",
+      "title": "ブライトン 対 イプスウィッチ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "有馬記念 2026",
+      "title": "サンダーランド 対 クリスタル・パレス",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "関東甲信は平地も次第に雪 注意を",
+      "title": "関東は平地でも大雪の恐れ 注意",
       "source_category": "news_web",
       "raw_source_key": "yahoo_news_topics",
       "topic_category": "hard_fact"
     },
     {
-      "title": "宇垣美里",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "小椋藍",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "多摩川競艇",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "豪快キャプテン「M-1グランプリ2026」優勝 - お笑いナタリー",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
     }
   ],
   "note_top10": [
     {
-      "title": "ビヨンセが15万円のレコード収納木箱（空箱）を発売→いざ届くと、全てのアルバムの",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "新幹線に乗車して5時間、我が子がオリジナル楽曲を歌い出したので小声で注意、「ぼく",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "飛行機で前の席の男性から繰り返し嫌がらせを受けたうえ、中指まで立てられた…逃げ場",
+      "title": "「音楽がオワコンな理由」という動画、炎上狙いかと思いきや音楽好きにも刺さる正論だ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "イラストレーターになりたい8歳の娘をコミケに連れて行こうとカタログを買ってみたけ",
+      "title": "「ニトリが本気で防犯カメラ調べたらしい」展示ベッドに登った4歳児を店員が大声で注",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "親の希望で医学部に入学、法医解剖の助手を探していた教授に声をかけられて法医学に興",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "title": "母がウェディングドレスを勝手に購入、「自分の好きなの着たかった…」と訴えたら、「",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
     },
     {
-      "title": "小っちゃい人間におままごとのフライパンを被せられ、不承不承ながらも耐えている黒猫",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "指先に出来たささくれや小爪を引っこ抜いて放置していたらえらいことに「そんな怖いも",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「肌をもちもちにするには、濡れたままボディミルクを塗ることです」お風呂場でボディ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「とんでもないことをしてくれたな」年賀状用に“教師の住所”共有した中1男子が連日",
+      "title": "夫からもらったデメルのチョコを会社の冷蔵庫に置いていたら、勝手に食べられ残り2粒",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「なんて便利なんだ」と感動していた洗面ボウルクリーナー、数ヶ月使っていたのに、今",
+      "title": "サイバーエージェント株主総会で「ちいかわがヒットしても権利を持っておらず還元がな",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "『俺、桑田真澄。親友の清原和博を救うために何度も野球人生をループしているが、どう",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「猫って本来は枕を使う文化はないはずなので、人間を見て真似してみようかなって思っ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「バレないようにネットのノリを差し込んできてる」M-1グランプリ、真空ジェシカの",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "節約のため毎日、鯛めしとアラ汁を食べている",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "日本の書籍市場は、部数で見れば50年前に戻っている――大量生産、大量販売時代の終",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     }
   ]
