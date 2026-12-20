@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:59:00+09:00",
+  "generated_at": "2026-12-20T16:06:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,99 +7,99 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 10,
+    "neg_excluded": 8,
     "dedup_excluded": 10,
-    "passed_total": 112,
+    "passed_total": 104,
     "b2b_category_counts": {
-      "yahoo_realtime": 30,
-      "google_trends": 10,
       "x_realtime": 9,
-      "news_web": 19,
-      "yahoo_news_ranking": 2
+      "yahoo_realtime": 24,
+      "google_trends": 10,
+      "news_web": 22,
+      "yahoo_news_ranking": 5
     }
   },
   "note_category_counts": {
-    "social_reaction": 29,
+    "social_reaction": 21,
     "personal_story": 1,
     "opinion": 10,
-    "medical_science": 3,
-    "policy": 5,
-    "hard_fact": 22
+    "medical_science": 2,
+    "hard_fact": 29,
+    "policy": 7
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 29,
+    "social_reaction": 21,
+    "hard_fact": 30,
     "opinion": 10,
-    "hard_fact": 23,
-    "policy": 5,
-    "medical_science": 2,
+    "policy": 7,
+    "medical_science": 1,
     "personal_story": 1
   },
   "b2b_top10": [
     {
-      "title": "2026年ベストバイ｜花",
+      "title": "新幹線に乗車して5時間、我が子がオリジナル楽曲を歌い出したので小声で注意、「ぼく",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "復興団地６割に津波や土砂の災害リスク…能登半島に平地少なく、かさ上げ地に建設し安",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "ビヨンセが15万円のレコード収納木箱（空箱）を発売→いざ届くと、全てのアルバムの",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "飛行機で前の席の男性から繰り返し嫌がらせを受けたうえ、中指まで立てられた…逃げ場",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "つくたべ批判いいね罪",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "佐野勇斗 ブランド",
+      "title": "セルビア 爆発",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "生活保護",
+      "title": "有馬記念 2026",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "お世話になった人へのお年賀をネットで買って置き配にしたら盗まれていた…犯人は同じ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "title": "関東甲信は平地も次第に雪 注意を",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_topics",
+      "topic_category": "hard_fact"
     },
     {
-      "title": "ラインストーンが届いたけど1000個あるように見えなくて全部数えた→気の遠くなる",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ラーメン屋で「麺かためで」と注文、店主が「うちは一番うまい硬さで出してるんで」と",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "岡田准一",
+      "title": "宇垣美里",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ダート",
+      "title": "小椋藍",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "暖房",
+      "title": "多摩川競艇",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,61 +107,61 @@
   ],
   "note_top10": [
     {
-      "title": "2026年ベストバイ｜花",
+      "title": "ビヨンセが15万円のレコード収納木箱（空箱）を発売→いざ届くと、全てのアルバムの",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "新幹線に乗車して5時間、我が子がオリジナル楽曲を歌い出したので小声で注意、「ぼく",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "飛行機で前の席の男性から繰り返し嫌がらせを受けたうえ、中指まで立てられた…逃げ場",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "つくたべ批判いいね罪",
+      "title": "イラストレーターになりたい8歳の娘をコミケに連れて行こうとカタログを買ってみたけ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "親の希望で医学部に入学、法医解剖の助手を探していた教授に声をかけられて法医学に興",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "小っちゃい人間におままごとのフライパンを被せられ、不承不承ながらも耐えている黒猫",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "指先に出来たささくれや小爪を引っこ抜いて放置していたらえらいことに「そんな怖いも",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「肌をもちもちにするには、濡れたままボディミルクを塗ることです」お風呂場でボディ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「とんでもないことをしてくれたな」年賀状用に“教師の住所”共有した中1男子が連日",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "お世話になった人へのお年賀をネットで買って置き配にしたら盗まれていた…犯人は同じ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ラインストーンが届いたけど1000個あるように見えなくて全部数えた→気の遠くなる",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ラーメン屋で「麺かためで」と注文、店主が「うちは一番うまい硬さで出してるんで」と",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "新築の際、軽い気持ちで庭に『ゴールドクレスト』を植えるのはやめておいた方が良い→",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "飛び込み営業で「屋根ズレてるから治しますよ」と父が対応、点検後に写真を送ってきて",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "スカートの下にズボンを履いていたら、駅前にいた学校の先生から怒られて周囲に人がい",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "三井住友銀行アプリ、更新したら定期まで解約され数百万円被害との報告。 - すまほ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「コミケに求めている同人誌とはこういうもの」しゃぶ葉を愛した通が執筆した『しゃぶ",
+      "title": "「なんて便利なんだ」と感動していた洗面ボウルクリーナー、数ヶ月使っていたのに、今",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
