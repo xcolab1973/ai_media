@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:31:00+09:00",
+  "generated_at": "2026-12-21T09:42:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,48 +7,43 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 8,
-    "dedup_excluded": 10,
-    "passed_total": 114,
+    "neg_excluded": 9,
+    "dedup_excluded": 8,
+    "passed_total": 105,
     "b2b_category_counts": {
-      "yahoo_realtime": 35,
+      "yahoo_realtime": 22,
+      "x_realtime": 10,
       "google_trends": 10,
-      "news_web": 17,
-      "x_realtime": 8
+      "news_web": 23,
+      "yahoo_news_ranking": 5
     }
   },
   "note_category_counts": {
-    "social_reaction": 28,
+    "social_reaction": 25,
+    "opinion": 9,
+    "medical_science": 2,
     "personal_story": 2,
-    "policy": 8,
-    "opinion": 10,
-    "medical_science": 1,
-    "hard_fact": 21
+    "policy": 3,
+    "hard_fact": 29
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 28,
-    "policy": 8,
-    "personal_story": 2,
-    "opinion": 10,
-    "hard_fact": 21,
-    "medical_science": 1
+    "policy": 3,
+    "social_reaction": 25,
+    "opinion": 9,
+    "medical_science": 2,
+    "hard_fact": 29,
+    "personal_story": 2
   },
   "b2b_top10": [
-    {
-      "title": "「ニトリが本気で防犯カメラ調べたらしい」展示ベッドに登った4歳児を店員が大声で注",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
     {
       "title": "高年層ほど消費税減税効果を疑問視　若年層は半数が「ゆとり生まれる」　共同通信調査",
       "source_category": "yahoo_realtime",
@@ -56,12 +51,6 @@
       "topic_category": "policy"
     },
     {
-      "title": "高市内閣支持率、2ポイント低下の58%　消費税減税「効果ない」64% - 日本経",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
       "title": "突然の路線バス廃止「うそやろ」　市長奔走、委託先の決定に思わず涙：朝日新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
@@ -74,31 +63,43 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "母がウェディングドレスを勝手に購入、「自分の好きなの着たかった…」と訴えたら、「",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "クリストス・ツォリス",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "最近の円安見てて思うんやが、ワイ、アメリカ人なんやけど、日本って国として結構終わ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "【記者会見 J1第20節 福岡－清水】「日常ができていない選手がピッチに立つと難",
+      "title": "検索してもサイト訪れない「ゼロクリック」7割超　グーグル、要約表示で上昇　企業は",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "益若つばさ",
+      "title": "原子力潜水艦、非核国に厳しいコスパ　技術進歩で必要性低下の可能性 - 日本経済新",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「ニトリが本気で防犯カメラ調べたらしい」展示ベッドに登った4歳児を店員が大声で注",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "佐々木麟太郎",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "学会でコートジボワール出身のポスドクから「なんで日本のテレビは、いかにもアフリカ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "medical_science"
+    },
+    {
+      "title": "ニデック 株価",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "ちとせ研究所",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -106,7 +107,7 @@
   ],
   "note_top10": [
     {
-      "title": "「ニトリが本気で防犯カメラ調べたらしい」展示ベッドに登った4歳児を店員が大声で注",
+      "title": "検索してもサイト訪れない「ゼロクリック」7割超　グーグル、要約表示で上昇　企業は",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -124,45 +125,45 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "母がウェディングドレスを勝手に購入、「自分の好きなの着たかった…」と訴えたら、「",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "【記者会見 J1第20節 福岡－清水】「日常ができていない選手がピッチに立つと難",
+      "title": "原子力潜水艦、非核国に厳しいコスパ　技術進歩で必要性低下の可能性 - 日本経済新",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "『俺、桑田真澄。親友の清原和博を救うために何度も野球人生をループしているが、どう",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "無印で買い物したあとに外で待ってた妻と合流したら、めっちゃ泣いててめちゃくちゃ焦",
+      "title": "「ニトリが本気で防犯カメラ調べたらしい」展示ベッドに登った4歳児を店員が大声で注",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "サイバーエージェント株主総会で「ちいかわがヒットしても権利を持っておらず還元がな",
+      "title": "「陰キャはアメリカ在住に向いていない？」実際は向こうから勝手に話しかけてくれるし",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「趣旨とズレるけど理想の一人部屋過ぎる」押入れに一人部屋を作るも2時間後に娘二人",
+      "title": "志らくによるM-1グランプリ2026の最終決戦ネタの評価にしっくり…「自分の好き",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "佐々木麟太郎",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "学会でコートジボワール出身のポスドクから「なんで日本のテレビは、いかにもアフリカ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "medical_science"
     },
     {
       "title": "会社の忘年会で「嫌われている2人は呼んでない」と聞いて衝撃。私もその2人は好きで",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     }
   ]
