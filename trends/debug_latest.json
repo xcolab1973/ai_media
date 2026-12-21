@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:55:00+09:00",
+  "generated_at": "2026-12-22T02:15:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,88 +16,86 @@
       "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 11,
-    "dedup_excluded": 9,
-    "passed_total": 102,
+    "neg_excluded": 12,
+    "dedup_excluded": 11,
+    "passed_total": 99,
     "b2b_category_counts": {
-      "yahoo_realtime": 22,
+      "yahoo_realtime": 21,
       "google_trends": 10,
-      "x_realtime": 9,
-      "news_web": 20,
+      "news_web": 23,
+      "x_realtime": 7,
       "yahoo_news_ranking": 9
     }
   },
   "note_category_counts": {
-    "social_reaction": 25,
-    "personal_story": 1,
+    "social_reaction": 19,
     "opinion": 10,
-    "policy": 3,
-    "hard_fact": 31
+    "hard_fact": 37,
+    "policy": 4
   },
   "b2b_topic_category_counts": {
-    "policy": 4,
-    "social_reaction": 25,
+    "social_reaction": 19,
     "opinion": 10,
-    "hard_fact": 30,
-    "personal_story": 1
+    "hard_fact": 37,
+    "policy": 4
   },
   "b2b_top10": [
     {
-      "title": "【独自】あの維新重鎮に「あっせん利得」疑惑",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "家賃4.5万円値上げ「もう住めない」　23区のファミリー賃貸高騰：朝日新聞",
+      "title": "ほぼ出入りしたことのない他部署に行ったとき「失礼します」といったら「学校じゃない",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「東京、このままだと独身高齢者まみれの土地になるよな」歳を取ると地元に帰るのだろ",
+      "title": "「漫画を好きになる」ことの天国と地獄を39ページで…→『地獄楽』作者の読切が、作",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "特定技能人材1万人を日本就労へ　ウズベク移民庁長官、ロシア偏重の就労先を多角化",
+      "title": "二宮和也",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "タブネオス承認取り消し",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "22日朝 関東内陸部は路面凍結注意",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_topics",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "満席の居酒屋に中学生くらいの女の子が並んでて、焦って親に電話してるのに相手は平然",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "松岡 昌宏",
+      "title": "「自炊宅飲み狂い」の私が「実際作ってみて美味かったレシピ」をただただ吊り下げてい",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「氷河期世代は、なぜもっと声を上げなかったの？」声を上げて自民を倒した結果、もっ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ダンダダン 映画",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "公正取引委員会",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "マックフライポテト",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "中丸 雄一",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "大坂正明",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "bsd予想",
+      "title": "酒井法子",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -105,61 +103,61 @@
   ],
   "note_top10": [
     {
-      "title": "家賃4.5万円値上げ「もう住めない」　23区のファミリー賃貸高騰：朝日新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「東京、このままだと独身高齢者まみれの土地になるよな」歳を取ると地元に帰るのだろ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "特定技能人材1万人を日本就労へ　ウズベク移民庁長官、ロシア偏重の就労先を多角化",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "台湾人として、日本人がラーメンに餃子とライスを合わせて食べることに長年疑問を抱い",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "「最悪の話題ですが。」大都市への流入、同格婚の傾向、膨張する社会保障……トイアン",
+      "title": "「自炊宅飲み狂い」の私が「実際作ってみて美味かったレシピ」をただただ吊り下げてい",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「猫ちゃんがこういう話しかけ方をしてくる時はだいたい話の内容に中身がある」猫が人",
+      "title": "ほぼ出入りしたことのない他部署に行ったとき「失礼します」といったら「学校じゃない",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「漫画を好きになる」ことの天国と地獄を39ページで…→『地獄楽』作者の読切が、作",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "市議が発達特性のある子らを「ポンコツ」と発言　「不適切ではない」：朝日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "発達特性ある子ら ポンコツと市議 - Yahoo!ニュース",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「ボケの異常な行動」をツッコミが説明して笑う関東と、「ボケそのもの」で笑う関西、",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "民主改革の会の支持率0.0％　中道改革連合の分裂で立憲民主党出身議員が結党　野党",
+      "title": "満席の居酒屋に中学生くらいの女の子が並んでて、焦って親に電話してるのに相手は平然",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "2026年、タコスブーム到来。それでも世界で9100店舗を展開する「タコベル」が",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "「氷河期世代は、なぜもっと声を上げなかったの？」声を上げて自民を倒した結果、もっ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "リニア静岡工区着工へ　東海道新幹線「ひかり」停車増への期待と不安 - 日本経済新",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "日本製鉄のUSスチール買収から1年半、「過去20数年で最高の活気」「将来は鉄工所",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ドンデコルテによるNetflix『国民クイズ』政見放送風CMで適当な手話通訳がさ",
+      "title": "知人から助けを求められたので話を聞いたら「誹謗中傷で民事と刑事のダブルで訴えられ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
