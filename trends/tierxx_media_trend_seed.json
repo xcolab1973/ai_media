@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-21T18:27:02+0900",
-    "record_count": 35,
-    "source_total_in_db": 1936,
+    "generated_at": "2026-12-22T02:05:37+0900",
+    "record_count": 36,
+    "source_total_in_db": 1937,
     "provenance_breakdown": {
-      "evidence": 1260,
+      "evidence": 1261,
       "pain_seed": 676
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_557d61666b69",
+      "trend_term": "ピコレーザー導入",
+      "raw_title": "ルラ美容クリニック町田院、2026年11月にピコレーザー導入 - Dellows News",
+      "summary": "ルラ美容クリニック町田院が2026年11月にピコレーザーを導入予定。施設拡張による新技術導入事例。",
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ORTRTLUVITTVxTnNjWlRTeFlHOEJUVUdmM3QtQjJDYVBFeDl3XzFlXzdDdEdtOE9NcUl4d3pRWkRpNGpSWmlR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ORTRTLUVITTVxTnNjWlRTeFlHOEJUVUdmM3QtQjJDYVBFeDl3XzFlXzdDdEdtOE9NcUl4d3pRWkRpNGpSWmlR?oc=5",
+      "source_name": "Dellows News",
+      "monitor_id": "bm-machine-trend",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-27T02:05:22+0900",
+      "status": "candidate",
+      "created_at": "2026-12-22T02:05:22+0900"
+    },
     {
       "seed_id": "seed_2343a6ef28d3",
       "trend_term": "Z世代の美容医療",
