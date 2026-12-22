@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-22T18:23:47+0900",
+    "generated_at": "2026-12-23T00:15:10+0900",
     "record_count": 35,
-    "source_total_in_db": 1946,
+    "source_total_in_db": 1947,
     "provenance_breakdown": {
-      "evidence": 1269,
+      "evidence": 1270,
       "pain_seed": 677
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_521d53fcc218",
+      "trend_term": "hADM配合スキンブースター",
+      "raw_title": "【ベンスクリニック新宿院】韓国で話題のhADM配合スキンブースター「リトゥオ（Re2O）」「ティシボ（TISSIVO）」開始・大型連休中も毎日休まず通常営業 - PR TIMES",
+      "summary": "韓国で話題のhADM配合スキンブースター「リトゥオ（Re2O）」「ティシボ（TISSIVO）」がベンスクリニック新宿院で新たに開始。新規施術選択肢として注目される。",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yekZlY3RBbXVwRDAwTXZIMm15UGJKaHR6NVJDcDRtSm1SUy1QRzNURFVUVk9kWGU5cElBQ1RkT0Q2VXhsa1o3LTVib2E2cnFvUHAybVBTRXpyX2VvSzJQUUNOSlBzbzJyV000?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yekZlY3RBbXVwRDAwTXZIMm15UGJKaHR6NVJDcDRtSm1SUy1QRzNURFVUVk9kWGU5cElBQ1RkT0Q2VXhsa1o3LTVib2E2cnFvUHAybVBTRXpyX2VvSzJQUUNOSlBzbzJyV000?oc=5",
+      "source_name": "PR TIMES",
+      "monitor_id": "bm-injection-trend",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "soft_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-28T00:14:49+0900",
+      "status": "candidate",
+      "created_at": "2026-12-23T00:14:49+0900"
+    },
     {
       "seed_id": "seed_dfa105efb0cc",
       "trend_term": "美容医療ユーザー調査",
@@ -533,24 +551,6 @@
       "valid_until": "2026-12-25T08:58:12+0900",
       "status": "candidate",
       "created_at": "2026-12-20T08:58:12+0900"
-    },
-    {
-      "seed_id": "seed_60ea5734ce17",
-      "trend_term": "ほうれい線ヒアルロン酸注入の効果検証",
-      "raw_title": "「ほうれい線の改善にヒアルロン酸注入」は有効？ 効果・持続期間・注意点を医師に聞く【Gallery】 - メディカルドック",
-      "summary": "ほうれい線改善にヒアルロン酸注入の有効性、効果持続期間、注意点について医師への取材による解説",
-      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HeUJ0VGJjYlBubUl5WExUUzYtRnZBa1pwdmFLWmJkdzNuX0xxcHJ3YkpZNS1xTkJ0eDE3UFk3bzgwUFlKb0dtcVdRQjdObkx5ajJwLUc2dDF6UUlWd3lYQkQ4Yw?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HeUJ0VGJjYlBubUl5WExUUzYtRnZBa1pwdmFLWmJkdzNuX0xxcHJ3YkpZNS1xTkJ0eDE3UFk3bzgwUFlKb0dtcVdRQjdObkx5ajJwLUc2dDF6UUlWd3lYQkQ4Yw?oc=5",
-      "source_name": "メディカルドック",
-      "monitor_id": "bm-injection-trend",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "soft_fact",
-      "freshness": "evergreen",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2027-01-02T22:30:01+0900",
-      "status": "candidate",
-      "created_at": "2026-12-19T22:30:01+0900"
     },
     {
       "seed_id": "seed_b2113c5415e1",
