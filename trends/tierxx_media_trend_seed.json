@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-22T02:05:37+0900",
+    "generated_at": "2026-12-22T11:49:55+0900",
     "record_count": 36,
-    "source_total_in_db": 1937,
+    "source_total_in_db": 1938,
     "provenance_breakdown": {
-      "evidence": 1261,
+      "evidence": 1262,
       "pain_seed": 676
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_99fdd2231a82",
+      "trend_term": "複合治療の臨床評価",
+      "raw_title": "ポテンツァとケミカルピーリングの複合治療における臨床評価を発表。皮膚科専門医・小林美幸医師が「レタッチピール」医療従事者向けセミナーに登壇 - 浜松経済新聞",
+      "summary": "皮膚科専門医・小林美幸医師がポテンツァとケミカルピーリングの複合治療における臨床評価をセミナーで発表。医療従事者向けの知見共有",
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tYXVtNEswalVVaWV4M0gyTWZCbzBRcENrOFhQVl8xU19tek5NZXI2ZFljX0lZZU5DTDVpVDhGaFh3cmRiRWFDSFVHRUZ4dmNYVk9qYVpJaw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tYXVtNEswalVVaWV4M0gyTWZCbzBRcENrOFhQVl8xU19tek5NZXI2ZFljX0lZZU5DTDVpVDhGaFh3cmRiRWFDSFVHRUZ4dmNYVk9qYVpJaw?oc=5",
+      "source_name": "浜松経済新聞",
+      "monitor_id": "bm-machine-trend",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-27T11:49:42+0900",
+      "status": "candidate",
+      "created_at": "2026-12-22T11:49:42+0900"
+    },
     {
       "seed_id": "seed_557d61666b69",
       "trend_term": "ピコレーザー導入",
@@ -605,24 +623,6 @@
       "valid_until": "2026-12-22T17:44:19+0900",
       "status": "candidate",
       "created_at": "2026-12-17T17:44:19+0900"
-    },
-    {
-      "seed_id": "seed_21cc6dcae668",
-      "trend_term": "エクソソーム研究市場2035年予測",
-      "raw_title": "日本エクソソーム研究用製品市場、2035年に1億1,040万米ドルへ拡大予測 次世代創薬と再生医療を支える研究基盤に商機 - アットプレス",
-      "summary": "日本エクソソーム研究用製品市場が2035年に1億1,040万米ドルへ拡大すると予測。次世代創薬と再生医療の研究基盤として注目される市場機会。",
-      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PbEVfQkVVLUMzU2xyRm9kUW8tU3J0Y2xaRlBqd2t0My1NRE5OcEZVNE5JcTNMeVh5RzNuMnJlc1k2UWF0WnR3YjNnb0pfZ2c?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PbEVfQkVVLUMzU2xyRm9kUW8tU3J0Y2xaRlBqd2t0My1NRE5OcEZVNE5JcTNMeVh5RzNuMnJlc1k2UWF0WnR3YjNnb0pfZ2c?oc=5",
-      "source_name": "アットプレス",
-      "monitor_id": "bm-regen-news",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-22T10:53:37+0900",
-      "status": "candidate",
-      "created_at": "2026-12-17T10:53:37+0900"
     },
     {
       "seed_id": "seed_b5e859783a6c",
