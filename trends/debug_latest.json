@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:19:00+09:00",
+  "generated_at": "2026-12-23T04:40:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,39 +16,33 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 7,
-    "dedup_excluded": 10,
-    "passed_total": 115,
+    "neg_excluded": 12,
+    "dedup_excluded": 9,
+    "passed_total": 111,
     "b2b_category_counts": {
-      "yahoo_realtime": 34,
-      "x_realtime": 8,
-      "google_trends": 10,
-      "news_web": 15,
-      "yahoo_news_ranking": 3
+      "x_realtime": 9,
+      "yahoo_realtime": 30,
+      "google_trends": 9,
+      "yahoo_news_ranking": 5,
+      "news_web": 17
     }
   },
   "note_category_counts": {
     "social_reaction": 28,
-    "personal_story": 2,
-    "opinion": 10,
-    "hard_fact": 23,
-    "policy": 6,
+    "personal_story": 1,
+    "opinion": 9,
+    "hard_fact": 26,
+    "policy": 5,
     "medical_science": 1
   },
   "b2b_topic_category_counts": {
-    "hard_fact": 24,
     "social_reaction": 28,
-    "opinion": 10,
-    "policy": 6,
-    "personal_story": 2
+    "hard_fact": 27,
+    "opinion": 9,
+    "personal_story": 1,
+    "policy": 5
   },
   "b2b_top10": [
-    {
-      "title": "開局当初から30年超出演のラジオナビゲーター、突然の番組終了・契約終了発表　社長",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
-    },
     {
       "title": "マックポーク販売終了のお知らせから思ったが、材料高騰や品薄での終売や値上げを「お",
       "source_category": "x_realtime",
@@ -56,19 +50,25 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "四千頭身 都築",
+      "title": "開局当初から30年超出演のラジオナビゲーター、突然の番組終了・契約終了発表　社長",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "x",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "菊間千乃",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "急に当日中にプロポーズ用に赤バラ108本なんて普通の花屋にあるわけないだろ！一本",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
     },
     {
-      "title": "信濃毎日新聞",
+      "title": "facebook",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -80,25 +80,25 @@
       "topic_category": "opinion"
     },
     {
-      "title": "ヒカル",
+      "title": "前の席の人が勢いよく椅子を倒し、上着とズボンが飲み物でびちょびちょに…「やっぱ声",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "福岡県議会の海外視察関連資料が紛失　盗難の可能性　県警が捜査 | 毎日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ジュウリョクピエロ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ブラッククローバー",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "神野大地",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "アベイル ポケモン",
+      "title": "長崎ランタンフェスティバル",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -118,22 +118,16 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "大垣市が各務原市の指定重要文化財「旧大垣城鉄門」の譲渡要望へ　城の本丸内への移築",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "日中韓はどれだけ喧嘩しても内心では「こいつら腹立つし憎たらしいけど、一応我々と同",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「450万くらいは稼いで欲しい」結婚しなくても生きていける時代だが、ある女性の投",
+      "title": "前の席の人が勢いよく椅子を倒し、上着とズボンが飲み物でびちょびちょに…「やっぱ声",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
+    },
+    {
+      "title": "福岡県議会の海外視察関連資料が紛失　盗難の可能性　県警が捜査 | 毎日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
     },
     {
       "title": "なんか寒いな…と思いながら暮らしていたら部屋の中に15cm大の蛾が出現、おかしい",
@@ -148,7 +142,19 @@
       "topic_category": "social_reaction"
     },
     {
+      "title": "外国人の生活保護「日本人より通りやすさを感じる」　参政党の沖縄市議、根拠示さず発",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "U-zhaanのルーツをたどる | アーティストの音楽履歴書 第64回 - 音楽",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "23区内に住んでいますが「何か建つ！ほぼホテル！一階テナント入りゃしねぇ！」って",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -157,12 +163,6 @@
       "title": "岩手で異なる系列の民放2社 初の経営統合へ | NHKニュース",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「雪まみれになっちゃってもう全てがヤダックス」雪遊びでモコモコになっちゃったワン",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
