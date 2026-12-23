@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-23T00:15:10+0900",
+    "generated_at": "2026-12-23T10:37:33+0900",
     "record_count": 35,
-    "source_total_in_db": 1947,
+    "source_total_in_db": 1948,
     "provenance_breakdown": {
-      "evidence": 1270,
+      "evidence": 1271,
       "pain_seed": 677
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_e151c74849b7",
+      "trend_term": "次世代ECMスキンブースター",
+      "raw_title": "【ベンスクリニック新宿院】次世代ECMスキンブースター「Re2O（リトゥオ）」の施術を開始 - PR TIMES",
+      "summary": "ベンスクリニック新宿院がRe2O（リトゥオ）という次世代ECMスキンブースター施術を新たに開始。新技術導入の事例。",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93SUtLOHFMelhDNjRCSDF3QkwwNFZ5YUh1UkRsekZ3M25NUzk5VUhPOXk4LWN2SS1GRXlGUm1rNDZKeHpPcUJHVURXWjd5RktqeEQ2amQ0WVlWUDFsc2I5TVN3V2RkQ2VleGc4?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93SUtLOHFMelhDNjRCSDF3QkwwNFZ5YUh1UkRsekZ3M25NUzk5VUhPOXk4LWN2SS1GRXlGUm1rNDZKeHpPcUJHVURXWjd5RktqeEQ2amQ0WVlWUDFsc2I5TVN3V2RkQ2VleGc4?oc=5",
+      "source_name": "PR TIMES",
+      "monitor_id": "bm-injection-trend",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-28T10:37:13+0900",
+      "status": "candidate",
+      "created_at": "2026-12-23T10:37:13+0900"
+    },
     {
       "seed_id": "seed_521d53fcc218",
       "trend_term": "hADM配合スキンブースター",
@@ -524,24 +542,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02aVVCY3Y5WW8xclF5bHl3b01ha0g0OEpaTGZfd0VCb1Z5bUNUY3AwdHo3azNaRDZuaDFHazVMMFpldXVzT3pWRmZ3MmtVNlUtYWNVZUJ0cXZIdGNUOWlWbzZrQnl5cjA0eWVZ?oc=5",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02aVVCY3Y5WW8xclF5bHl3b01ha0g0OEpaTGZfd0VCb1Z5bUNUY3AwdHo3azNaRDZuaDFHazVMMFpldXVzT3pWRmZ3MmtVNlUtYWNVZUJ0cXZIdGNUOWlWbzZrQnl5cjA0eWVZ?oc=5",
       "source_name": "PR TIMES",
-      "monitor_id": "bm-injection-trend",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-25T08:58:12+0900",
-      "status": "candidate",
-      "created_at": "2026-12-20T08:58:12+0900"
-    },
-    {
-      "seed_id": "seed_cb4cae1774d4",
-      "trend_term": "hADM配合スキンブースター",
-      "raw_title": "【ベンスクリニック新宿院】韓国で話題のhADM配合スキンブースター「リトゥオ（Re2O）」「ティシボ（TISSIVO）」開始・大型連休中も毎日休まず通常営業 - Excite エキサイト",
-      "summary": "ベンスクリニック新宿院がhADM配合スキンブースター「リトゥオ（Re2O）」「ティシボ（TISSIVO）」を開始",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTnRJTGJIMzBJWTQzWEtCbkZSMmZ3X1hIUWZfXzExR1M2MXNUa05OLXhDNl9qREthdUxuMWFFdENxd3lXRWl2RTFOUk90Ui1WbF82emxLNGo4ZkotZEVQRVBHanpISm5Cd2J3V1h0a1NDcFRtSjl1YmtjamhrbXZuZQ?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTnRJTGJIMzBJWTQzWEtCbkZSMmZ3X1hIUWZfXzExR1M2MXNUa05OLXhDNl9qREthdUxuMWFFdENxd3lXRWl2RTFOUk90Ui1WbF82emxLNGo4ZkotZEVQRVBHanpISm5Cd2J3V1h0a1NDcFRtSjl1YmtjamhrbXZuZQ?oc=5",
-      "source_name": "Excite エキサイト",
       "monitor_id": "bm-injection-trend",
       "provenance_kind": "evidence",
       "claim_type_hint": "hard_fact",
