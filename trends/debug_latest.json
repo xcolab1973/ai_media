@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:40:00+09:00",
+  "generated_at": "2026-12-23T10:43:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,154 +16,155 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 12,
+    "neg_excluded": 11,
     "dedup_excluded": 9,
-    "passed_total": 111,
+    "passed_total": 112,
     "b2b_category_counts": {
-      "x_realtime": 9,
-      "yahoo_realtime": 30,
-      "google_trends": 9,
-      "yahoo_news_ranking": 5,
-      "news_web": 17
+      "yahoo_realtime": 32,
+      "news_web": 16,
+      "google_trends": 10,
+      "x_realtime": 8,
+      "yahoo_news_ranking": 4
     }
   },
   "note_category_counts": {
-    "social_reaction": 28,
-    "personal_story": 1,
-    "opinion": 9,
-    "hard_fact": 26,
-    "policy": 5,
-    "medical_science": 1
+    "social_reaction": 22,
+    "personal_story": 2,
+    "medical_science": 5,
+    "opinion": 10,
+    "hard_fact": 23,
+    "policy": 8
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 28,
-    "hard_fact": 27,
-    "opinion": 9,
-    "personal_story": 1,
-    "policy": 5
+    "medical_science": 4,
+    "hard_fact": 24,
+    "personal_story": 2,
+    "social_reaction": 22,
+    "opinion": 10,
+    "policy": 8
   },
   "b2b_top10": [
     {
-      "title": "マックポーク販売終了のお知らせから思ったが、材料高騰や品薄での終売や値上げを「お",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "開局当初から30年超出演のラジオナビゲーター、突然の番組終了・契約終了発表　社長",
+      "title": "マラドーナ氏死亡時の医師ら 未必の故意の殺人罪で実刑判決 | NHKニュース",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
+      "topic_category": "medical_science"
+    },
+    {
+      "title": "塩野義製薬「定年」実質廃止 なぜ",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_topics",
       "topic_category": "hard_fact"
     },
     {
-      "title": "x",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "急に当日中にプロポーズ用に赤バラ108本なんて普通の花屋にあるわけないだろ！一本",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "facebook",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "小川彩佳",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "前の席の人が勢いよく椅子を倒し、上着とズボンが飲み物でびちょびちょに…「やっぱ声",
+      "title": "マクドナルド「マックポーク」を2027年1月下旬に販売終了。新商品が登場へ “5",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "福岡県議会の海外視察関連資料が紛失　盗難の可能性　県警が捜査 | 毎日新聞",
+      "title": "「長時間手術でも交代制」と富山大学病院の働き方改革で女性医師が増加して話題になっ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "medical_science"
+    },
+    {
+      "title": "中国って冬至に餃子食べるんだ、なんで日本にその文化入ってこなかったんだよ→中国人",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ジュウリョクピエロ",
+      "title": "ウクライナ軍",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "長崎ランタンフェスティバル",
+      "title": "iphone アップデート",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
+    },
+    {
+      "title": "ロシア、ウクライナは「ナチス」と繰り返し主張 ドイツ反論",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "お堅い職業のはずの女性や引っ込み思案な子を造形したキャラにまで、ボディライン丸わ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "松平健と松坂慶子の昭和無双凄すぎんか…芸能人てこの圧倒的な美があってこそだよな「",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     }
   ],
   "note_top10": [
     {
-      "title": "マックポーク販売終了のお知らせから思ったが、材料高騰や品薄での終売や値上げを「お",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "急に当日中にプロポーズ用に赤バラ108本なんて普通の花屋にあるわけないだろ！一本",
+      "title": "中国って冬至に餃子食べるんだ、なんで日本にその文化入ってこなかったんだよ→中国人",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "前の席の人が勢いよく椅子を倒し、上着とズボンが飲み物でびちょびちょに…「やっぱ声",
+      "title": "マクドナルド「マックポーク」を2027年1月下旬に販売終了。新商品が登場へ “5",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "福岡県議会の海外視察関連資料が紛失　盗難の可能性　県警が捜査 | 毎日新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "なんか寒いな…と思いながら暮らしていたら部屋の中に15cm大の蛾が出現、おかしい",
+      "title": "お堅い職業のはずの女性や引っ込み思案な子を造形したキャラにまで、ボディライン丸わ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "友だちの部屋探しを手伝いまくってわかった「安くてサイコーの部屋」を見つけて住む方",
+      "title": "松平健と松坂慶子の昭和無双凄すぎんか…芸能人てこの圧倒的な美があってこそだよな「",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「次男のかけ算テスト、5×2でバツ付けられたので学校に乗り込んだらいいのでしょう",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "外国人の生活保護「日本人より通りやすさを感じる」　参政党の沖縄市議、根拠示さず発",
+      "title": "【ライブ配信中】京成電鉄押上線 普通列車 脱線 4人けがの情報 | NHKニュー",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "U-zhaanのルーツをたどる | アーティストの音楽履歴書 第64回 - 音楽",
+      "title": "ウクライナ債務「持続不可能」とＩＭＦ警告、16億ドルの融資承認 | ニューズウィ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "23区内に住んでいますが「何か建つ！ほぼホテル！一階テナント入りゃしねぇ！」って",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "店に飛び込みで「バイト募集してないですか？」と来たネパール人、採用したらバイト希",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "岩手で異なる系列の民放2社 初の経営統合へ | NHKニュース",
+      "title": "マラドーナ氏死亡時の医師ら 未必の故意の殺人罪で実刑判決 | NHKニュース",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "medical_science"
+    },
+    {
+      "title": "「長時間手術でも交代制」と富山大学病院の働き方改革で女性医師が増加して話題になっ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "medical_science"
     }
   ]
 }
