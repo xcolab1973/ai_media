@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:14:00+09:00",
+  "generated_at": "2026-12-24T04:21:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,34 +16,50 @@
       "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 12,
-    "dedup_excluded": 9,
-    "passed_total": 101,
+    "neg_excluded": 14,
+    "dedup_excluded": 10,
+    "passed_total": 98,
     "b2b_category_counts": {
-      "yahoo_realtime": 25,
-      "x_realtime": 8,
+      "yahoo_realtime": 23,
+      "x_realtime": 7,
       "google_trends": 10,
-      "yahoo_news_ranking": 5,
-      "news_web": 22
+      "yahoo_news_ranking": 7,
+      "news_web": 23
     }
   },
   "note_category_counts": {
-    "social_reaction": 21,
-    "personal_story": 1,
+    "social_reaction": 20,
     "opinion": 10,
     "medical_science": 1,
-    "hard_fact": 30,
-    "policy": 7
+    "hard_fact": 34,
+    "policy": 5
   },
   "b2b_topic_category_counts": {
-    "policy": 7,
-    "hard_fact": 30,
-    "social_reaction": 21,
+    "social_reaction": 20,
+    "policy": 6,
+    "hard_fact": 33,
     "opinion": 10,
-    "medical_science": 1,
-    "personal_story": 1
+    "medical_science": 1
   },
   "b2b_top10": [
+    {
+      "title": "小学生にINMU KINGが拡散したらしく、娘が「お前やりますねスギィ」とか歌っ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "毛沢東が踊ると弾かれる国　中国への「思想の輸出」は本当に影響工作なのか｜山本一郎",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「ラーメンは中国のもの！クリームシチューはイギリスのもの！」の論争が活発に…じゃ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
     {
       "title": "【速報】米軍新庁舎建設関連費2250億円負担へ",
       "source_category": "yahoo_realtime",
@@ -63,10 +79,16 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "エバース 佐々木",
+      "title": "有馬 記念 2026 ai 予想",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
+    },
+    {
+      "title": "JR西 全エリアで運賃を値上げへ",
+      "source_category": "yahoo_news_ranking",
+      "raw_source_key": "yahoo_news_business",
+      "topic_category": "hard_fact"
     },
     {
       "title": "「私は医師になって20年が経ちまして10,000人以上の方の肛門を見てきました」",
@@ -75,37 +97,31 @@
       "topic_category": "medical_science"
     },
     {
-      "title": "Webメディア「りっすん」更新終了のお知らせ - りっすん by イーアイデム",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "「ゲームが下手」は普通にゲームが出来る人間からは想像できない次元でできないからマ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
-    },
-    {
-      "title": "日本人は何故かイースター島の文明が滅んだ理由を知ってる、義務教育で勉強する機会が",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "klasemen persib bandung vs bhayangkara f",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "エバース 佐々木 熱愛",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "吉岡里帆",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
     }
   ],
   "note_top10": [
+    {
+      "title": "小学生にINMU KINGが拡散したらしく、娘が「お前やりますねスギィ」とか歌っ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "毛沢東が踊ると弾かれる国　中国への「思想の輸出」は本当に影響工作なのか｜山本一郎",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「ラーメンは中国のもの！クリームシチューはイギリスのもの！」の論争が活発に…じゃ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
     {
       "title": "福岡県のFM局で30年超出演してきたDJが、突如番組と自身の契約終了をレギュラー",
       "source_category": "x_realtime",
@@ -113,15 +129,15 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "Webメディア「りっすん」更新終了のお知らせ - りっすん by イーアイデム",
+      "title": "日本人は何故かイースター島の文明が滅んだ理由を知ってる、義務教育で勉強する機会が",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "日本人は何故かイースター島の文明が滅んだ理由を知ってる、義務教育で勉強する機会が",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "「ゲームが下手」は普通にゲームが出来る人間からは想像できない次元でできないからマ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
@@ -131,37 +147,19 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "”ニセ警察詐欺”を疑似体験できる警視庁協力ブラウザゲームの作り込みが怖いほどリア",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "JR九州、指宿枕崎線で法定協議会設置を提案　27年度にも - 日本経済新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "エバース 佐々木",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "「私は医師になって20年が経ちまして10,000人以上の方の肛門を見てきました」",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
-    },
-    {
-      "title": "おっ毒水売ってんじゃん、好きなんだよな毒水「ちょうど耐性つけたいと思ってたし助か",
+      "title": "神職なので断言します。今日から8日間は夜の神社に行ってはいけません。社務所に明か",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「人生で初めて全身が真っ白の野生ハトに会えた」という写真、でも白いハトより気にな",
+      "title": "「怖かっただろうな…」実母と間違えて全然仲良くない同僚に「正月に夫と家に行ってい",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "今の時期の北海道だというのに夏タイヤの車から追突された話…乗っていたのは80代後",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
