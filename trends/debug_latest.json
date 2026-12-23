@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:51:00+09:00",
+  "generated_at": "2026-12-24T00:14:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,47 +7,72 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 13,
+    "neg_excluded": 12,
     "dedup_excluded": 9,
-    "passed_total": 110,
+    "passed_total": 101,
     "b2b_category_counts": {
+      "yahoo_realtime": 25,
       "x_realtime": 8,
-      "yahoo_realtime": 31,
       "google_trends": 10,
-      "yahoo_news_ranking": 7,
-      "news_web": 14
+      "yahoo_news_ranking": 5,
+      "news_web": 22
     }
   },
   "note_category_counts": {
-    "social_reaction": 26,
-    "personal_story": 3,
-    "opinion": 8,
-    "policy": 9,
-    "hard_fact": 23,
-    "medical_science": 1
+    "social_reaction": 21,
+    "personal_story": 1,
+    "opinion": 10,
+    "medical_science": 1,
+    "hard_fact": 30,
+    "policy": 7
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 26,
-    "personal_story": 3,
-    "opinion": 8,
-    "hard_fact": 23,
-    "policy": 10
+    "policy": 7,
+    "hard_fact": 30,
+    "social_reaction": 21,
+    "opinion": 10,
+    "medical_science": 1,
+    "personal_story": 1
   },
   "b2b_top10": [
     {
-      "title": "「今日たこ入ってないんですけど、いいですか？」子ども無料の100円たこやき屋さん",
+      "title": "【速報】米軍新庁舎建設関連費2250億円負担へ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "【速報】スポーツの八百長防止で新法成立",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "福岡県のFM局で30年超出演してきたDJが、突如番組と自身の契約終了をレギュラー",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "エバース 佐々木",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "「私は医師になって20年が経ちまして10,000人以上の方の肛門を見てきました」",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "medical_science"
     },
     {
       "title": "Webメディア「りっすん」更新終了のお知らせ - りっすん by イーアイデム",
@@ -56,49 +81,25 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "マクドナルド「マックポーク」を2027年1月下旬に販売終了。新商品が登場へ “5",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "芦田愛菜 鈴木福",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "日経平均株価",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "議員定数削減法案",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "policy"
-    },
-    {
-      "title": "藝大の建築科の課題で、一室だけ飛び出した建物を提出した同期を、講師が「リズム感が",
+      "title": "日本人は何故かイースター島の文明が滅んだ理由を知ってる、義務教育で勉強する機会が",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "桐谷美玲",
+      "title": "klasemen persib bandung vs bhayangkara f",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "トヨタ・プリウス",
+      "title": "エバース 佐々木 熱愛",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "デーリー東北",
+      "title": "吉岡里帆",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -106,7 +107,7 @@
   ],
   "note_top10": [
     {
-      "title": "「今日たこ入ってないんですけど、いいですか？」子ども無料の100円たこやき屋さん",
+      "title": "福岡県のFM局で30年超出演してきたDJが、突如番組と自身の契約終了をレギュラー",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
@@ -118,49 +119,49 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "マクドナルド「マックポーク」を2027年1月下旬に販売終了。新商品が登場へ “5",
+      "title": "日本人は何故かイースター島の文明が滅んだ理由を知ってる、義務教育で勉強する機会が",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "兵庫･宝塚市の持田知恵市議への問責決議案を可決　不登校児や発達特性の子どもに「ポ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "”ニセ警察詐欺”を疑似体験できる警視庁協力ブラウザゲームの作り込みが怖いほどリア",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "personal_story"
     },
     {
-      "title": "自衛隊が城の掃除をしてくれていたけど、こう見ると迷彩服って本当に効果あるんだなっ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "藝大の建築科の課題で、一室だけ飛び出した建物を提出した同期を、講師が「リズム感が",
+      "title": "JR九州、指宿枕崎線で法定協議会設置を提案　27年度にも - 日本経済新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "うなぎの陰に隠れた浜名湖の裏名物『牡蠣かば丼』を初体験　カキフライよりも食べてみ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
+      "title": "エバース 佐々木",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     },
     {
-      "title": "煮ない、という選択肢もあっていい。豚バラカリカリ、にんにく香る「焼き肉じゃが バ",
+      "title": "「私は医師になって20年が経ちまして10,000人以上の方の肛門を見てきました」",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "medical_science"
     },
     {
-      "title": "独身時代、駐在員はエリートだと思っていたけど旦那と結婚してイメージが変化…英語が",
+      "title": "おっ毒水売ってんじゃん、好きなんだよな毒水「ちょうど耐性つけたいと思ってたし助か",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "演技の解説動画「昔の日本の俳優の、首を振らない喋り方」首を振ると小物に、動かさな",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「湯たんぽ入れて寝てたら激痛…見たことない大きさの水ぶくれができました」低温やけ",
+      "title": "「人生で初めて全身が真っ白の野生ハトに会えた」という写真、でも白いハトより気にな",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
