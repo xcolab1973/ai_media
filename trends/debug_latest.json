@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:53:00+09:00",
+  "generated_at": "2026-12-25T00:07:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,37 +16,38 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 11,
-    "dedup_excluded": 10,
-    "passed_total": 111,
+    "neg_excluded": 10,
+    "dedup_excluded": 9,
+    "passed_total": 113,
     "b2b_category_counts": {
-      "yahoo_news_ranking": 4,
-      "yahoo_realtime": 33,
+      "x_realtime": 8,
+      "yahoo_realtime": 34,
       "google_trends": 10,
-      "x_realtime": 7,
-      "news_web": 16
+      "yahoo_news_ranking": 4,
+      "news_web": 14
     }
   },
   "note_category_counts": {
-    "social_reaction": 27,
-    "personal_story": 4,
+    "social_reaction": 28,
+    "personal_story": 2,
     "opinion": 10,
     "hard_fact": 22,
-    "policy": 6,
-    "medical_science": 1
+    "medical_science": 3,
+    "policy": 5
   },
   "b2b_topic_category_counts": {
     "hard_fact": 23,
-    "social_reaction": 27,
+    "social_reaction": 28,
     "opinion": 10,
-    "personal_story": 4,
-    "policy": 6
+    "policy": 5,
+    "personal_story": 2,
+    "medical_science": 2
   },
   "b2b_top10": [
     {
-      "title": "メルカリモバイル終了へ 格安SIM",
-      "source_category": "yahoo_news_ranking",
-      "raw_source_key": "yahoo_news_it",
+      "title": "新宿住友ビル三角広場のクリスマスツリーが「諸般の事情」で展示終了を発表…長時間占",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "hard_fact"
     },
     {
@@ -56,49 +57,49 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "大腸",
+      "title": "タブネオス",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "き ゅ ん パス 2027",
+      "title": "宝くじ 当選番号 ロト6",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "京成 線 脱線",
+      "title": "稲田朋美",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "梅沢富美男さんが障害を持つ人が縫ったという雑巾を購入したと報告→障害児の親だとい",
+      "title": "「12月に入って急に売れなくなった」「クリスマス商戦が酷い」小売・飲食・物流・宿",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「重大なコンプライアンス違反」を理由に契約解除となった河合郁人さん、その内容が報",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "後ろめたかった免許流用　「好みの女性をコレクション」の同僚に絶句：朝日新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "石井ゆかり 2027",
+      "title": "奥原希望",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "前田穂南",
+      "title": "21世紀",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "キスマイ",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "カンブリア宮殿",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -112,21 +113,33 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "梅沢富美男さんが障害を持つ人が縫ったという雑巾を購入したと報告→障害児の親だとい",
+      "title": "たまに行く町中華、食べた後におしっこが蛍光色になるんだけど、Googleマップの",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「重大なコンプライアンス違反」を理由に契約解除となった河合郁人さん、その内容が報",
+      "title": "「毎年、私と息子は売り場で一番ひどい木を選びます」ある父親が語る風変わりなクリス",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「12月に入って急に売れなくなった」「クリスマス商戦が酷い」小売・飲食・物流・宿",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "後ろめたかった免許流用　「好みの女性をコレクション」の同僚に絶句：朝日新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "「これを今さら知るなんて…」韓国人が最近おすすめされたマルちゃんのインスタントワ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "親のAIリテラシー低くて本当に嫌になる。家族親戚友人知人の顔写真、名前、個人情報",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
@@ -136,34 +149,22 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "マイナンバーカードの属性証明がブラウザで使える：DC API対応の実装・活用事例",
+      "title": "福岡市が職員104人分「しんぶん赤旗」解約申し出書を提出 | NHKニュース",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "旦那が職場で同僚に「辞めたい」と愚痴、同僚がそれを上に話し、上司から呼び出されて",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "海賊版に対する国内外ユーザーの態度の違いについて考えていたら、日本のローカライズ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「1日7時間ちょいしか働いてなくてこれ。もうタクシードライバーしかできへん」大阪",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "セブン－イレブン、カンボジアから撤退 タイ製品の不買運動で",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
-    },
-    {
-      "title": "クリスマス・イブにリスナーと結婚報告をしたVTuber、1年以上古参と付き合って",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "猫に手作りの猫ちぐらをプレゼントしてみたら、必死に入ろうとする猫に謝ることになっ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "personal_story"
     }
   ]
 }
