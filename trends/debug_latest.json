@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:53:00+09:00",
+  "generated_at": "2026-12-24T16:53:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,90 +16,89 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 17,
-    "dedup_excluded": 7,
-    "passed_total": 108,
+    "neg_excluded": 11,
+    "dedup_excluded": 10,
+    "passed_total": 111,
     "b2b_category_counts": {
-      "yahoo_realtime": 32,
+      "yahoo_news_ranking": 4,
+      "yahoo_realtime": 33,
       "google_trends": 10,
-      "x_realtime": 9,
-      "news_web": 16,
-      "yahoo_news_ranking": 3
+      "x_realtime": 7,
+      "news_web": 16
     }
   },
   "note_category_counts": {
-    "social_reaction": 24,
+    "social_reaction": 27,
+    "personal_story": 4,
     "opinion": 10,
-    "personal_story": 2,
-    "medical_science": 1,
-    "hard_fact": 24,
-    "policy": 9
+    "hard_fact": 22,
+    "policy": 6,
+    "medical_science": 1
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 24,
-    "opinion": 10,
     "hard_fact": 23,
-    "policy": 10,
-    "medical_science": 1,
-    "personal_story": 2
+    "social_reaction": 27,
+    "opinion": 10,
+    "personal_story": 4,
+    "policy": 6
   },
   "b2b_top10": [
     {
-      "title": "ゆうちょ銀行、信用金庫に3万台のATM網開放　平日日中の手数料無料 - 日本経済",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "小学生にINMU KINGが拡散したらしく、娘が「お前やりますねスギィ」とか歌っ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "毛沢東が踊ると弾かれる国　中国への「思想の輸出」は本当に影響工作なのか｜山本一郎",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "会社の忘年会の幹事を担当して余った金額が4000円、幹事をやった自分へのご褒美と",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "暖かくてコスパのいいTAIONダウンおすすめ5選！ベストやジャケットなど5,00",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "田中将大",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "福岡県のFM局で30年超出演してきたDJが、突如番組と自身の契約終了をレギュラー",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "メルカリモバイル終了へ 格安SIM",
+      "source_category": "yahoo_news_ranking",
+      "raw_source_key": "yahoo_news_it",
       "topic_category": "hard_fact"
     },
     {
-      "title": "hana hurry back again",
+      "title": "大人たちが必死になって「ポリコレ」だの「ゾーニング」だので、あらゆるコンテンツを",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "大腸",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "志田未来",
+      "title": "き ゅ ん パス 2027",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "新幹線",
+      "title": "京成 線 脱線",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "梅沢富美男さんが障害を持つ人が縫ったという雑巾を購入したと報告→障害児の親だとい",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「重大なコンプライアンス違反」を理由に契約解除となった河合郁人さん、その内容が報",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "後ろめたかった免許流用　「好みの女性をコレクション」の同僚に絶句：朝日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "石井ゆかり 2027",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "前田穂南",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,64 +106,64 @@
   ],
   "note_top10": [
     {
-      "title": "ゆうちょ銀行、信用金庫に3万台のATM網開放　平日日中の手数料無料 - 日本経済",
+      "title": "大人たちが必死になって「ポリコレ」だの「ゾーニング」だので、あらゆるコンテンツを",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "暖かくてコスパのいいTAIONダウンおすすめ5選！ベストやジャケットなど5,00",
+      "title": "梅沢富美男さんが障害を持つ人が縫ったという雑巾を購入したと報告→障害児の親だとい",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "小学生にINMU KINGが拡散したらしく、娘が「お前やりますねスギィ」とか歌っ",
+      "title": "「重大なコンプライアンス違反」を理由に契約解除となった河合郁人さん、その内容が報",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "毛沢東が踊ると弾かれる国　中国への「思想の輸出」は本当に影響工作なのか｜山本一郎",
+      "title": "後ろめたかった免許流用　「好みの女性をコレクション」の同僚に絶句：朝日新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "会社の忘年会の幹事を担当して余った金額が4000円、幹事をやった自分へのご褒美と",
+      "title": "料理がうまくなるコツは最初から誰かのレシピに飛びつくんじゃなくて基礎からきちんと",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "国民民主党は議席の約7割が比例選出にもかかわらず、なぜ戦後最大の定数31削減に賛",
+      "title": "マイナンバーカードの属性証明がブラウザで使える：DC API対応の実装・活用事例",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "13年前に盛岡駅で行方不明になった会社員、新幹線で東京駅に戻るはずが何かのエラー",
+      "title": "旦那が職場で同僚に「辞めたい」と愚痴、同僚がそれを上に話し、上司から呼び出されて",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「主人公が女性のゲームで一般浸透したもの」が思い浮かばない、何がある？→FF13",
+      "title": "「1日7時間ちょいしか働いてなくてこれ。もうタクシードライバーしかできへん」大阪",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "高級車に乗っているおじさんに呼び止められて「展示会の余りなんでもらってください」",
+      "title": "クリスマス・イブにリスナーと結婚報告をしたVTuber、1年以上古参と付き合って",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "米国在住の立場から上から目線で日本を批判するような意見を発信する人を見かけるが、",
+      "title": "猫に手作りの猫ちぐらをプレゼントしてみたら、必死に入ろうとする猫に謝ることになっ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "topic_category": "personal_story"
     }
   ]
 }
