@@ -2,16 +2,52 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-24T00:06:26+0900",
-    "record_count": 36,
-    "source_total_in_db": 1955,
+    "generated_at": "2026-12-24T10:44:42+0900",
+    "record_count": 38,
+    "source_total_in_db": 1957,
     "provenance_breakdown": {
-      "evidence": 1277,
+      "evidence": 1279,
       "pain_seed": 678
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_74857061a07f",
+      "trend_term": "エクソソーム早期スクリーニング",
+      "raw_title": "台湾・訊聯生技、今年前三四半期のエクソソーム売上高74%増 AI多がん種早期スクリーニングで長寿医学に参入 - BigGo ファイナンス",
+      "summary": "台湾の訊聯生技がエクソソーム関連製品で前三四半期74%の売上増を記録。AI駆動の多がん種早期スクリーニングサービスを展開し、長寿医学市場に進出。",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yUHZkNUVqYjJzdFhNc0V4SzhSM1hFQUxTVXhSeWF2TmlYamNiRmEwbjZGUm5fd041Q0lOOWtVVEZMWkRCTUpLdERzaHBGR3ItSTJFcW1ZNHU1VVVTanYzeTFUd2s3NWROSndjYnZMN0FfaU9M?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yUHZkNUVqYjJzdFhNc0V4SzhSM1hFQUxTVXhSeWF2TmlYamNiRmEwbjZGUm5fd041Q0lOOWtVVEZMWkRCTUpLdERzaHBGR3ItSTJFcW1ZNHU1VVVTanYzeTFUd2s3NWROSndjYnZMN0FfaU9M?oc=5",
+      "source_name": "BigGo ファイナンス",
+      "monitor_id": "bm-regen-news",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-29T10:44:32+0900",
+      "status": "candidate",
+      "created_at": "2026-12-24T10:44:32+0900"
+    },
+    {
+      "seed_id": "seed_52b3a5e9332f",
+      "trend_term": "HIFU新機器デュオタイト",
+      "raw_title": "【画像】【ルラ美容クリニック】HIFU（高密度焦点式超音波）治療機器「デュオタイト」の提供開始。渋谷本院に導入 - ライブドアニュース",
+      "summary": "ルラ美容クリニック渋谷本院がHIFA治療機器「デュオタイト」の提供を開始。新型HIFU機器の導入事例として美容医療トレンド。",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EVEFORzdoLVpHMHhLVHY2bHBsOTZWbVljZUt4NWxGZ0NOTFZrZmx4bnJEYzd5SjQxdF9LNVBpZ2FQVG1Ccnlvalp6WnltWnZfSXRnSnB4TkxLeG5jWjJ5NjhIT21zanhhUDE5Z0FFcmlqX2lDZ1hz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EVEFORzdoLVpHMHhLVHY2bHBsOTZWbVljZUt4NWxGZ0NOTFZrZmx4bnJEYzd5SjQxdF9LNVBpZ2FQVG1Ccnlvalp6WnltWnZfSXRnSnB4TkxLeG5jWjJ5NjhIT21zanhhUDE5Z0FFcmlqX2lDZ1hz?oc=5",
+      "source_name": "ライブドアニュース",
+      "monitor_id": "bm-machine-trend",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-29T10:44:28+0900",
+      "status": "candidate",
+      "created_at": "2026-12-24T10:44:28+0900"
+    },
     {
       "seed_id": "seed_179c42d4be5d",
       "trend_term": "美容医療の失敗事例と選別",
