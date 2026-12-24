@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:21:00+09:00",
+  "generated_at": "2026-12-24T10:53:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,41 +7,49 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 122,
+  "raw_pool_total": 132,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 30,
+      "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 14,
-    "dedup_excluded": 10,
-    "passed_total": 98,
+    "neg_excluded": 17,
+    "dedup_excluded": 7,
+    "passed_total": 108,
     "b2b_category_counts": {
-      "yahoo_realtime": 23,
-      "x_realtime": 7,
+      "yahoo_realtime": 32,
       "google_trends": 10,
-      "yahoo_news_ranking": 7,
-      "news_web": 23
+      "x_realtime": 9,
+      "news_web": 16,
+      "yahoo_news_ranking": 3
     }
   },
   "note_category_counts": {
-    "social_reaction": 20,
+    "social_reaction": 24,
     "opinion": 10,
+    "personal_story": 2,
     "medical_science": 1,
-    "hard_fact": 34,
-    "policy": 5
+    "hard_fact": 24,
+    "policy": 9
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 20,
-    "policy": 6,
-    "hard_fact": 33,
+    "social_reaction": 24,
     "opinion": 10,
-    "medical_science": 1
+    "hard_fact": 23,
+    "policy": 10,
+    "medical_science": 1,
+    "personal_story": 2
   },
   "b2b_top10": [
+    {
+      "title": "ゆうちょ銀行、信用金庫に3万台のATM網開放　平日日中の手数料無料 - 日本経済",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
     {
       "title": "小学生にINMU KINGが拡散したらしく、娘が「お前やりますねスギィ」とか歌っ",
       "source_category": "yahoo_realtime",
@@ -55,55 +63,61 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "「ラーメンは中国のもの！クリームシチューはイギリスのもの！」の論争が活発に…じゃ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "会社の忘年会の幹事を担当して余った金額が4000円、幹事をやった自分へのご褒美と",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "【速報】米軍新庁舎建設関連費2250億円負担へ",
+      "title": "暖かくてコスパのいいTAIONダウンおすすめ5選！ベストやジャケットなど5,00",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "【速報】スポーツの八百長防止で新法成立",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "福岡県のFM局で30年超出演してきたDJが、突如番組と自身の契約終了をレギュラー",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "有馬 記念 2026 ai 予想",
+      "title": "田中将大",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "JR西 全エリアで運賃を値上げへ",
-      "source_category": "yahoo_news_ranking",
-      "raw_source_key": "yahoo_news_business",
+      "title": "福岡県のFM局で30年超出演してきたDJが、突如番組と自身の契約終了をレギュラー",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "hard_fact"
     },
     {
-      "title": "「私は医師になって20年が経ちまして10,000人以上の方の肛門を見てきました」",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
+      "title": "hana hurry back again",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     },
     {
-      "title": "「ゲームが下手」は普通にゲームが出来る人間からは想像できない次元でできないからマ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "title": "志田未来",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "新幹線",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ],
   "note_top10": [
+    {
+      "title": "ゆうちょ銀行、信用金庫に3万台のATM網開放　平日日中の手数料無料 - 日本経済",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "暖かくてコスパのいいTAIONダウンおすすめ5選！ベストやジャケットなど5,00",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
     {
       "title": "小学生にINMU KINGが拡散したらしく、娘が「お前やりますねスギィ」とか歌っ",
       "source_category": "yahoo_realtime",
@@ -117,49 +131,37 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "「ラーメンは中国のもの！クリームシチューはイギリスのもの！」の論争が活発に…じゃ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "福岡県のFM局で30年超出演してきたDJが、突如番組と自身の契約終了をレギュラー",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "日本人は何故かイースター島の文明が滅んだ理由を知ってる、義務教育で勉強する機会が",
+      "title": "会社の忘年会の幹事を担当して余った金額が4000円、幹事をやった自分へのご褒美と",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「ゲームが下手」は普通にゲームが出来る人間からは想像できない次元でできないからマ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "兵庫･宝塚市の持田知恵市議への問責決議案を可決　不登校児や発達特性の子どもに「ポ",
+      "title": "国民民主党は議席の約7割が比例選出にもかかわらず、なぜ戦後最大の定数31削減に賛",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "神職なので断言します。今日から8日間は夜の神社に行ってはいけません。社務所に明か",
+      "title": "13年前に盛岡駅で行方不明になった会社員、新幹線で東京駅に戻るはずが何かのエラー",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「怖かっただろうな…」実母と間違えて全然仲良くない同僚に「正月に夫と家に行ってい",
+      "title": "「主人公が女性のゲームで一般浸透したもの」が思い浮かばない、何がある？→FF13",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "今の時期の北海道だというのに夏タイヤの車から追突された話…乗っていたのは80代後",
+      "title": "高級車に乗っているおじさんに呼び止められて「展示会の余りなんでもらってください」",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "米国在住の立場から上から目線で日本を批判するような意見を発信する人を見かけるが、",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
