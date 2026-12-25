@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-25T18:22:00+0900",
+    "generated_at": "2026-12-26T00:02:31+0900",
     "record_count": 40,
-    "source_total_in_db": 1971,
+    "source_total_in_db": 1972,
     "provenance_breakdown": {
-      "evidence": 1289,
+      "evidence": 1290,
       "pain_seed": 682
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_f4d8c5c3aa99",
+      "trend_term": "エクソソーム美容液",
+      "raw_title": "再生医療×美容皮膚科学の融合。テルース製薬から、独自浸透技術「NUC」とエクソソームを凝縮した次世代セラム『METOS force Exo Solution Serum』が誕生。 - 美ST ONLINE",
+      "summary": "テルース製薬が独自浸透技術「NUC」とエクソソームを配合した次世代セラム『METOS force Exo Solution Serum』を発表。再生医療と美容皮膚科学の融合製品。",
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43emFIZE5HenR4RVEzeDR5SWd0cTNmNF9saDE3MzI1UjdkMFJwWVBBLVhSWHFCTGhZdWxNM2s3dXAzNzRWOGFfR1c3QQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43emFIZE5HenR4RVEzeDR5SWd0cTNmNF9saDE3MzI1UjdkMFJwWVBBLVhSWHFCTGhZdWxNM2s3dXAzNzRWOGFfR1c3QQ?oc=5",
+      "source_name": "美ST ONLINE",
+      "monitor_id": "bm-regen-news",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-31T00:02:19+0900",
+      "status": "candidate",
+      "created_at": "2026-12-26T00:02:19+0900"
+    },
     {
       "seed_id": "seed_5a3c053f9c32",
       "trend_term": "美容医療の業界課題",
@@ -695,24 +713,6 @@
       "valid_until": "2026-12-26T18:26:41+0900",
       "status": "candidate",
       "created_at": "2026-12-21T18:26:41+0900"
-    },
-    {
-      "seed_id": "seed_aa1ec5aae4eb",
-      "trend_term": "美容内科学会総会",
-      "raw_title": "第3回日本美容内科学会総会を12月6日に開催 - www.tv-tokyo.co.jp",
-      "summary": "日本美容内科学会が第3回総会を12月6日に開催。学会行事の公式情報。",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00U0ZTOGN1Tk5oUWlaTnpYNXRYMndZY0lWMDNHZTRsQTBJLXVvYXFPaGdhM0szVDJFNjdoeXJqVmdpRHltRTR3MjZSd0lKRUZPWGhhaTBDREUwcWJaMmRTLWxBNW05bmhTd080Rlh3?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00U0ZTOGN1Tk5oUWlaTnpYNXRYMndZY0lWMDNHZTRsQTBJLXVvYXFPaGdhM0szVDJFNjdoeXJqVmdpRHltRTR3MjZSd0lKRUZPWGhhaTBDREUwcWJaMmRTLWxBNW05bmhTd080Rlh3?oc=5",
-      "source_name": "www.tv-tokyo.co.jp",
-      "monitor_id": "bm-regen-news",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-26T09:37:34+0900",
-      "status": "candidate",
-      "created_at": "2026-12-21T09:37:34+0900"
     },
     {
       "seed_id": "seed_af320ebf6907",
