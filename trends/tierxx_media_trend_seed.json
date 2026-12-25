@@ -2,16 +2,52 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-25T00:01:06+0900",
-    "record_count": 39,
-    "source_total_in_db": 1965,
+    "generated_at": "2026-12-25T10:38:05+0900",
+    "record_count": 40,
+    "source_total_in_db": 1967,
     "provenance_breakdown": {
-      "evidence": 1284,
+      "evidence": 1286,
       "pain_seed": 681
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_2f648a5d3cd6",
+      "trend_term": "美容クリニックTikTok運用",
+      "raw_title": "株式会社ジェネシス、美容クリニック特化TikTok運用代行「TikPro」の新ブランドロゴ・特設サイトを公開。2027 - ニコニコニュース",
+      "summary": "ジェネシスが美容クリニック特化のTikTok運用代行サービス「TikPro」の新ブランドロゴ・特設サイトを公開。クリニックのSNS集客施策として",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLdXgyNjhYaTNYMlJsS25SbXp2TkZyem8yNGc3Z24zeXZMbzFzdHU5aVVNcHV3VThCWnp0LW9TMTRQM1J6NDJvMldNbE5SZ19iV3Q4SQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLdXgyNjhYaTNYMlJsS25SbXp2TkZyem8yNGc3Z24zeXZMbzFzdHU5aVVNcHV3VThCWnp0LW9TMTRQM1J6NDJvMldNbE5SZ19iV3Q4SQ?oc=5",
+      "source_name": "ニコニコニュース",
+      "monitor_id": "bm-sns-trend",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-30T10:38:05+0900",
+      "status": "candidate",
+      "created_at": "2026-12-25T10:38:05+0900"
+    },
+    {
+      "seed_id": "seed_3a14f01b3501",
+      "trend_term": "iPS細胞由来成分ヘアケア",
+      "raw_title": "ヴィークレア×レジュ共同開発「iP§（アイピーセクション）」 ー iPS細胞由来成分iPSF配合ヘアケア - 共同通信PRワイヤー",
+      "summary": "ヴィークレアとレジュが共同開発した「iP§」はiPS細胞由来成分iPSF配合のヘアケア製品。再生医療由来成分の美容応用の新展開。",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TaUVfVEx2MHNqM1NfeE1pRTA0SWtORDQ5ZWZZVVJsRXpFUlNpRXhOdUJZZ0dub0doOXh3a2oyNTFpNi03cGp0VnR5bGdxdzRIbGFFUGw0Q3BWX28?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TaUVfVEx2MHNqM1NfeE1pRTA0SWtORDQ5ZWZZVVJsRXpFUlNpRXhOdUJZZ0dub0doOXh3a2oyNTFpNi03cGp0VnR5bGdxdzRIbGFFUGw0Q3BWX28?oc=5",
+      "source_name": "共同通信PRワイヤー",
+      "monitor_id": "bm-regen-news",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "soft_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2026-12-30T10:37:56+0900",
+      "status": "candidate",
+      "created_at": "2026-12-25T10:37:56+0900"
+    },
     {
       "seed_id": "seed_b18445442497",
       "trend_term": "医師インフルエンサー化の課題",
@@ -533,24 +569,6 @@
       "valid_until": "2026-12-27T02:05:22+0900",
       "status": "candidate",
       "created_at": "2026-12-22T02:05:22+0900"
-    },
-    {
-      "seed_id": "seed_2343a6ef28d3",
-      "trend_term": "Z世代の美容医療",
-      "raw_title": "【最新】Z世代のリアルが丸わかり！16〜22歳・学生の美容医療トレンド - PR TIMES",
-      "summary": "16〜22歳学生層の美容医療トレンド。若年層ニーズの実態把握の素材",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15RnoxTGFWekt3VW9KVnlNMVdnaTlSdVZJSkp0aWNvY3lNc2xrejMyLUNJOHlteVVCQWh1R1VUUFlxb0kxcEo1dEViekxUWjJqQTFKdUFhbGJ0Y1c4UWFCWEFsUzQ1S19uV3hj?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15RnoxTGFWekt3VW9KVnlNMVdnaTlSdVZJSkp0aWNvY3lNc2xrejMyLUNJOHlteVVCQWh1R1VUUFlxb0kxcEo1dEViekxUWjJqQTFKdUFhbGJ0Y1c4UWFCWEFsUzQ1S19uV3hj?oc=5",
-      "source_name": "PR TIMES",
-      "monitor_id": "bm-sns-trend",
-      "provenance_kind": "pain_seed",
-      "claim_type_hint": "soft_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-26T18:27:01+0900",
-      "status": "candidate",
-      "created_at": "2026-12-21T18:27:01+0900"
     },
     {
       "seed_id": "seed_7484c8199eed",
