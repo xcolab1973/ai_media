@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:16:00+09:00",
+  "generated_at": "2026-12-25T10:47:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,39 +16,51 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 11,
+    "neg_excluded": 12,
     "dedup_excluded": 10,
-    "passed_total": 111,
+    "passed_total": 110,
     "b2b_category_counts": {
       "yahoo_realtime": 33,
-      "google_trends": 10,
-      "x_realtime": 7,
-      "yahoo_news_ranking": 5,
-      "news_web": 15
+      "x_realtime": 8,
+      "google_trends": 9,
+      "news_web": 17,
+      "yahoo_news_ranking": 3
     }
   },
   "note_category_counts": {
-    "social_reaction": 28,
-    "personal_story": 2,
-    "opinion": 10,
-    "medical_science": 3,
-    "hard_fact": 22,
-    "policy": 5
+    "social_reaction": 27,
+    "personal_story": 3,
+    "opinion": 8,
+    "medical_science": 1,
+    "hard_fact": 23,
+    "policy": 8
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 28,
-    "opinion": 10,
-    "hard_fact": 23,
-    "personal_story": 2,
-    "policy": 5,
-    "medical_science": 2
+    "social_reaction": 26,
+    "hard_fact": 24,
+    "policy": 8,
+    "opinion": 8,
+    "personal_story": 3,
+    "medical_science": 1
   },
   "b2b_top10": [
     {
-      "title": "ベテランDJが放送中に番組と契約終了を暴露して話題になっていた福岡のラジオ局CR",
+      "title": "中学生の娘が学校からもらってきた警視庁の冊子、「こんなん読んだら（何かが）目覚め",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "たまに家に来るボス的な男の子、息子のポケカが入った箱から自分のポッケにスッと…「",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "神奈川県地震",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "hard_fact"
     },
     {
       "title": "M-1が終わった｜ヤーレンズ 出井隼之介",
@@ -57,59 +69,53 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "四千頭身",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "「12月に入って急に売れなくなった」「クリスマス商戦が酷い」小売・飲食・物流・宿",
+      "title": "ベテランDJが放送中に番組と契約終了を暴露して話題になっていた福岡のラジオ局CR",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "300円と1,000円の竹箒が並べて売られていた、なんでこんなに値段が違うのかが",
+      "title": "共働き増加による「主婦年金」廃止論は「気持ちいいくらいの間違い」　権丈教授が語る",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "INMU KINGを観た中国人が何を考えているかについてお話します。",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「そこは透けないようになってるんだ…」女性用下着メーカーのワコールが販売している",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "nike",
+      "title": "ラヴィット シーズンレギュラー",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "矢口真里",
+      "title": "スターライト・キッド",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "高橋成美",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "八木亜希子",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "我が家のクリスマスはここ数年コージーコーナーの『クリスマスショコラ6号』を買い続",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
     }
   ],
   "note_top10": [
     {
-      "title": "ベテランDJが放送中に番組と契約終了を暴露して話題になっていた福岡のラジオ局CR",
+      "title": "中学生の娘が学校からもらってきた警視庁の冊子、「こんなん読んだら（何かが）目覚め",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "たまに家に来るボス的な男の子、息子のポケカが入った箱から自分のポッケにスッと…「",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
@@ -119,49 +125,43 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "「毎年、私と息子は売り場で一番ひどい木を選びます」ある父親が語る風変わりなクリス",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「12月に入って急に売れなくなった」「クリスマス商戦が酷い」小売・飲食・物流・宿",
+      "title": "ベテランDJが放送中に番組と契約終了を暴露して話題になっていた福岡のラジオ局CR",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "300円と1,000円の竹箒が並べて売られていた、なんでこんなに値段が違うのかが",
+      "title": "INMU KINGを観た中国人が何を考えているかについてお話します。",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "我が家のクリスマスはここ数年コージーコーナーの『クリスマスショコラ6号』を買い続",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
     },
     {
       "title": "「そこは透けないようになってるんだ…」女性用下着メーカーのワコールが販売している",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "たまに行く町中華、食べた後におしっこが蛍光色になるんだけど、Googleマップの",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "北朝鮮からロシアへの武器供給がほぼ停止状態 : ユーラシアリサーチ　服部倫卓ブロ",
+      "title": "コンサートホールで一番良い席はどこ？｜朝日新聞社 メディア研究開発センター",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "モテる人は誘われる量が尋常ではなく「奢るから」と言われても断っている状態…なので",
+      "title": "子供が生まれたばかりなのに旦那がクリスマスイブに忘年会に行き「迎えに来て」という",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "帝国ホテルのクリスマスケーキ、75000円です「家賃のケーキ」「薔薇1個もらえま",
+      "title": "父なしで姉の自分も働いてるカツカツな家計なのに中学1年生の弟がキャリア決済でTi",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
