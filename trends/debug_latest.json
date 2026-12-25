@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:47:00+09:00",
+  "generated_at": "2026-12-25T17:07:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,34 +16,40 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 12,
-    "dedup_excluded": 10,
-    "passed_total": 110,
+    "neg_excluded": 6,
+    "dedup_excluded": 9,
+    "passed_total": 117,
     "b2b_category_counts": {
-      "yahoo_realtime": 33,
-      "x_realtime": 8,
-      "google_trends": 9,
-      "news_web": 17,
-      "yahoo_news_ranking": 3
+      "yahoo_realtime": 36,
+      "google_trends": 10,
+      "news_web": 10,
+      "yahoo_news_ranking": 5,
+      "x_realtime": 9
     }
   },
   "note_category_counts": {
-    "social_reaction": 27,
-    "personal_story": 3,
-    "opinion": 8,
-    "medical_science": 1,
-    "hard_fact": 23,
-    "policy": 8
+    "social_reaction": 28,
+    "personal_story": 6,
+    "opinion": 9,
+    "medical_science": 3,
+    "policy": 7,
+    "hard_fact": 17
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 26,
-    "hard_fact": 24,
-    "policy": 8,
-    "opinion": 8,
-    "personal_story": 3,
-    "medical_science": 1
+    "social_reaction": 27,
+    "opinion": 9,
+    "hard_fact": 18,
+    "medical_science": 3,
+    "personal_story": 6,
+    "policy": 7
   },
   "b2b_top10": [
+    {
+      "title": "電車内の「編み物」に賛否、乗客から「危険」の声…JR東日本の見解は？糸切りハサミ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
     {
       "title": "中学生の娘が学校からもらってきた警視庁の冊子、「こんなん読んだら（何かが）目覚め",
       "source_category": "yahoo_realtime",
@@ -51,15 +57,15 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "たまに家に来るボス的な男の子、息子のポケカが入った箱から自分のポッケにスッと…「",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "神奈川県地震",
+      "title": "京セラドーム",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "中継 後発地震情報終了で記者会見",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_topics",
       "topic_category": "hard_fact"
     },
     {
@@ -69,40 +75,34 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "ベテランDJが放送中に番組と契約終了を暴露して話題になっていた福岡のラジオ局CR",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "共働き増加による「主婦年金」廃止論は「気持ちいいくらいの間違い」　権丈教授が語る",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "INMU KINGを観た中国人が何を考えているかについてお話します。",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ラヴィット シーズンレギュラー",
+      "title": "羽田次郎",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "スターライト・キッド",
+      "title": "石橋守",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "我が家のクリスマスはここ数年コージーコーナーの『クリスマスショコラ6号』を買い続",
+      "title": "【キャラクター誕生20周年インタビュー#02】図書館はもっと面白くできる。「もっ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "家族全員インフルエンザで誰もケーキを受け取りに行けず→お金は後日払うのでキャンセ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ヤマトリノ",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ],
   "note_top10": [
@@ -113,9 +113,9 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "たまに家に来るボス的な男の子、息子のポケカが入った箱から自分のポッケにスッと…「",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "電車内の「編み物」に賛否、乗客から「危険」の声…JR東日本の見解は？糸切りハサミ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
@@ -125,45 +125,45 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "ベテランDJが放送中に番組と契約終了を暴露して話題になっていた福岡のラジオ局CR",
+      "title": "「後ろでこれ流れてるの面白すぎる」今年の秋に反響を呼んだ、飲酒運転体験をリポート",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "【キャラクター誕生20周年インタビュー#02】図書館はもっと面白くできる。「もっ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "INMU KINGを観た中国人が何を考えているかについてお話します。",
+      "title": "家族全員インフルエンザで誰もケーキを受け取りに行けず→お金は後日払うのでキャンセ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "我が家のクリスマスはここ数年コージーコーナーの『クリスマスショコラ6号』を買い続",
+      "title": "園で焼き芋、「煙で目が染みる体験を子どもたちにもっとさせてあげたかった」と保育士",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "「そこは透けないようになってるんだ…」女性用下着メーカーのワコールが販売している",
+      "title": "クリスマスイブ、3児の父親に18:00すぎから会議を入れられたことに不満と複雑な",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "コンサートホールで一番良い席はどこ？｜朝日新聞社 メディア研究開発センター",
+      "title": "「2026年に買ってよかったもの」キッチンからガジェットまで！はてなパークスユー",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "personal_story"
     },
     {
-      "title": "子供が生まれたばかりなのに旦那がクリスマスイブに忘年会に行き「迎えに来て」という",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "父なしで姉の自分も働いてるカツカツな家計なのに中学1年生の弟がキャリア決済でTi",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "「弱者男性も努力しろ」って風潮、普通に考えておかしくない？",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     }
   ]
