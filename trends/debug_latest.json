@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:49:00+09:00",
+  "generated_at": "2026-12-26T23:28:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,164 +7,164 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 8,
+    "neg_excluded": 9,
     "dedup_excluded": 12,
-    "passed_total": 112,
+    "passed_total": 101,
     "b2b_category_counts": {
-      "yahoo_realtime": 34,
-      "x_realtime": 7,
-      "news_web": 13,
+      "yahoo_realtime": 22,
       "google_trends": 10,
-      "yahoo_news_ranking": 6
+      "news_web": 24,
+      "yahoo_news_ranking": 6,
+      "x_realtime": 8
     }
   },
   "note_category_counts": {
-    "social_reaction": 26,
-    "personal_story": 8,
-    "opinion": 10,
-    "medical_science": 1,
-    "policy": 1,
-    "hard_fact": 24
+    "social_reaction": 21,
+    "opinion": 9,
+    "medical_science": 2,
+    "personal_story": 1,
+    "hard_fact": 36,
+    "policy": 1
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 26,
-    "hard_fact": 24,
-    "policy": 1,
-    "opinion": 10,
-    "personal_story": 8,
-    "medical_science": 1
+    "hard_fact": 35,
+    "social_reaction": 21,
+    "opinion": 9,
+    "medical_science": 2,
+    "policy": 2,
+    "personal_story": 1
   },
   "b2b_top10": [
     {
-      "title": "ロシア、ミサイルとドローンでウクライナを攻撃　クリスマス停戦終了で",
+      "title": "JR西、来春ダイヤ改正　篠山口－大阪間、昼の直通廃止　丹波篠山と丹波の2市議会、",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "中道が27年の政党交付金受領を放棄、26年の3.6億円も返納へ　「受け子」批判絶",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "高島屋にクリスマスケーキを取りに行ったらめちゃくちゃ待たされた上に頼んだケーキが",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "title": "雪 高速道路 通行止め",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     },
     {
-      "title": "後発地震注意情報 経験どう生かす",
+      "title": "有馬記念 ai",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "m lk 5 大 ドーム ツアー",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "武豊 レースで声上げ注意を促す",
       "source_category": "news_web",
       "raw_source_key": "yahoo_news_topics",
       "topic_category": "hard_fact"
     },
     {
-      "title": "中道が27年の政党交付金受領を放棄、26年の3.6億円も返納へ　「受け子」批判絶",
+      "title": "今まで通っていた歯医者では虫歯ゼロだったのに、新しい歯医者で検診してもらったら虫",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "medical_science"
     },
     {
-      "title": "陰謀論系起用ページ更新へ　官房長官、最終準備中 | NEWSjp",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "高級ファッション誌がフェミニズムを本気でやるなら、型紙を付録にしたらどうか？｜渡",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "出勤途中に道路の真ん中でオドオドしていた初老の女性、声を掛けて警察に保護…その後",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "全国高等学校バスケットボール選手権大会",
+      "title": "フラム 対 ブライトン",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "海老原優香",
+      "title": "tsmc 株価",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "冬休み「ドパガキ」化に注意",
-      "source_category": "yahoo_news_ranking",
-      "raw_source_key": "yahoo_news_it",
       "topic_category": "hard_fact"
+    },
+    {
+      "title": "メイショウタバル",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ],
   "note_top10": [
     {
-      "title": "高島屋にクリスマスケーキを取りに行ったらめちゃくちゃ待たされた上に頼んだケーキが",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ロシア、ミサイルとドローンでウクライナを攻撃　クリスマス停戦終了で",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
       "title": "中道が27年の政党交付金受領を放棄、26年の3.6億円も返納へ　「受け子」批判絶",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "高級ファッション誌がフェミニズムを本気でやるなら、型紙を付録にしたらどうか？｜渡",
+      "title": "妻が勝手に町内会を抜けていた…地域コミュニティでお仕事をしている地方の弁護士が絶",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "出勤途中に道路の真ん中でオドオドしていた初老の女性、声を掛けて警察に保護…その後",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「電験はガチの神資格」電力系の会社に勤める23歳の新卒が12月の給料を公開、手取",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "2026年に買ってよかったものをたくさん紹介 - 941::blog",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "2026年、買ってよかったもの - ドイツ語教員が教えながら学ぶ日々",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "皆様が愛用している日本製のものを教えて！醤油差しやタオル、ボールペン、時計など、",
+      "title": "漫画雑誌『なかよし』の「漫画版 虎に翼」付録問題、編集者の発言は、講談社だけの問",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "イオンで5000円のケーキが1000円だったから買ってみたら1000円が妥当に思",
+      "title": "ちいかわに「すぐ泣いて弱すぎうざい」と言う人がいるが、ひきわり納豆の池で溺れたら",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "職場の手洗い場にある自分の名前を書いたハンドソープ、すげー勢いで減るので勝手に使",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "片道30分の山間部のお宅に訪問したら近所の人が値段を尋ねてきたので答えたら「バカ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "電車内での“編み物”あり？なし？JR東日本では「禁止規定はない」としてるが…「こ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "雪 高速道路 通行止め",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "有馬記念 ai",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "m lk 5 大 ドーム ツアー",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ]
 }
