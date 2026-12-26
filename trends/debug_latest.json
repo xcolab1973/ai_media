@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:04:00+09:00",
+  "generated_at": "2026-12-26T10:44:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,34 +16,46 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 4,
-    "dedup_excluded": 11,
+    "neg_excluded": 3,
+    "dedup_excluded": 12,
     "passed_total": 117,
     "b2b_category_counts": {
-      "yahoo_realtime": 37,
-      "x_realtime": 8,
-      "google_trends": 10,
-      "news_web": 12,
-      "yahoo_news_ranking": 3
+      "x_realtime": 6,
+      "yahoo_realtime": 34,
+      "news_web": 16,
+      "yahoo_news_ranking": 4,
+      "google_trends": 10
     }
   },
   "note_category_counts": {
-    "social_reaction": 22,
-    "policy": 6,
+    "social_reaction": 28,
+    "personal_story": 4,
+    "policy": 4,
     "opinion": 10,
-    "personal_story": 3,
-    "medical_science": 3,
-    "hard_fact": 26
+    "medical_science": 1,
+    "hard_fact": 23
   },
   "b2b_topic_category_counts": {
-    "policy": 6,
-    "social_reaction": 22,
+    "social_reaction": 26,
+    "policy": 4,
+    "personal_story": 3,
+    "hard_fact": 26,
     "opinion": 10,
-    "hard_fact": 28,
-    "medical_science": 1,
-    "personal_story": 3
+    "medical_science": 1
   },
   "b2b_top10": [
+    {
+      "title": "スーパーで157グラム表記で売られているトマホークステーキかTボーンステーキかわ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "陰謀論系起用ページ更新へ　官房長官、最終準備中 | NEWSjp",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
     {
       "title": "ガラス作家・岡田多恵先生の作品は中国で投機対象となっており日本橋三越の個展での転",
       "source_category": "yahoo_realtime",
@@ -51,120 +63,108 @@
       "topic_category": "policy"
     },
     {
-      "title": "病院で要注意の患者のカルテに『★』をつける習慣があるところあるんだけど、今日星5",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "秘密法人デスメイカー・第46話 | ヤンチャンWeb（ヤングチャンピオン）",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "急死したニホンザルのパンチくん巡り、市川市動植物園に「近しい個体に遺体と対面させ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "漫画家・宮部りな先生「悲しいご報告です。ちゃお編集部へ私宛に送ってくださったファ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "生活保護受給者のディズニー旅行の投稿が炎上する中、生保を受けている友人がカツカツ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "title": "会社の忘年会の幹事を担当、余ったお金を貰ったら横領扱いで「諭旨退職」という形に…",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
     },
     {
-      "title": "細江純子",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ゆうちょ銀行 不正アクセス",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ニックス 対 スパーズ",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "後発地震注意情報 呼びかけ終了",
+      "title": "中井亜美SP首位 練習不調も一変",
       "source_category": "news_web",
-      "raw_source_key": "yahoo_news_topics",
+      "raw_source_key": "yahoo_news_sports",
       "topic_category": "hard_fact"
     },
     {
-      "title": "客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですか",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "title": "餅が喉に詰まったら 掃除機は危険",
+      "source_category": "yahoo_news_ranking",
+      "raw_source_key": "yahoo_news_science",
+      "topic_category": "hard_fact"
     },
     {
-      "title": "じゃああんたが作ってみろよ",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "「Windows Server」で元日0時ちょうどのタスクが実行されないかも、マ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
     }
   ],
   "note_top10": [
     {
-      "title": "病院で要注意の患者のカルテに『★』をつける習慣があるところあるんだけど、今日星5",
+      "title": "スーパーで157グラム表記で売られているトマホークステーキかTボーンステーキかわ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "急死したニホンザルのパンチくん巡り、市川市動植物園に「近しい個体に遺体と対面させ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "生活保護受給者のディズニー旅行の投稿が炎上する中、生保を受けている友人がカツカツ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ガラス作家・岡田多恵先生の作品は中国で投機対象となっており日本橋三越の個展での転",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですか",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「クリスマスケーキのデコレーション失敗した…」手作りケーキの失敗に嘆く人に大反響",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "細江純子",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "追悼｜Masafumi Gotoh",
+      "title": "秘密法人デスメイカー・第46話 | ヤンチャンWeb（ヤングチャンピオン）",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "娘が友達たちに声をかけたクリスマス会に数年前に娘をいじめていた子が混ぜてほしいと",
+      "title": "漫画家・宮部りな先生「悲しいご報告です。ちゃお編集部へ私宛に送ってくださったファ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "2026年に買ってよかったもの - ダイナミック気晴らし",
+      "title": "会社の忘年会の幹事を担当、余ったお金を貰ったら横領扱いで「諭旨退職」という形に…",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
+    },
+    {
+      "title": "無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "「Windows Server」で元日0時ちょうどのタスクが実行されないかも、マ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "子供が給食で楽しみにしていたクリスマスケーキ、「5分ルール」という勝手なルールの",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですか",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "クリスマスにピザ屋の受取予約時間に到着、もう30分ほどかかるとのことで再来店、更",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "カッコいいお姉さんが出てくるアニメないですか？ブラック・ラグーンのバラライカとヨ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     }
   ]
 }
