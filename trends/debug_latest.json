@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:51:00+09:00",
+  "generated_at": "2026-12-27T10:00:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,163 +7,161 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 122,
+  "raw_pool_total": 132,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 30,
+      "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 10,
+    "neg_excluded": 5,
     "dedup_excluded": 12,
-    "passed_total": 100,
+    "passed_total": 115,
     "b2b_category_counts": {
-      "yahoo_realtime": 22,
+      "yahoo_realtime": 32,
       "google_trends": 10,
-      "news_web": 23,
-      "x_realtime": 7,
-      "yahoo_news_ranking": 8
+      "x_realtime": 6,
+      "news_web": 17,
+      "yahoo_news_ranking": 5
     }
   },
   "note_category_counts": {
-    "social_reaction": 21,
+    "social_reaction": 30,
+    "personal_story": 6,
     "opinion": 10,
-    "personal_story": 1,
-    "medical_science": 2,
-    "hard_fact": 34,
-    "policy": 2
+    "hard_fact": 20,
+    "policy": 4
   },
   "b2b_topic_category_counts": {
-    "hard_fact": 34,
-    "social_reaction": 21,
+    "personal_story": 5,
+    "social_reaction": 27,
     "opinion": 10,
-    "medical_science": 2,
-    "personal_story": 1,
+    "hard_fact": 26,
     "policy": 2
   },
   "b2b_top10": [
     {
-      "title": "JR西、来春ダイヤ改正　篠山口－大阪間、昼の直通廃止　丹波篠山と丹波の2市議会、",
+      "title": "「私は今、25000円を払って壁を見に来ています」「22万円を払って立つことを許",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
+      "topic_category": "personal_story"
     },
     {
-      "title": "中道が27年の政党交付金受領を放棄、26年の3.6億円も返納へ　「受け子」批判絶",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "活動 休止",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "トッテナム",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ハル 対 リヴァプール",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "トライアウト",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "武豊 レースで声上げ注意を促す",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_topics",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "今まで通っていた歯医者では虫歯ゼロだったのに、新しい歯医者で検診してもらったら虫",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
-    },
-    {
-      "title": "妻が勝手に町内会を抜けていた…地域コミュニティでお仕事をしている地方の弁護士が絶",
+      "title": "風呂掃除で天井のカビキラーが右目にストライク→流水で15分洗ったが視界に白いモヤ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "CASIOに15年前の腕時計の電池交換を頼んだら謎理論を吹っかけられ動くようにな",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "出生率の目標値、相次ぎ廃止…女性転出するほど上昇し「実態を的確に反映せず」",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "小さな会社を経営してるんだが、勤怠管理をクラウド化しようと思って、ア..",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "人生のレールから外れてしまったお前らへ｜弾丸眼球",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "曽野舜太",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ウィンター カップ2026 配信",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "進研ゼミ 不正アクセス",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "張本勲",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "【無料オンラインライブ】「ツクヨミ感謝祭～めちゃうまパンケーキパーティー～」【超",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     }
   ],
   "note_top10": [
     {
-      "title": "中道が27年の政党交付金受領を放棄、26年の3.6億円も返納へ　「受け子」批判絶",
+      "title": "風呂掃除で天井のカビキラーが右目にストライク→流水で15分洗ったが視界に白いモヤ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "妻が勝手に町内会を抜けていた…地域コミュニティでお仕事をしている地方の弁護士が絶",
+      "title": "「私は今、25000円を払って壁を見に来ています」「22万円を払って立つことを許",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "出生率の目標値、相次ぎ廃止…女性転出するほど上昇し「実態を的確に反映せず」",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "CASIOに15年前の腕時計の電池交換を頼んだら謎理論を吹っかけられ動くようにな",
+      "title": "小さな会社を経営してるんだが、勤怠管理をクラウド化しようと思って、ア..",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "人生のレールから外れてしまったお前らへ｜弾丸眼球",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "【無料オンラインライブ】「ツクヨミ感謝祭～めちゃうまパンケーキパーティー～」【超",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「破産した。もう無理だ。貯蓄がなくなった。今後困った。もう終わりだ」クリスマスに",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "実家で玄関から知らない女の子が入ってきて「知らない人に後ろつけられてたから、家知",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "漫画雑誌『なかよし』の「漫画版 虎に翼」付録問題、編集者の発言は、講談社だけの問",
+      "title": "車が雪山に乗り上げて動けないおばちゃんズに呼び止められ、タイヤショベルで引いて救",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "なんとなくイメージしがちなペリーが日本に来た航路と、実際に辿ってきた航路の違い「",
+      "title": "部屋が寒すぎるけれど暖房代が辛いので、ヤケクソでテントを張ったら想像以上に暖かく",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ちいかわに「すぐ泣いて弱すぎうざい」と言う人がいるが、ひきわり納豆の池で溺れたら",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "活動 休止",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "放送大学のシラバスを見て「いいねえ～」って言う会・前編｜放送大学noteキャンパ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "子ども向け漫画雑誌「なかよし」の付録に講談社編集者が「デモ参加時などで掲げて欲し",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "県立高に7年連続「定員内不合格」　22歳女性、来年も受験挑む　「学ぶ権利を」母親",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     }
   ]
