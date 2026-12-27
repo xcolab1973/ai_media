@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:00:00+09:00",
+  "generated_at": "2026-12-27T16:47:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,30 +16,32 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 5,
-    "dedup_excluded": 12,
-    "passed_total": 115,
+    "neg_excluded": 4,
+    "dedup_excluded": 10,
+    "passed_total": 118,
     "b2b_category_counts": {
-      "yahoo_realtime": 32,
+      "yahoo_realtime": 31,
       "google_trends": 10,
-      "x_realtime": 6,
+      "x_realtime": 9,
       "news_web": 17,
-      "yahoo_news_ranking": 5
+      "yahoo_news_ranking": 3
     }
   },
   "note_category_counts": {
-    "social_reaction": 30,
-    "personal_story": 6,
+    "social_reaction": 31,
+    "personal_story": 5,
     "opinion": 10,
-    "hard_fact": 20,
-    "policy": 4
+    "medical_science": 1,
+    "policy": 5,
+    "hard_fact": 18
   },
   "b2b_topic_category_counts": {
     "personal_story": 5,
-    "social_reaction": 27,
+    "social_reaction": 28,
+    "policy": 4,
     "opinion": 10,
-    "hard_fact": 26,
-    "policy": 2
+    "medical_science": 1,
+    "hard_fact": 22
   },
   "b2b_top10": [
     {
@@ -49,13 +51,19 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "風呂掃除で天井のカビキラーが右目にストライク→流水で15分洗ったが視界に白いモヤ",
+      "title": "出生率の目標値、相次ぎ廃止…女性転出するほど上昇し「実態を的確に反映せず」",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "出生率の目標値、相次ぎ廃止…女性転出するほど上昇し「実態を的確に反映せず」",
+      "title": "燃やすごみが足りない中国、奪い合い・掘り起こしも…補助金目当ての焼却場が乱立",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "風呂掃除で天井のカビキラーが右目にストライク→流水で15分洗ったが視界に白いモヤ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -67,48 +75,54 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "人生のレールから外れてしまったお前らへ｜弾丸眼球",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "曽野舜太",
+      "title": "ボートレース",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ウィンター カップ2026 配信",
+      "title": "女子シングルス",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "進研ゼミ 不正アクセス",
+      "title": "相葉 雅紀",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "張本勲",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "【無料オンラインライブ】「ツクヨミ感謝祭～めちゃうまパンケーキパーティー～」【超",
+      "title": "全国はちみつ公正取引協議会が、日本のスーパーで販売されているはちみつを抜き打ち調",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "佐賀競馬",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ],
   "note_top10": [
+    {
+      "title": "出生率の目標値、相次ぎ廃止…女性転出するほど上昇し「実態を的確に反映せず」",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
     {
       "title": "風呂掃除で天井のカビキラーが右目にストライク→流水で15分洗ったが視界に白いモヤ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "小さな会社を経営してるんだが、勤怠管理をクラウド化しようと思って、ア..",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
     },
     {
       "title": "「私は今、25000円を払って壁を見に来ています」「22万円を払って立つことを許",
@@ -117,49 +131,37 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "出生率の目標値、相次ぎ廃止…女性転出するほど上昇し「実態を的確に反映せず」",
+      "title": "全国はちみつ公正取引協議会が、日本のスーパーで販売されているはちみつを抜き打ち調",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "小さな会社を経営してるんだが、勤怠管理をクラウド化しようと思って、ア..",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "人生のレールから外れてしまったお前らへ｜弾丸眼球",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "【無料オンラインライブ】「ツクヨミ感謝祭～めちゃうまパンケーキパーティー～」【超",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「破産した。もう無理だ。貯蓄がなくなった。今後困った。もう終わりだ」クリスマスに",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "実家で玄関から知らない女の子が入ってきて「知らない人に後ろつけられてたから、家知",
+      "title": "エアコンの配達が10分遅れたことに母親が激怒…通販会社に電話で怒鳴り込んで返品を",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "車が雪山に乗り上げて動けないおばちゃんズに呼び止められ、タイヤショベルで引いて救",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "ランチ、300円未満が最多ってニュース見たけど 300円でなにが買えるんや？",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "部屋が寒すぎるけれど暖房代が辛いので、ヤケクソでテントを張ったら想像以上に暖かく",
+      "title": "三大クリスマスに食べないもの",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "【2026年振り返り】100年前の町長発案「100円貯金」運用し増やせば「203",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "昔々、前十字靭帯断裂で杖をついていた時、札幌エスタの優先エレベーターで係員に「お",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
