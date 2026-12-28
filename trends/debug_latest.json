@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:41:00+09:00",
+  "generated_at": "2026-12-28T17:51:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,90 +16,90 @@
       "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 13,
-    "dedup_excluded": 7,
-    "passed_total": 102,
+    "neg_excluded": 7,
+    "dedup_excluded": 8,
+    "passed_total": 107,
     "b2b_category_counts": {
+      "yahoo_realtime": 27,
       "google_trends": 10,
-      "yahoo_realtime": 22,
-      "x_realtime": 9,
-      "news_web": 21,
-      "yahoo_news_ranking": 8
+      "yahoo_news_ranking": 7,
+      "x_realtime": 10,
+      "news_web": 16
     }
   },
   "note_category_counts": {
-    "personal_story": 3,
-    "social_reaction": 19,
+    "social_reaction": 26,
+    "personal_story": 1,
     "opinion": 10,
-    "medical_science": 4,
-    "hard_fact": 28,
-    "policy": 6
+    "hard_fact": 29,
+    "policy": 2,
+    "medical_science": 2
   },
   "b2b_topic_category_counts": {
+    "social_reaction": 26,
     "opinion": 10,
-    "personal_story": 3,
-    "social_reaction": 19,
-    "hard_fact": 28,
-    "medical_science": 4,
-    "policy": 6
+    "hard_fact": 29,
+    "policy": 3,
+    "personal_story": 1,
+    "medical_science": 1
   },
   "b2b_top10": [
     {
-      "title": "高階恵美子",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "楽しそうに踊っているから、何なのか――インムキングと教育者の人権感覚｜星野俊樹「",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "維新、不同意性交罪の見直し着手　保護と公平性両立、嘉田由紀子氏「女尊男卑に走りが",
+      "title": "配達先を勝手に変更 ネット注文の高額商品盗まれる被害 | NHKニュース",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "西山省三",
+      "title": "スケート",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "法務大臣",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "【速報】植松聖死刑囚含む2人の死刑執行 相模原市の障害者施設「津久井やまゆり園」",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "ハウステンボス 2年ぶり値上げへ",
+      "source_category": "yahoo_news_ranking",
+      "raw_source_key": "yahoo_news_business",
       "topic_category": "hard_fact"
     },
     {
-      "title": "ロシアの経済",
+      "title": "暴風雪、新千歳に想定以上の滞留者　HAP、JRに非常時の体制強化求める：北海道新",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "投資",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ヤシエル・プイグ",
+      "title": "東山高校 バスケ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "高田純次",
+      "title": "LNG船の国内建造再開へ 国が支援",
+      "source_category": "yahoo_news_ranking",
+      "raw_source_key": "yahoo_news_business",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "dr.stone",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "早島駅",
+      "title": "出水麻衣",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "東山対開志国際",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,64 +107,64 @@
   ],
   "note_top10": [
     {
-      "title": "楽しそうに踊っているから、何なのか――インムキングと教育者の人権感覚｜星野俊樹「",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "維新、不同意性交罪の見直し着手　保護と公平性両立、嘉田由紀子氏「女尊男卑に走りが",
+      "title": "配達先を勝手に変更 ネット注文の高額商品盗まれる被害 | NHKニュース",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "タイミーで仕事が決まっていたのに企業側から「やっぱり従業員が入ることになったから",
+      "title": "暴風雪、新千歳に想定以上の滞留者　HAP、JRに非常時の体制強化求める：北海道新",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "トランプ氏「台湾は中国の一部」　議員宛てメッセージで：時事ドットコム",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "30代で妻を亡くして再婚を勧められたが、娘から「再婚したら、私来た人のこと虐める",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "スペイン人、生ハムに命かけてるってくらい置いてある…スーパーに生ハムの原木が何種",
+      "title": "甥が任天堂カードを使おうとしたら、友達に「それホントに使えるの？」と聞かれQRコ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「最近どこのお店もそうだけど、店員さんって客を気にしなさすぎじゃない？」品出しの",
+      "title": "北海道に引っ越してきたばかりのとき「雪なんてお湯かけて溶かしたらええやん」と旭川",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "看護師にさせてはいけないことを、なぜ風俗嬢にはさせていいのだろう。｜石川優実｜エ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "「赤ちゃんが離乳食を食べないのは不味いから」というポストに腹が立ち、鍋で米を炊い",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "高階恵美子",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "“ベランダない家”5年で約3倍に急増したメーカーも！実際に建てた夫婦が語った採用",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "「年末に読んでいい文章じゃない」あるnote、創作だから読めたもののリアルに感じ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "西山省三",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "以前話題になった「3日で無になった」豚汁、作ってみた人の感想がこちら→「訳わから",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     },
     {
-      "title": "法務大臣",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "一人で入浴するようになった娘の頭皮が汚いと母親が悩みをXに打ち明ける→『めちゃモ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     }
   ]
 }
