@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:51:00+09:00",
+  "generated_at": "2026-12-29T03:13:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,43 +7,49 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 122,
+  "raw_pool_total": 132,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 30,
+      "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 7,
-    "dedup_excluded": 8,
-    "passed_total": 107,
+    "neg_excluded": 4,
+    "dedup_excluded": 10,
+    "passed_total": 118,
     "b2b_category_counts": {
-      "yahoo_realtime": 27,
+      "yahoo_realtime": 37,
       "google_trends": 10,
-      "yahoo_news_ranking": 7,
-      "x_realtime": 10,
-      "news_web": 16
+      "x_realtime": 8,
+      "news_web": 11,
+      "yahoo_news_ranking": 4
     }
   },
   "note_category_counts": {
-    "social_reaction": 26,
-    "personal_story": 1,
-    "opinion": 10,
-    "hard_fact": 29,
-    "policy": 2,
-    "medical_science": 2
+    "social_reaction": 30,
+    "medical_science": 3,
+    "opinion": 9,
+    "personal_story": 3,
+    "hard_fact": 22,
+    "policy": 3
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 26,
-    "opinion": 10,
-    "hard_fact": 29,
-    "policy": 3,
-    "personal_story": 1,
-    "medical_science": 1
+    "social_reaction": 30,
+    "policy": 4,
+    "medical_science": 2,
+    "hard_fact": 22,
+    "opinion": 9,
+    "personal_story": 3
   },
   "b2b_top10": [
+    {
+      "title": "雑誌『CDジャーナル』の定期刊行終了と今後の活動について 創刊から40年を経て、",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
     {
       "title": "配達先を勝手に変更 ネット注文の高額商品盗まれる被害 | NHKニュース",
       "source_category": "yahoo_realtime",
@@ -51,120 +57,114 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "スケート",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ハウステンボス 2年ぶり値上げへ",
-      "source_category": "yahoo_news_ranking",
-      "raw_source_key": "yahoo_news_business",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "暴風雪、新千歳に想定以上の滞留者　HAP、JRに非常時の体制強化求める：北海道新",
+      "title": "2026年の食料品値上げは2年連続2万品目超に 減税前に値上げも | NHKニュ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "policy"
     },
     {
-      "title": "投資",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "多様な植物に窒素を運ぶカビを発見、窒素枯渇した環境で　東大など - 日本経済新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "medical_science"
     },
     {
-      "title": "東山高校 バスケ",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "LNG船の国内建造再開へ 国が支援",
-      "source_category": "yahoo_news_ranking",
-      "raw_source_key": "yahoo_news_business",
+      "title": "墓じまいは意外とコスパが悪い…｢自分の代で墓をなんとか｣と悩む人に宗教学者･島田",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "hard_fact"
     },
     {
-      "title": "dr.stone",
+      "title": "シャカシャカポテト ハッピー ターン",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "出水麻衣",
+      "title": "北海道 大雪",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "東山対開志国際",
+      "title": "アベンジャーズ インフィニティウォー",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
+    },
+    {
+      "title": "「なぜ宿に戻るまで気づかなかったのか？」新潟でスキーキャンプ中の3歳児が死亡…過",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "「『事前にお別れの機会を設けるべきだった』と弁護士に語った」最期まで持論を曲げな",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     }
   ],
   "note_top10": [
     {
+      "title": "雑誌『CDジャーナル』の定期刊行終了と今後の活動について 創刊から40年を経て、",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
       "title": "配達先を勝手に変更 ネット注文の高額商品盗まれる被害 | NHKニュース",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "暴風雪、新千歳に想定以上の滞留者　HAP、JRに非常時の体制強化求める：北海道新",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "トランプ氏「台湾は中国の一部」　議員宛てメッセージで：時事ドットコム",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "30代で妻を亡くして再婚を勧められたが、娘から「再婚したら、私来た人のこと虐める",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "甥が任天堂カードを使おうとしたら、友達に「それホントに使えるの？」と聞かれQRコ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "北海道に引っ越してきたばかりのとき「雪なんてお湯かけて溶かしたらええやん」と旭川",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「赤ちゃんが離乳食を食べないのは不味いから」というポストに腹が立ち、鍋で米を炊い",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「年末に読んでいい文章じゃない」あるnote、創作だから読めたもののリアルに感じ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "以前話題になった「3日で無になった」豚汁、作ってみた人の感想がこちら→「訳わから",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
       "title": "一人で入浴するようになった娘の頭皮が汚いと母親が悩みをXに打ち明ける→『めちゃモ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「『事前にお別れの機会を設けるべきだった』と弁護士に語った」最期まで持論を曲げな",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "多様な植物に窒素を運ぶカビを発見、窒素枯渇した環境で　東大など - 日本経済新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "medical_science"
+    },
+    {
+      "title": "グリッドマンシリーズ完全新作アニメーション「NEXT GRIDMAN PROJE",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「簿記の本買ってこよ」と呟いた人、職場のかわいいギャルに「ネットだけで取れますよ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "シーシャ屋で隣のカップルの女性が「わたし23年生まれだから〜」って話し出した…き",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "つくれぽ驚異の9400件超え！大人気の激ウマ「豚汁」 | クックパッド",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "シャカシャカポテト ハッピー ターン",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ]
 }
