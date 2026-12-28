@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-28T19:10:02+0900",
+    "generated_at": "2026-12-29T03:04:04+0900",
     "record_count": 34,
-    "source_total_in_db": 1991,
+    "source_total_in_db": 1992,
     "provenance_breakdown": {
-      "evidence": 1307,
+      "evidence": 1308,
       "pain_seed": 684
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_e9819057960e",
+      "trend_term": "美容クリニックのSNS集客戦略",
+      "raw_title": "株式会社ジェネシス、2027年1月より美容クリニック特化のTikTok運用代行「TikPro」支援体制・導入受付を強化。予約・成約を生む密着事例も公開 - PR TIMES",
+      "summary": "美容クリニック特化のTikTok運用代行サービス「TikPro」が2027年1月より導入支援を強化。予約・成約への効果が事例で示されている。",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11UlNxOXVsMEZLODBQVmpFeHBkeExraVB4M2RtYjZfbEQxYlZqRjNDZHFFd09UQlU5bFpyZHNnUWYtUy1fajExUmJ3b3FIcGNiOHJ4VnZnM18wNXY2T1VQNEIwNXlfOGhERzVV?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11UlNxOXVsMEZLODBQVmpFeHBkeExraVB4M2RtYjZfbEQxYlZqRjNDZHFFd09UQlU5bFpyZHNnUWYtUy1fajExUmJ3b3FIcGNiOHJ4VnZnM18wNXY2T1VQNEIwNXlfOGhERzVV?oc=5",
+      "source_name": "PR TIMES",
+      "monitor_id": "bm-sns-trend",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "soft_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2027-01-03T03:04:00+0900",
+      "status": "candidate",
+      "created_at": "2026-12-29T03:04:00+0900"
+    },
     {
       "seed_id": "seed_622684c003ea",
       "trend_term": "美容クリニック大型展開",
@@ -605,24 +623,6 @@
       "valid_until": "2027-01-07T00:06:20+0900",
       "status": "candidate",
       "created_at": "2026-12-24T00:06:20+0900"
-    },
-    {
-      "seed_id": "seed_1b2a478b0cb3",
-      "trend_term": "HIFU新機器デュオタイト導入",
-      "raw_title": "【ルラ美容クリニック】HIFU（高密度焦点式超音波）治療機器「デュオタイト」の提供開始。渋谷本院に導入 - ライブドアニュース",
-      "summary": "ルラ美容クリニック渋谷本院がHIFU治療機器「デュオタイト」の提供を開始。高密度焦点式超音波技術による新たな治療オプション",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83Wk56TWEwRFlxdTB2WTc4enhpdzRjOUUtRFdleHFqUGVwWUpCd2lfS19qY3pIdXdBZUtSc3J3N1U3Q2IxLU9ySW5oMUwxSTg5LVlTOGxpRndVMjlEejIwUEJB?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83Wk56TWEwRFlxdTB2WTc4enhpdzRjOUUtRFdleHFqUGVwWUpCd2lfS19qY3pIdXdBZUtSc3J3N1U3Q2IxLU9ySW5oMUwxSTg5LVlTOGxpRndVMjlEejIwUEJB?oc=5",
-      "source_name": "ライブドアニュース",
-      "monitor_id": "bm-machine-trend",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-29T00:06:06+0900",
-      "status": "candidate",
-      "created_at": "2026-12-24T00:06:06+0900"
     }
   ]
 }
