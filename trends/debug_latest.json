@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:15:00+09:00",
+  "generated_at": "2026-12-28T10:41:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -17,31 +17,39 @@
       "x_realtime": 10
     },
     "neg_excluded": 13,
-    "dedup_excluded": 8,
-    "passed_total": 101,
+    "dedup_excluded": 7,
+    "passed_total": 102,
     "b2b_category_counts": {
-      "yahoo_realtime": 19,
       "google_trends": 10,
-      "x_realtime": 10,
-      "yahoo_news_ranking": 7,
-      "news_web": 24
+      "yahoo_realtime": 22,
+      "x_realtime": 9,
+      "news_web": 21,
+      "yahoo_news_ranking": 8
     }
   },
   "note_category_counts": {
-    "personal_story": 4,
-    "social_reaction": 18,
+    "personal_story": 3,
+    "social_reaction": 19,
     "opinion": 10,
-    "policy": 6,
-    "hard_fact": 32
+    "medical_science": 4,
+    "hard_fact": 28,
+    "policy": 6
   },
   "b2b_topic_category_counts": {
-    "personal_story": 4,
-    "policy": 6,
-    "social_reaction": 18,
     "opinion": 10,
-    "hard_fact": 32
+    "personal_story": 3,
+    "social_reaction": 19,
+    "hard_fact": 28,
+    "medical_science": 4,
+    "policy": 6
   },
   "b2b_top10": [
+    {
+      "title": "高階恵美子",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
     {
       "title": "楽しそうに踊っているから、何なのか――インムキングと教育者の人権感覚｜星野俊樹「",
       "source_category": "yahoo_realtime",
@@ -49,55 +57,49 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "燃やすごみが足りない中国、奪い合い・掘り起こしも…補助金目当ての焼却場が乱立",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "出生率の目標値、相次ぎ廃止…女性転出するほど上昇し「実態を的確に反映せず」（読売",
+      "title": "維新、不同意性交罪の見直し着手　保護と公平性両立、嘉田由紀子氏「女尊男卑に走りが",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "マンチェスターユナイテッド",
+      "title": "西山省三",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "iphone18pro",
+      "title": "法務大臣",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "マンu 対 ノッティンガム・フォレスト",
+      "title": "【速報】植松聖死刑囚含む2人の死刑執行 相模原市の障害者施設「津久井やまゆり園」",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "ロシアの経済",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "天気予報 雪",
+      "title": "ヤシエル・プイグ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "LUUPがひき逃げ・当て逃げ事案に「アカウント無期限停止」と声明を出すも批判が殺",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "man utd đấu với nottm forest",
+      "title": "高田純次",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "テミスの不確かな法廷 キャスト",
+      "title": "早島駅",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -111,58 +113,58 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "出生率の目標値、相次ぎ廃止…女性転出するほど上昇し「実態を的確に反映せず」（読売",
+      "title": "維新、不同意性交罪の見直し着手　保護と公平性両立、嘉田由紀子氏「女尊男卑に走りが",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "LUUPがひき逃げ・当て逃げ事案に「アカウント無期限停止」と声明を出すも批判が殺",
+      "title": "タイミーで仕事が決まっていたのに企業側から「やっぱり従業員が入ることになったから",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "【独自】皇室典範改正の議事録作らず　参院、正副議長4者の事前協議 | NEWSj",
+      "title": "スペイン人、生ハムに命かけてるってくらい置いてある…スーパーに生ハムの原木が何種",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「最近どこのお店もそうだけど、店員さんって客を気にしなさすぎじゃない？」品出しの",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "看護師にさせてはいけないことを、なぜ風俗嬢にはさせていいのだろう。｜石川優実｜エ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "海外の人が「日本は今まで行った国の中で一番きれいな国だ。マジでヤバいくらいすごい",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "title": "高階恵美子",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     },
     {
-      "title": "母の携帯料金が２万円超えていて、ドコモショップで理由を聞いたら「相手が電話を切っ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "道後温泉で、着席してもおしぼりも貰えず「すみません」と声かけたら「今忙しいから無",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "神田で飲んでいたら女子大生が「生活に困ってる女子大生を助けてくれませんか？」とし",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "東国原英夫氏が宮崎県知事選で当選確実　元職の返り咲きは74年ぶり：朝日新聞",
+      "title": "“ベランダない家”5年で約3倍に急増したメーカーも！実際に建てた夫婦が語った採用",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「外国人労働者がいなければコンビニも介護も回らない」という意見に対して「給料を上",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "title": "西山省三",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "法務大臣",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ]
 }
