@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-27T23:45:20+0900",
+    "generated_at": "2026-12-28T10:31:53+0900",
     "record_count": 36,
-    "source_total_in_db": 1987,
+    "source_total_in_db": 1988,
     "provenance_breakdown": {
       "evidence": 1304,
-      "pain_seed": 683
+      "pain_seed": 684
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_385b94325eeb",
+      "trend_term": "美容外科医のメディア露出戦略",
+      "raw_title": "“ヒアルロン酸の魔術師”紀田基邦がTBS系列『THE シン世界サミット』に出演！SNS総フォロワー約30万人*の注目美容外科医に密着！ - PR TIMES",
+      "summary": "SNS影響力を持つ美容外科医がテレビ番組で紹介される。医師の情報発信と視聴者の医師選別の接点として機能。",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iOTY4SzlnalJ2Y1Q0R25VbGV5NWN1M0JvMnpOaVRRZGNFbXZZd2ZQdTVBUmNjbEkwS2s1V1BwdkkxNVdfYUtUZDl6YWRXTHdIcFM5eWdsaUtJcHBjYUIwbjlMTU5ocXczU0lz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iOTY4SzlnalJ2Y1Q0R25VbGV5NWN1M0JvMnpOaVRRZGNFbXZZd2ZQdTVBUmNjbEkwS2s1V1BwdkkxNVdfYUtUZDl6YWRXTHdIcFM5eWdsaUtJcHBjYUIwbjlMTU5ocXczU0lz?oc=5",
+      "source_name": "PR TIMES",
+      "monitor_id": "bm-sns-trend",
+      "provenance_kind": "pain_seed",
+      "claim_type_hint": "soft_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2027-01-02T10:31:52+0900",
+      "status": "candidate",
+      "created_at": "2026-12-28T10:31:52+0900"
+    },
     {
       "seed_id": "seed_1ada0fbb456d",
       "trend_term": "関西地域での美容医療拡大",
@@ -641,24 +659,6 @@
       "valid_until": "2026-12-28T10:37:13+0900",
       "status": "candidate",
       "created_at": "2026-12-23T10:37:13+0900"
-    },
-    {
-      "seed_id": "seed_af320ebf6907",
-      "trend_term": "美容医療の医療事故対応",
-      "raw_title": "美容整形の新人研修で医療事故の対処を出題→院長の『正解』を聞いた瞬間…「…えぇ」場が凍りついた【マンガ】 - TRILL",
-      "summary": "美容整形診療所の新人研修で医療事故対処が教育課題として取り上げられており、院長の判断が場を「凍らせる」ほどの問題を含む実例が存在する。",
-      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzeWJzT3hnODFSUHp1NVdMU3dQX2hTTkwzaF82bjI3WnpWaDRDWkcxRk5sbW1zQkpaWlpnd0ptdGJXb0R6V0cxdjFta0poNjQ?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzeWJzT3hnODFSUHp1NVdMU3dQX2hTTkwzaF82bjI3WnpWaDRDWkcxRk5sbW1zQkpaWlpnd0ptdGJXb0R6V0cxdjFta0poNjQ?oc=5",
-      "source_name": "TRILL",
-      "monitor_id": "bm-safety-news",
-      "provenance_kind": "pain_seed",
-      "claim_type_hint": "soft_fact",
-      "freshness": "evergreen",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-28T08:00:56+0900",
-      "status": "candidate",
-      "created_at": "2026-12-14T08:00:56+0900"
     }
   ]
 }
