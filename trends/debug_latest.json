@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:58:00+09:00",
+  "generated_at": "2026-12-29T17:50:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,45 +16,51 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 3,
-    "dedup_excluded": 10,
-    "passed_total": 119,
+    "neg_excluded": 4,
+    "dedup_excluded": 12,
+    "passed_total": 116,
     "b2b_category_counts": {
-      "x_realtime": 8,
-      "yahoo_realtime": 37,
+      "yahoo_realtime": 34,
+      "x_realtime": 6,
       "google_trends": 10,
       "yahoo_news_ranking": 4,
-      "news_web": 11
+      "news_web": 16
     }
   },
   "note_category_counts": {
-    "social_reaction": 35,
+    "social_reaction": 28,
     "personal_story": 4,
     "opinion": 9,
-    "hard_fact": 15,
+    "policy": 5,
     "medical_science": 3,
-    "policy": 4
+    "hard_fact": 21
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 33,
+    "social_reaction": 27,
+    "policy": 4,
     "personal_story": 4,
     "opinion": 9,
-    "hard_fact": 17,
-    "policy": 5,
-    "medical_science": 2
+    "hard_fact": 25,
+    "medical_science": 1
   },
   "b2b_top10": [
     {
       "title": "「な、何これ…」はじめて使う洗濯槽クリーナーで、カビが止まらず、「普通に罠やんけ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「はい、本社に喧嘩を売りました」一人で工場を回す社員がキャパオーバーを5回訴える",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "【実践編】会話で学ぶ！親に相続税対策を持ちかける方法｜相続大辞典｜【相続税】専門",
+      "title": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか | NHKニュー",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "topic_category": "policy"
     },
     {
       "title": "【人生の恥】2026年末、シェイクスピアがチャーハンを作る謎の動画で爆泣きした｜",
@@ -63,19 +69,7 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "＜独自＞LGBTパレードで「天皇制解体」…広島県・市が後援取り消し　主催者は注意",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "聖和学園 サッカー",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "5月に長女がコンビニ前で中年男性に卑猥な言葉を言われた上で車に乗るよう執拗に誘わ",
+      "title": "【年末年始支援情報】「まずは年を越したい」生活保護ためらう60代も…都庁前の無料",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -87,19 +81,25 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "稲田朋美",
+      "title": "女子サッカー",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "佐賀東サッカー",
+      "title": "田中みな実",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "news web",
+      "title": "「クレカ支払いは+500円いただきます」と言われたため、支払い後にクレジットカー",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ラヴ上等",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,15 +107,15 @@
   ],
   "note_top10": [
     {
-      "title": "【実践編】会話で学ぶ！親に相続税対策を持ちかける方法｜相続大辞典｜【相続税】専門",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "「はい、本社に喧嘩を売りました」一人で工場を回す社員がキャパオーバーを5回訴える",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
       "title": "「な、何これ…」はじめて使う洗濯槽クリーナーで、カビが止まらず、「普通に罠やんけ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
@@ -125,13 +125,7 @@
       "topic_category": "personal_story"
     },
     {
-      "title": "＜独自＞LGBTパレードで「天皇制解体」…広島県・市が後援取り消し　主催者は注意",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "5月に長女がコンビニ前で中年男性に卑猥な言葉を言われた上で車に乗るよう執拗に誘わ",
+      "title": "【年末年始支援情報】「まずは年を越したい」生活保護ためらう60代も…都庁前の無料",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -143,25 +137,31 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "DAZNが2002年日韓W杯ラウンド16「イタリアvs韓国」を無料配信中 - ド",
+      "title": "「クレカ支払いは+500円いただきます」と言われたため、支払い後にクレジットカー",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「個人情報漏洩は何もデジタル情報上だけでは無いことを改めて肝に銘じて下さい」大掃",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "介護施設に見舞いに来た家族様に「年中無休、24時間稼働」と伝えたら「高齢者は夜寝",
+      "title": "スキー場のレストランが高いと思ったことはあるけど「高すぎて払えないからやめよう」",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "たった1万円で生活の質が爆上がりしたもの教えて！「天井に投影できるプロジェクター",
+      "title": "母が毎度調べもしないで何でもかんでも聞いてくるので「まずは自分で調べて」と言った",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "しゃぶ葉のデザートコーナーでワッフル焼いてたら、小1くらいの少年に「それ、焼けま",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
+      "title": "バス乗車前に女性がモタつき、男性が「早くしろよ」と怒り出して気まずい空気に…シル",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
