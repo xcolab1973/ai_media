@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:02:00+09:00",
+  "generated_at": "2026-12-29T12:58:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,90 +16,90 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 5,
-    "dedup_excluded": 13,
-    "passed_total": 114,
+    "neg_excluded": 3,
+    "dedup_excluded": 10,
+    "passed_total": 119,
     "b2b_category_counts": {
-      "x_realtime": 4,
-      "yahoo_realtime": 38,
+      "x_realtime": 8,
+      "yahoo_realtime": 37,
       "google_trends": 10,
       "yahoo_news_ranking": 4,
-      "news_web": 14
+      "news_web": 11
     }
   },
   "note_category_counts": {
-    "social_reaction": 29,
-    "personal_story": 3,
+    "social_reaction": 35,
+    "personal_story": 4,
+    "opinion": 9,
+    "hard_fact": 15,
     "medical_science": 3,
-    "opinion": 10,
-    "hard_fact": 21,
     "policy": 4
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 29,
-    "hard_fact": 22,
-    "medical_science": 2,
-    "opinion": 10,
-    "personal_story": 3,
-    "policy": 4
+    "social_reaction": 33,
+    "personal_story": 4,
+    "opinion": 9,
+    "hard_fact": 17,
+    "policy": 5,
+    "medical_science": 2
   },
   "b2b_top10": [
     {
-      "title": "バズが世界を侵食する…小樽の「ユンボによる雪の処分」を「野生の北海道固有亜種エゾ",
+      "title": "「な、何これ…」はじめて使う洗濯槽クリーナーで、カビが止まらず、「普通に罠やんけ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "墓じまいは意外とコスパが悪い…｢自分の代で墓をなんとか｣と悩む人に宗教学者･島田",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "雑誌『CDジャーナル』の定期刊行終了と今後の活動について 創刊から40年を経て、",
+      "title": "【実践編】会話で学ぶ！親に相続税対策を持ちかける方法｜相続大辞典｜【相続税】専門",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "多様な植物に窒素を運ぶカビを発見、窒素枯渇した環境で　東大など - 日本経済新聞",
+      "title": "【人生の恥】2026年末、シェイクスピアがチャーハンを作る謎の動画で爆泣きした｜",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
+      "topic_category": "personal_story"
     },
     {
-      "title": "松屋　年末年始期間のみ「牛めし」など値上げ　並盛は480円から510円（TBS ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "辞職勧告決議",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "「一人で沖縄行ってきて！ お金全部出すから！」飛行機がダメなのに推しが沖縄でコラ",
+      "title": "＜独自＞LGBTパレードで「天皇制解体」…広島県・市が後援取り消し　主催者は注意",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "那須川天心",
+      "title": "聖和学園 サッカー",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "伊藤大海",
+      "title": "5月に長女がコンビニ前で中年男性に卑猥な言葉を言われた上で車に乗るよう執拗に誘わ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "Claude Academyとは？無料講座32本と始め方",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "稲田朋美",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "週間天気予報",
+      "title": "佐賀東サッカー",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "news web",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,61 +107,61 @@
   ],
   "note_top10": [
     {
-      "title": "バズが世界を侵食する…小樽の「ユンボによる雪の処分」を「野生の北海道固有亜種エゾ",
+      "title": "【実践編】会話で学ぶ！親に相続税対策を持ちかける方法｜相続大辞典｜【相続税】専門",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「な、何これ…」はじめて使う洗濯槽クリーナーで、カビが止まらず、「普通に罠やんけ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "雑誌『CDジャーナル』の定期刊行終了と今後の活動について 創刊から40年を経て、",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "松屋　年末年始期間のみ「牛めし」など値上げ　並盛は480円から510円（TBS ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「一人で沖縄行ってきて！ お金全部出すから！」飛行機がダメなのに推しが沖縄でコラ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「深夜に出されたゴミは廃棄物処理法違反で刑事告訴します」町内会の回覧板で意味不明",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「『事前にお別れの機会を設けるべきだった』と弁護士に語った」最期まで持論を曲げな",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「簿記の本買ってこよ」と呟いた人、職場のかわいいギャルに「ネットだけで取れますよ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "2026年買ってよかったもの。 - No.26",
+      "title": "【人生の恥】2026年末、シェイクスピアがチャーハンを作る謎の動画で爆泣きした｜",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "personal_story"
     },
     {
-      "title": "多様な植物に窒素を運ぶカビを発見、窒素枯渇した環境で　東大など - 日本経済新聞",
+      "title": "＜独自＞LGBTパレードで「天皇制解体」…広島県・市が後援取り消し　主催者は注意",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "medical_science"
+      "topic_category": "social_reaction"
     },
     {
-      "title": "「親の財布から盗んだ65万円を課金」「祖母と母の財布から30万円を盗んで課金」ロ",
+      "title": "5月に長女がコンビニ前で中年男性に卑猥な言葉を言われた上で車に乗るよう執拗に誘わ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "Claude Academyとは？無料講座32本と始め方",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "DAZNが2002年日韓W杯ラウンド16「イタリアvs韓国」を無料配信中 - ド",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「個人情報漏洩は何もデジタル情報上だけでは無いことを改めて肝に銘じて下さい」大掃",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "介護施設に見舞いに来た家族様に「年中無休、24時間稼働」と伝えたら「高齢者は夜寝",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "たった1万円で生活の質が爆上がりしたもの教えて！「天井に投影できるプロジェクター",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
