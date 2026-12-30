@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:30:00+09:00",
+  "generated_at": "2026-12-30T11:13:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,154 +16,154 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 8,
+    "neg_excluded": 9,
     "dedup_excluded": 10,
-    "passed_total": 114,
+    "passed_total": 113,
     "b2b_category_counts": {
-      "yahoo_realtime": 36,
+      "yahoo_realtime": 30,
+      "news_web": 16,
       "google_trends": 10,
-      "news_web": 14,
-      "x_realtime": 8,
-      "yahoo_news_ranking": 2
+      "yahoo_news_ranking": 6,
+      "x_realtime": 8
     }
   },
   "note_category_counts": {
-    "social_reaction": 33,
+    "social_reaction": 30,
+    "personal_story": 2,
     "opinion": 10,
     "medical_science": 2,
-    "personal_story": 1,
-    "policy": 4,
+    "policy": 6,
     "hard_fact": 20
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 33,
-    "policy": 4,
+    "social_reaction": 27,
+    "hard_fact": 24,
+    "policy": 6,
     "opinion": 10,
-    "hard_fact": 21,
     "medical_science": 1,
-    "personal_story": 1
+    "personal_story": 2
   },
   "b2b_top10": [
     {
-      "title": "中国、米にキューバ軍事作戦の停止要求 「地域の平和損なう」",
+      "title": "人権侵害で認定取り消しの現職町議が47日後に別法人設立 技能実習から特定技能へ変",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか | NHKニュー",
+      "title": "無料丼で生活支援 匿名10万円届く",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_local",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "「外交努力でどうにかしろ」というのを徹底すると、実際に戦争や武力行使..",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "policy"
     },
     {
-      "title": "日本共産党淀川区市政対策委員長、「新聞赤旗大集金祭り」を宣言",
+      "title": "'Extortion' | Inside Trump's plan to sel",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "Claude Academyとは？無料講座32本と始め方",
+      "title": "甥っ子の好きなタイプはピアスバチバチ、紙たばこを吸って、声が低く、久しぶりに会っ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "プレミアリーグ",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ワタミへのTOBが成立 上場廃止へ",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_topics",
       "topic_category": "hard_fact"
     },
     {
-      "title": "メルカリで商品が売れたからウキウキで返信したら「今回は購入が目的ではなく弊社との",
+      "title": "【動画】チベット仏教活仏が即位、モンゴル最高権威　ダライ・ラマ14世が認定で中国",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "premier league",
+      "title": "習近平",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ハル 対 リーズ u",
+      "title": "田口真彩",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "トッテナム 対 ブライトン",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "年末年始「ほろ酔い入浴」に注意",
+      "source_category": "yahoo_news_ranking",
+      "raw_source_key": "yahoo_news_science",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "ダラダラ飲み注意 歯溶かす酸蝕症",
+      "source_category": "yahoo_news_ranking",
+      "raw_source_key": "yahoo_news_science",
+      "topic_category": "hard_fact"
     }
   ],
   "note_top10": [
     {
-      "title": "日本共産党淀川区市政対策委員長、「新聞赤旗大集金祭り」を宣言",
+      "title": "人権侵害で認定取り消しの現職町議が47日後に別法人設立 技能実習から特定技能へ変",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "Claude Academyとは？無料講座32本と始め方",
+      "title": "'Extortion' | Inside Trump's plan to sel",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "中国、米にキューバ軍事作戦の停止要求 「地域の平和損なう」",
+      "title": "【動画】チベット仏教活仏が即位、モンゴル最高権威　ダライ・ラマ14世が認定で中国",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "メルカリで商品が売れたからウキウキで返信したら「今回は購入が目的ではなく弊社との",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "本屋「本をクレジットカードで買われると手数料分、本屋が泣きます」に反応様々…「こ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "鳥貴族で「1人です」と言ったら厳しそうな顔をされてから通されたが中はガラガラでな",
+      "title": "古畑任三郎をテレビでかけつつ大掃除していたらChatGPTの音声モードを切り忘れ",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "プレミアリーグ",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "リベラル衰退の背景を探る【東浩紀】【谷口功一】",
+      "title": "猫の足裏肉球が可愛いピック用滑り止め！GPRO ピックピタッとで演奏性向上＆疲労",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "5割くらいの力で勝てないようなら夢は諦めた方がいい｜nutridr",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "安野貴博氏が提示した『これから10年で人類が全勝しなければならないAI時代の7つ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "外国人監視員の設置検討　東国原次期宮崎知事",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "コミケにサークル参加する際、Xで告知しない・pixivにも投稿しない・事前にサン",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "印刷業界で「入稿データはAIで作ってますけど大丈夫ですか？」という質問に、「AI",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ダイソーのセルフレジ、ご高齢の方に何度か呼ばれて操作方法を教えていた店員さん、「",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「本当に大好きな場所でした」秋葉原駅ホームの名物店ミルクスタンドが本日で完全閉店",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
