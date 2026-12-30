@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2026-12-30T18:43:55+0900",
-    "record_count": 36,
-    "source_total_in_db": 2014,
+    "generated_at": "2026-12-31T00:29:28+0900",
+    "record_count": 35,
+    "source_total_in_db": 2015,
     "provenance_breakdown": {
       "evidence": 1325,
-      "pain_seed": 689
+      "pain_seed": 690
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_95b7297699eb",
+      "trend_term": "ボトックス施術トレンド",
+      "raw_title": "現代美容におけるボトックス施術の最新トレンドをご紹介します。 - Vietnam.vn",
+      "summary": "現代美容におけるボトックス施術の最新トレンドについての記事。読者の施術選択の参考になる動向情報",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXk3ZDQ1bW1nVF9yODRZNjh6TmV1YU5Hc0huWTdKWXFlVkhISEc2Z3hiNkF0UUNxMmttOS03aHF1R21QUXk1NkxUTkhYVEpBdjdFOXJZQlBiWEl6R0wzSk1iblY5R0ZoRGJwVElhR0tfcU9jSklnR3NzWU1nVHEyU1FONWE0QQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXk3ZDQ1bW1nVF9yODRZNjh6TmV1YU5Hc0huWTdKWXFlVkhISEc2Z3hiNkF0UUNxMmttOS03aHF1R21QUXk1NkxUTkhYVEpBdjdFOXJZQlBiWEl6R0wzSk1iblY5R0ZoRGJwVElhR0tfcU9jSklnR3NzWU1nVHEyU1FONWE0QQ?oc=5",
+      "source_name": "Vietnam.vn",
+      "monitor_id": "bm-injection-trend",
+      "provenance_kind": "pain_seed",
+      "claim_type_hint": "soft_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2027-01-05T00:29:11+0900",
+      "status": "candidate",
+      "created_at": "2026-12-31T00:29:11+0900"
+    },
     {
       "seed_id": "seed_829c008c63cf",
       "trend_term": "美容クリニック詐欺広告被害",
@@ -355,24 +373,6 @@
       "created_at": "2026-12-29T12:55:15+0900"
     },
     {
-      "seed_id": "seed_231364d652a1",
-      "trend_term": "唇ヒアルロン酸注入",
-      "raw_title": "【2026年】東京都の唇ヒアルロン酸注射・注入 おすすめしたい3医院 - メディカルドック",
-      "summary": "2026年東京都の唇ヒアルロン酸注射・注入施術医院。ボリュームアップ目的の施術情報。",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xTDE3R2ZBVnJsTlFIbjdxa0tELUtzRklnQmZ3VnZHZEl4Wjhod3NMRVRZZ0Q0TUhxOUN0c3puN3otOXYzTVhPS2Q4WHF6UWc0VWVVNTNRemRSeWtaeXVnRGRSRlFtT29j?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xTDE3R2ZBVnJsTlFIbjdxa0tELUtzRklnQmZ3VnZHZEl4Wjhod3NMRVRZZ0Q0TUhxOUN0c3puN3otOXYzTVhPS2Q4WHF6UWc0VWVVNTNRemRSeWtaeXVnRGRSRlFtT29j?oc=5",
-      "source_name": "メディカルドック",
-      "monitor_id": "bm-injection-trend",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "soft_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2027-01-03T12:55:15+0900",
-      "status": "candidate",
-      "created_at": "2026-12-29T12:55:15+0900"
-    },
-    {
       "seed_id": "seed_692cc4f2bce7",
       "trend_term": "わきボトックス",
       "raw_title": "【2026年】東京都のわきボトックス おすすめしたい6医院 - メディカルドック",
@@ -623,24 +623,6 @@
       "valid_until": "2026-12-31T10:31:25+0900",
       "status": "candidate",
       "created_at": "2026-12-26T10:31:25+0900"
-    },
-    {
-      "seed_id": "seed_f4d8c5c3aa99",
-      "trend_term": "エクソソーム美容液",
-      "raw_title": "再生医療×美容皮膚科学の融合。テルース製薬から、独自浸透技術「NUC」とエクソソームを凝縮した次世代セラム『METOS force Exo Solution Serum』が誕生。 - 美ST ONLINE",
-      "summary": "テルース製薬が独自浸透技術「NUC」とエクソソームを配合した次世代セラム『METOS force Exo Solution Serum』を発表。再生医療と美容皮膚科学の融合製品。",
-      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43emFIZE5HenR4RVEzeDR5SWd0cTNmNF9saDE3MzI1UjdkMFJwWVBBLVhSWHFCTGhZdWxNM2s3dXAzNzRWOGFfR1c3QQ?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43emFIZE5HenR4RVEzeDR5SWd0cTNmNF9saDE3MzI1UjdkMFJwWVBBLVhSWHFCTGhZdWxNM2s3dXAzNzRWOGFfR1c3QQ?oc=5",
-      "source_name": "美ST ONLINE",
-      "monitor_id": "bm-regen-news",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2026-12-31T00:02:19+0900",
-      "status": "candidate",
-      "created_at": "2026-12-26T00:02:19+0900"
     },
     {
       "seed_id": "seed_6e6b3724289d",
