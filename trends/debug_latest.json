@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:13:00+09:00",
+  "generated_at": "2026-12-30T17:40:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,43 +7,55 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
     "neg_excluded": 9,
-    "dedup_excluded": 10,
-    "passed_total": 113,
+    "dedup_excluded": 9,
+    "passed_total": 104,
     "b2b_category_counts": {
-      "yahoo_realtime": 30,
-      "news_web": 16,
+      "yahoo_realtime": 25,
+      "x_realtime": 8,
       "google_trends": 10,
-      "yahoo_news_ranking": 6,
-      "x_realtime": 8
+      "news_web": 21,
+      "yahoo_news_ranking": 6
     }
   },
   "note_category_counts": {
-    "social_reaction": 30,
-    "personal_story": 2,
+    "social_reaction": 26,
     "opinion": 10,
-    "medical_science": 2,
-    "policy": 6,
-    "hard_fact": 20
+    "personal_story": 1,
+    "medical_science": 1,
+    "policy": 4,
+    "hard_fact": 28
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 27,
-    "hard_fact": 24,
-    "policy": 6,
+    "social_reaction": 26,
     "opinion": 10,
-    "medical_science": 1,
-    "personal_story": 2
+    "hard_fact": 28,
+    "policy": 4,
+    "personal_story": 1,
+    "medical_science": 1
   },
   "b2b_top10": [
+    {
+      "title": "秋葉原駅の名物ミルクスタンド営業終了　社長が事前告知しなかった訳：朝日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ビーズアートの店で8時間かけて完成させた作品を、店員にぶつかられて全部崩された→",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
     {
       "title": "人権侵害で認定取り消しの現職町議が47日後に別法人設立 技能実習から特定技能へ変",
       "source_category": "yahoo_realtime",
@@ -51,9 +63,15 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "無料丼で生活支援 匿名10万円届く",
+      "title": "川口春奈 出産",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "年明け寒波がUターン直撃か 注意",
       "source_category": "news_web",
-      "raw_source_key": "yahoo_news_local",
+      "raw_source_key": "yahoo_news_domestic",
       "topic_category": "hard_fact"
     },
     {
@@ -63,49 +81,43 @@
       "topic_category": "policy"
     },
     {
-      "title": "'Extortion' | Inside Trump's plan to sel",
+      "title": "外国人監視員の設置検討「無秩序な受け入れしない」　東国原・次期宮崎知事が表明",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "甥っ子の好きなタイプはピアスバチバチ、紙たばこを吸って、声が低く、久しぶりに会っ",
+      "title": "27年1〜4月の食品値上げ平均10%　明治のカレーは減税分超える上げ幅 - 日本",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
+      "topic_category": "policy"
     },
     {
-      "title": "【動画】チベット仏教活仏が即位、モンゴル最高権威　ダライ・ラマ14世が認定で中国",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "習近平",
+      "title": "川口春奈",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "田口真彩",
+      "title": "サカナクション山口一郎のオールナイトニッポン",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
-    },
-    {
-      "title": "年末年始「ほろ酔い入浴」に注意",
-      "source_category": "yahoo_news_ranking",
-      "raw_source_key": "yahoo_news_science",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "ダラダラ飲み注意 歯溶かす酸蝕症",
-      "source_category": "yahoo_news_ranking",
-      "raw_source_key": "yahoo_news_science",
-      "topic_category": "hard_fact"
     }
   ],
   "note_top10": [
+    {
+      "title": "秋葉原駅の名物ミルクスタンド営業終了　社長が事前告知しなかった訳：朝日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ビーズアートの店で8時間かけて完成させた作品を、店員にぶつかられて全部崩された→",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
     {
       "title": "人権侵害で認定取り消しの現職町議が47日後に別法人設立 技能実習から特定技能へ変",
       "source_category": "yahoo_realtime",
@@ -113,55 +125,43 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "'Extortion' | Inside Trump's plan to sel",
+      "title": "外国人監視員の設置検討「無秩序な受け入れしない」　東国原・次期宮崎知事が表明",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "【動画】チベット仏教活仏が即位、モンゴル最高権威　ダライ・ラマ14世が認定で中国",
+      "title": "CROSS FM問題で、取締役の溝口勇児氏が番組のスポンサーをしていたアカウント",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "古畑任三郎をテレビでかけつつ大掃除していたらChatGPTの音声モードを切り忘れ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "猫の足裏肉球が可愛いピック用滑り止め！GPRO ピックピタッとで演奏性向上＆疲労",
+      "title": "秋葉原・牛乳の聖地「酪」が無期限休業へ　廃業の可能性も | 毎日新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "安野貴博氏が提示した『これから10年で人類が全勝しなければならないAI時代の7つ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "「日本で一番海に近い駅」で黄色いハンカチ7000枚おたき上げ　長崎・島原市の大三",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "コミケにサークル参加する際、Xで告知しない・pixivにも投稿しない・事前にサン",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "広島と山口のJR在来線で運休や大幅な遅れ、広島指令所のシステムがトラブル | 中",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "印刷業界で「入稿データはAIで作ってますけど大丈夫ですか？」という質問に、「AI",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
+      "title": "「炭鉱電車」4両が国の重要文化財に　ボディは凸形、運転席は横向き：朝日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ダイソーのセルフレジ、ご高齢の方に何度か呼ばれて操作方法を教えていた店員さん、「",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「本当に大好きな場所でした」秋葉原駅ホームの名物店ミルクスタンドが本日で完全閉店",
+      "title": "イスラム教は日本への売り込み方を間違えたのではという分析…キリスト教はクリスマス",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
