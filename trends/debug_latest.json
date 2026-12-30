@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:35:00+09:00",
+  "generated_at": "2026-12-31T04:56:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -17,47 +17,41 @@
       "x_realtime": 10
     },
     "neg_excluded": 3,
-    "dedup_excluded": 9,
-    "passed_total": 120,
+    "dedup_excluded": 8,
+    "passed_total": 121,
     "b2b_category_counts": {
+      "yahoo_realtime": 39,
+      "x_realtime": 9,
       "google_trends": 10,
-      "yahoo_realtime": 36,
-      "x_realtime": 8,
-      "news_web": 11,
-      "yahoo_news_ranking": 5
+      "news_web": 9,
+      "yahoo_news_ranking": 3
     }
   },
   "note_category_counts": {
-    "social_reaction": 35,
+    "social_reaction": 37,
+    "personal_story": 7,
     "opinion": 10,
-    "personal_story": 9,
     "medical_science": 1,
     "policy": 1,
     "hard_fact": 14
   },
   "b2b_topic_category_counts": {
+    "social_reaction": 37,
     "opinion": 10,
-    "social_reaction": 32,
-    "personal_story": 9,
-    "hard_fact": 17,
+    "hard_fact": 14,
+    "personal_story": 7,
     "policy": 1,
     "medical_science": 1
   },
   "b2b_top10": [
     {
-      "title": "tbs 正解は一年後",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "冬のトイレとお風呂が極寒すぎて、ホームセンターで買った断熱材を窓枠のサイズに切っ",
+      "title": "太田啓子弁護士がcolaboに質問状を送付「目標額に達しなかった場合の寄付金取扱",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "太田啓子弁護士がcolaboに質問状を送付「目標額に達しなかった場合の寄付金取扱",
+      "title": "冬のトイレとお風呂が極寒すぎて、ホームセンターで買った断熱材を窓枠のサイズに切っ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -69,37 +63,43 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "秋葉原駅の名物ミルクスタンド営業終了　社長が事前告知しなかった訳：朝日新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "tbs",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
       "title": "映画『グラン・トリノ』に出てくる全差別用語とその解説 - 破壊屋ブログ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "サカナクション",
+      "title": "秋葉原駅の名物ミルクスタンド営業終了　社長が事前告知しなかった訳：朝日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "熊沢清治町長",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "長谷川あかり",
+      "title": "フラム 対 アーセナル",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "長澤まさみ 結婚",
+      "title": "マンu 対 サンダーランド",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "fulham vs arsenal",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "プレミアリーグ 試合",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -125,19 +125,13 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "tbs 正解は一年後",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "秋葉原駅の名物ミルクスタンド営業終了　社長が事前告知しなかった訳：朝日新聞",
+      "title": "映画『グラン・トリノ』に出てくる全差別用語とその解説 - 破壊屋ブログ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "映画『グラン・トリノ』に出てくる全差別用語とその解説 - 破壊屋ブログ",
+      "title": "秋葉原駅の名物ミルクスタンド営業終了　社長が事前告知しなかった訳：朝日新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -155,16 +149,22 @@
       "topic_category": "social_reaction"
     },
     {
+      "title": "【2026年ベストバイ】今年買ってよかったもの（3Dプリンター・壁掛けテレビ・ノ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
       "title": "孤独のグルメ2026大晦日スペシャルの出演者｜すい｜暮らしの余白ノート",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "【2026年ベストバイ】今年買ってよかったもの（3Dプリンター・壁掛けテレビ・ノ",
+      "title": "遮断不可能な通信「重力通信」の実験に成功",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
+      "topic_category": "social_reaction"
     }
   ]
 }
