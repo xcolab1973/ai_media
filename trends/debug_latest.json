@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:40:00+09:00",
+  "generated_at": "2026-12-31T00:35:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,43 +7,67 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 122,
+  "raw_pool_total": 132,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 30,
+      "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 9,
+    "neg_excluded": 3,
     "dedup_excluded": 9,
-    "passed_total": 104,
+    "passed_total": 120,
     "b2b_category_counts": {
-      "yahoo_realtime": 25,
-      "x_realtime": 8,
       "google_trends": 10,
-      "news_web": 21,
-      "yahoo_news_ranking": 6
+      "yahoo_realtime": 36,
+      "x_realtime": 8,
+      "news_web": 11,
+      "yahoo_news_ranking": 5
     }
   },
   "note_category_counts": {
-    "social_reaction": 26,
+    "social_reaction": 35,
     "opinion": 10,
-    "personal_story": 1,
+    "personal_story": 9,
     "medical_science": 1,
-    "policy": 4,
-    "hard_fact": 28
+    "policy": 1,
+    "hard_fact": 14
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 26,
     "opinion": 10,
-    "hard_fact": 28,
-    "policy": 4,
-    "personal_story": 1,
+    "social_reaction": 32,
+    "personal_story": 9,
+    "hard_fact": 17,
+    "policy": 1,
     "medical_science": 1
   },
   "b2b_top10": [
+    {
+      "title": "tbs 正解は一年後",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "冬のトイレとお風呂が極寒すぎて、ホームセンターで買った断熱材を窓枠のサイズに切っ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "太田啓子弁護士がcolaboに質問状を送付「目標額に達しなかった場合の寄付金取扱",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "美人の知人が母から「知らない人に刺されたりするからニコニコするな」という忠告され",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
     {
       "title": "秋葉原駅の名物ミルクスタンド営業終了　社長が事前告知しなかった訳：朝日新聞",
       "source_category": "yahoo_realtime",
@@ -51,55 +75,31 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "ビーズアートの店で8時間かけて完成させた作品を、店員にぶつかられて全部崩された→",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "人権侵害で認定取り消しの現職町議が47日後に別法人設立 技能実習から特定技能へ変",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "川口春奈 出産",
+      "title": "tbs",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "年明け寒波がUターン直撃か 注意",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_domestic",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "「外交努力でどうにかしろ」というのを徹底すると、実際に戦争や武力行使..",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "外国人監視員の設置検討「無秩序な受け入れしない」　東国原・次期宮崎知事が表明",
+      "title": "映画『グラン・トリノ』に出てくる全差別用語とその解説 - 破壊屋ブログ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "27年1〜4月の食品値上げ平均10%　明治のカレーは減税分超える上げ幅 - 日本",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "川口春奈",
+      "title": "サカナクション",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "サカナクション山口一郎のオールナイトニッポン",
+      "title": "長谷川あかり",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "長澤まさみ 結婚",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,64 +107,64 @@
   ],
   "note_top10": [
     {
+      "title": "冬のトイレとお風呂が極寒すぎて、ホームセンターで買った断熱材を窓枠のサイズに切っ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "太田啓子弁護士がcolaboに質問状を送付「目標額に達しなかった場合の寄付金取扱",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "美人の知人が母から「知らない人に刺されたりするからニコニコするな」という忠告され",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "tbs 正解は一年後",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
       "title": "秋葉原駅の名物ミルクスタンド営業終了　社長が事前告知しなかった訳：朝日新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ビーズアートの店で8時間かけて完成させた作品を、店員にぶつかられて全部崩された→",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "人権侵害で認定取り消しの現職町議が47日後に別法人設立 技能実習から特定技能へ変",
+      "title": "映画『グラン・トリノ』に出てくる全差別用語とその解説 - 破壊屋ブログ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "外国人監視員の設置検討「無秩序な受け入れしない」　東国原・次期宮崎知事が表明",
+      "title": "医師が「皆さんにお願いです。無理して大掃除しないでください」とお願いする理由は…",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "CROSS FM問題で、取締役の溝口勇児氏が番組のスポンサーをしていたアカウント",
+      "title": "紅白歌合戦2026の出演者｜すい｜暮らしの余白ノート",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "秋葉原・牛乳の聖地「酪」が無期限休業へ　廃業の可能性も | 毎日新聞",
+      "title": "孤独のグルメ2026大晦日スペシャルの出演者｜すい｜暮らしの余白ノート",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「日本で一番海に近い駅」で黄色いハンカチ7000枚おたき上げ　長崎・島原市の大三",
+      "title": "【2026年ベストバイ】今年買ってよかったもの（3Dプリンター・壁掛けテレビ・ノ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "広島と山口のJR在来線で運休や大幅な遅れ、広島指令所のシステムがトラブル | 中",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「炭鉱電車」4両が国の重要文化財に　ボディは凸形、運転席は横向き：朝日新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "イスラム教は日本への売り込み方を間違えたのではという分析…キリスト教はクリスマス",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "topic_category": "personal_story"
     }
   ]
 }
