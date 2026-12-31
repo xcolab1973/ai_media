@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:36:00+09:00",
+  "generated_at": "2027-01-01T00:47:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,98 +7,97 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 8,
+    "neg_excluded": 10,
     "dedup_excluded": 10,
-    "passed_total": 114,
+    "passed_total": 102,
     "b2b_category_counts": {
-      "news_web": 16,
-      "yahoo_realtime": 29,
+      "news_web": 24,
+      "yahoo_realtime": 25,
       "google_trends": 10,
-      "yahoo_news_ranking": 7,
-      "x_realtime": 8
+      "x_realtime": 7,
+      "yahoo_news_ranking": 4
     }
   },
   "note_category_counts": {
-    "social_reaction": 33,
-    "personal_story": 5,
+    "social_reaction": 24,
     "opinion": 10,
-    "hard_fact": 19,
-    "policy": 2,
-    "medical_science": 1
+    "policy": 6,
+    "hard_fact": 28,
+    "medical_science": 2
   },
   "b2b_topic_category_counts": {
-    "hard_fact": 25,
-    "social_reaction": 29,
+    "hard_fact": 29,
+    "policy": 6,
     "opinion": 10,
-    "personal_story": 4,
-    "policy": 2
+    "social_reaction": 24,
+    "medical_science": 1
   },
   "b2b_top10": [
     {
-      "title": "元日は全国的に大荒れ 移動時注意",
+      "title": "国内向けインプレッサ 生産終了へ",
       "source_category": "news_web",
-      "raw_source_key": "yahoo_news_domestic",
+      "raw_source_key": "yahoo_news_topics",
       "topic_category": "hard_fact"
     },
     {
-      "title": "韓国人「東ドイツに住む友人(ドイツ人)の家に行ったら、近所に住む日本人が餅つきパ",
+      "title": "2026年の高市政権、あなたはどう評価しますか？ - みんなの意見 - Yaho",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "2027年 運勢",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "江藤愛",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "bet",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "重岡大毅",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ニフティ解約時、たらい回しが酷いので消費生活センターに連絡する日を伝える→解約を",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ボートレース",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "唐沢寿明",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "富永啓生",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "家族3人で高尾山に行く予定が、出発直前に夫が機嫌を損ね「今日は行かない！！」→5",
+      "title": "「左手の親指と人差し指で『オッケー』のサイン」今年の5月に父親が子供を殺害した事",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "桐谷さん",
+      "title": "ドラクエウォーク ガチャ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "nhkホール",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "中村雅俊",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "富樫勇樹",
+      "title": "コナミ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -106,64 +105,64 @@
   ],
   "note_top10": [
     {
-      "title": "韓国人「東ドイツに住む友人(ドイツ人)の家に行ったら、近所に住む日本人が餅つきパ",
+      "title": "ニフティ解約時、たらい回しが酷いので消費生活センターに連絡する日を伝える→解約を",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「今年買ってよかった物です」あるnoteの個性的すぎるベストバイ一覧に感銘を受け",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "家族3人で高尾山に行く予定が、出発直前に夫が機嫌を損ね「今日は行かない！！」→5",
+      "title": "「左手の親指と人差し指で『オッケー』のサイン」今年の5月に父親が子供を殺害した事",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "実家の片付けをしてたら、「石綿鍋」が出てきた…箱付きアスベスト鍋に「特級呪物」「",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "富裕客は「正気と思えない」　グッチ親会社トップの侮辱発言が波紋：時事ドットコム",
+      "title": "「マジで一回大掃除した方がいい」2024年に陸上自衛隊で起きた不祥事が発掘された",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "僕はいつも、次のライブのことを考えていた",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "「終点まで来たどー！」アルゼンチンでのどかな駅に降り立った日本人に「そこから出て",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「ピンクのヨッシー被ってる？ねえ聞こえてる？ねぇ」ヨッシーのガチャをしたら知らな",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「邪魔だ、馬鹿野郎」ランナーの暴言・暴行事件で『小金井元旦ロードレース』が開催休",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「宮崎のチキン南蛮はサクサクじゃないからマズい」というポストに怒りを通り越して笑",
+      "title": "フリーランスになりました｜熊ジェット",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "紅白歌合戦に出場した西川貴教さんを観たみなさんの感想「絢爛豪華なトイレットペーパ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「10万人を滞りなく動かすの怖すぎる」コミケの統率力に驚愕の声→オリンピック関係",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "民間経営者が憧れる“軍隊式組織”は「絶対服従」だけで「衣食住の面倒や責任を取る部",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "紅白歌合戦に純烈やモナキの出場者4人にゲスト審査員の松坂桃李さんを加えた戦隊ヒー",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "声で識別するAIを使って表情が変わるテクノロジーを駆使した天王寺璃奈のコスプレが",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "2027年 運勢",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ]
 }
