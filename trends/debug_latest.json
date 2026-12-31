@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:56:00+09:00",
+  "generated_at": "2026-12-31T10:55:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,43 +7,63 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 3,
-    "dedup_excluded": 8,
-    "passed_total": 121,
+    "neg_excluded": 9,
+    "dedup_excluded": 9,
+    "passed_total": 104,
     "b2b_category_counts": {
-      "yahoo_realtime": 39,
-      "x_realtime": 9,
+      "news_web": 23,
+      "yahoo_realtime": 24,
       "google_trends": 10,
-      "news_web": 9,
-      "yahoo_news_ranking": 3
+      "x_realtime": 9,
+      "yahoo_news_ranking": 4
     }
   },
   "note_category_counts": {
-    "social_reaction": 37,
-    "personal_story": 7,
-    "opinion": 10,
-    "medical_science": 1,
-    "policy": 1,
-    "hard_fact": 14
+    "social_reaction": 26,
+    "analysis": 1,
+    "opinion": 9,
+    "personal_story": 3,
+    "hard_fact": 28,
+    "medical_science": 2,
+    "policy": 1
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 37,
-    "opinion": 10,
-    "hard_fact": 14,
-    "personal_story": 7,
-    "policy": 1,
-    "medical_science": 1
+    "hard_fact": 28,
+    "social_reaction": 26,
+    "opinion": 9,
+    "analysis": 1,
+    "personal_story": 3,
+    "medical_science": 2,
+    "policy": 1
   },
   "b2b_top10": [
+    {
+      "title": "細断した文書をAIが復元 対策は",
+      "source_category": "news_web",
+      "raw_source_key": "yahoo_news_topics",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "「また息子にやられました」ポストの中に見覚えがある封筒、確認するとクレカの請求額",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "ひたちなか市で発生のサツマイモ基腐病、土壌から感染と推定　茨城県が防除支援の対象",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
     {
       "title": "太田啓子弁護士がcolaboに質問状を送付「目標額に達しなかった場合の寄付金取扱",
       "source_category": "yahoo_realtime",
@@ -51,55 +71,37 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "冬のトイレとお風呂が極寒すぎて、ホームセンターで買った断熱材を窓枠のサイズに切っ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "美人の知人が母から「知らない人に刺されたりするからニコニコするな」という忠告され",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "映画『グラン・トリノ』に出てくる全差別用語とその解説 - 破壊屋ブログ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "秋葉原駅の名物ミルクスタンド営業終了　社長が事前告知しなかった訳：朝日新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "熊沢清治町長",
+      "title": "アンメット",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "フラム 対 アーセナル",
+      "title": "サンズ 対 シクサーズ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "マンu 対 サンダーランド",
+      "title": "ツッコミスター",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "fulham vs arsenal",
+      "title": "中井卓大",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "プレミアリーグ 試合",
+      "title": "角野隼斗",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "さだまさし",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,7 +109,13 @@
   ],
   "note_top10": [
     {
-      "title": "冬のトイレとお風呂が極寒すぎて、ホームセンターで買った断熱材を窓枠のサイズに切っ",
+      "title": "ひたちなか市で発生のサツマイモ基腐病、土壌から感染と推定　茨城県が防除支援の対象",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「また息子にやられました」ポストの中に見覚えがある封筒、確認するとクレカの請求額",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -119,52 +127,46 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "美人の知人が母から「知らない人に刺されたりするからニコニコするな」という忠告され",
+      "title": "ittf世界ランキング",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "analysis"
+    },
+    {
+      "title": "ミニスナックゴールドの巻きが西日本と東日本で逆だという噂の真相をついに突き止めた",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "映画『グラン・トリノ』に出てくる全差別用語とその解説 - 破壊屋ブログ",
+      "title": "小5次女がずっと中1長女のことを「ねえね」と呼んでいたけど、「そろそろ卒業しよう",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "来年から南アフリカ駐在のオファー、家族は妻と小さな娘が2人と不安「皆さんならどう",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「コミケでいきなり列管理を任され失敗して怒られる」「コラボカフェで相席したら食い",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "福岡県議会、視察で仏ワイン「5大シャトー」に　報告書で不記載 | 毎日新聞",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "秋葉原駅の名物ミルクスタンド営業終了　社長が事前告知しなかった訳：朝日新聞",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "医師が「皆さんにお願いです。無理して大掃除しないでください」とお願いする理由は…",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "紅白歌合戦2026の出演者｜すい｜暮らしの余白ノート",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "【2026年ベストバイ】今年買ってよかったもの（3Dプリンター・壁掛けテレビ・ノ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "孤独のグルメ2026大晦日スペシャルの出演者｜すい｜暮らしの余白ノート",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "遮断不可能な通信「重力通信」の実験に成功",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
+      "title": "アンメット",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ]
 }
