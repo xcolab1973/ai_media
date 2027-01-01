@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:54:00+09:00",
+  "generated_at": "2027-01-02T01:06:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,36 +16,36 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 4,
+    "neg_excluded": 2,
     "dedup_excluded": 11,
-    "passed_total": 117,
+    "passed_total": 119,
     "b2b_category_counts": {
-      "yahoo_realtime": 33,
+      "yahoo_realtime": 40,
       "google_trends": 10,
       "x_realtime": 7,
-      "news_web": 15,
-      "yahoo_news_ranking": 5
+      "news_web": 9,
+      "yahoo_news_ranking": 4
     }
   },
   "note_category_counts": {
-    "social_reaction": 28,
-    "personal_story": 6,
+    "social_reaction": 35,
     "opinion": 10,
-    "policy": 2,
+    "personal_story": 1,
     "medical_science": 4,
-    "hard_fact": 20
+    "policy": 5,
+    "hard_fact": 15
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 26,
-    "policy": 3,
+    "social_reaction": 35,
+    "policy": 5,
     "opinion": 10,
-    "personal_story": 5,
-    "hard_fact": 24,
-    "medical_science": 2
+    "hard_fact": 16,
+    "medical_science": 3,
+    "personal_story": 1
   },
   "b2b_top10": [
     {
-      "title": "ドイツの大晦日名物「名前を言ってはいけないドーナツ」を紹介したら現地ユーザーによ",
+      "title": "日本郵便 はがきの料金を85円から120円に値上げへ 10月にも | NHKニュ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -57,49 +57,49 @@
       "topic_category": "policy"
     },
     {
-      "title": "キューバが米大統領の私邸標的に　トランプ氏「われわれは知っていた」と米メディアに",
+      "title": "元ニートが障害者雇用で5年働き「生きるのって簡単。自炊と家事と仕事だけで満足でき",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "東京ドーム",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "【独自】郵便料金１０月にも値上げ、はがき１２０円・封書１４０円…コスト上昇受け",
+      "title": "【1日限定公開】『機動警察パトレイバー EZY File 1』EPISODE ;",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "読者の皆さまへの年賀状2027 - しいたげられた🍄‍🟫しいたけ",
+      "title": "餅 窒息",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "90年代前半、ジャンプに連載された『ボンボン坂高校演劇部』子供の頃はあっさりした",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
+      "topic_category": "social_reaction"
     },
     {
-      "title": "吉本新喜劇",
+      "title": "須田亜香里",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "アンメット",
+      "title": "棚橋弘至",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "psplus フリープレイ",
+      "title": "iphone",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "萩本欽一",
+      "title": "前澤友作",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,64 +107,64 @@
   ],
   "note_top10": [
     {
-      "title": "ドイツの大晦日名物「名前を言ってはいけないドーナツ」を紹介したら現地ユーザーによ",
+      "title": "日本郵便 はがきの料金を85円から120円に値上げへ 10月にも | NHKニュ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "大晦日の朝、妻に「冷蔵庫が開いた音がした…うちの中に誰かいる！」と起こされ台所に",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "【独自】郵便料金１０月にも値上げ、はがき１２０円・封書１４０円…コスト上昇受け",
+      "title": "元ニートが障害者雇用で5年働き「生きるのって簡単。自炊と家事と仕事だけで満足でき",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "読者の皆さまへの年賀状2027 - しいたげられた🍄‍🟫しいたけ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
-    },
-    {
-      "title": "甥っ子に「1000円から10万円の激アツお年玉ルーレット」をやらせたら、結果が3",
+      "title": "【1日限定公開】『機動警察パトレイバー EZY File 1』EPISODE ;",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "キューバが米大統領の私邸標的に　トランプ氏「われわれは知っていた」と米メディアに",
+      "title": "90年代前半、ジャンプに連載された『ボンボン坂高校演劇部』子供の頃はあっさりした",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "イギリス、2009年1月1日以降に生まれた人へのたばこ販売禁止　「無煙世代」の実",
+      "title": "都会から移住してきた女性が家の周りを柵で囲って狼犬を3匹飼っていたらしいが、12",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "恒大集団中核子会社が破産　負債29兆円",
+      "title": "ヒルトンは本当にサービス落ちたよね…特に東京にあるところ全部… だって8,400",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "大阪の片田舎でヤンキー男が初詣帰りの夫婦に「何見とんじゃワレ！」と胸ぐらを掴むも",
+      "title": "2026 全くあてにならない映画ワースト10｜映画感想note",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "うちのばあちゃんって可愛いという理由でちいかわのかまぼこを買う心はあるのに、容赦",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "東京ドーム",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "世界基準で見ると小さすぎる東京ビッグサイト、稼働率もほぼ100%で「次世代展示場",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "コミケでウキウキで買ったNTRエロ本が導入部分のみで「本編は年明けにFANZAで",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     }
   ]
 }
