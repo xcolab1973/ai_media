@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:06:00+09:00",
+  "generated_at": "2027-01-01T17:54:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,43 +7,63 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 122,
+  "raw_pool_total": 132,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 30,
+      "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 3,
-    "dedup_excluded": 12,
-    "passed_total": 107,
+    "neg_excluded": 4,
+    "dedup_excluded": 11,
+    "passed_total": 117,
     "b2b_category_counts": {
+      "yahoo_realtime": 33,
       "google_trends": 10,
-      "yahoo_realtime": 25,
-      "yahoo_news_ranking": 6,
-      "x_realtime": 9,
-      "news_web": 20
+      "x_realtime": 7,
+      "news_web": 15,
+      "yahoo_news_ranking": 5
     }
   },
   "note_category_counts": {
-    "social_reaction": 26,
-    "opinion": 9,
-    "hard_fact": 31,
-    "medical_science": 2,
-    "policy": 2
+    "social_reaction": 28,
+    "personal_story": 6,
+    "opinion": 10,
+    "policy": 2,
+    "medical_science": 4,
+    "hard_fact": 20
   },
   "b2b_topic_category_counts": {
-    "opinion": 9,
     "social_reaction": 26,
-    "hard_fact": 31,
-    "policy": 2,
+    "policy": 3,
+    "opinion": 10,
+    "personal_story": 5,
+    "hard_fact": 24,
     "medical_science": 2
   },
   "b2b_top10": [
     {
-      "title": "郵便 値上げ",
+      "title": "ドイツの大晦日名物「名前を言ってはいけないドーナツ」を紹介したら現地ユーザーによ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "【選挙ウォッチャー】 ＮＨＫから国民を守る党・動向チェック（＃８１６）。｜チダイ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "policy"
+    },
+    {
+      "title": "キューバが米大統領の私邸標的に　トランプ氏「われわれは知っていた」と米メディアに",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "東京ドーム",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -55,49 +75,31 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "スバル「インプレッサ」、日本仕様の生産終了へ　2027年夏ごろに：朝日新聞",
+      "title": "読者の皆さまへの年賀状2027 - しいたげられた🍄‍🟫しいたけ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
+      "topic_category": "personal_story"
     },
     {
-      "title": "インプレッサ、販売終了へ　スバル、35年の歴史に幕 | NEWSjp",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "天気、風",
+      "title": "吉本新喜劇",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "ebidan 新聞",
+      "title": "アンメット",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "人手不足の会社で従業員が1人退職、後任が決まるまでの半年間、残された従業員でどう",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "2026年の高市政権、あなたはどう評価しますか？ - みんなの意見 - Yaho",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "ニューヨーク",
+      "title": "psplus フリープレイ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "道央道 通行止め",
+      "title": "萩本欽一",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -105,64 +107,64 @@
   ],
   "note_top10": [
     {
+      "title": "ドイツの大晦日名物「名前を言ってはいけないドーナツ」を紹介したら現地ユーザーによ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "大晦日の朝、妻に「冷蔵庫が開いた音がした…うちの中に誰かいる！」と起こされ台所に",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
+    },
+    {
       "title": "【独自】郵便料金１０月にも値上げ、はがき１２０円・封書１４０円…コスト上昇受け",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "郵便 値上げ",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
+      "title": "読者の皆さまへの年賀状2027 - しいたげられた🍄‍🟫しいたけ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "personal_story"
     },
     {
-      "title": "人手不足の会社で従業員が1人退職、後任が決まるまでの半年間、残された従業員でどう",
+      "title": "甥っ子に「1000円から10万円の激アツお年玉ルーレット」をやらせたら、結果が3",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「仕事思い出してやめてくれってなった」NHKの「ゆく年くる年」でまさかのサイバー",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "堺雅人と芦田愛菜はドラマの台詞を完全に覚えるタイプだけに、司会業にも全くミスがな",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "独身でいると決めた方は「周りからの目」「避難所での孤独」「親がいなくなった後の辛",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "天気、風",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ebidan 新聞",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "契約している駐車場に別の車が停まっていて、警察を呼んでいる間に車の持ち主が戻って",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「マジで一回大掃除した方がいい」2018年に起きた陸上自衛隊の不祥事が発掘された",
+      "title": "キューバが米大統領の私邸標的に　トランプ氏「われわれは知っていた」と米メディアに",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "イギリス、2009年1月1日以降に生まれた人へのたばこ販売禁止　「無煙世代」の実",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "恒大集団中核子会社が破産　負債29兆円",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "大阪の片田舎でヤンキー男が初詣帰りの夫婦に「何見とんじゃワレ！」と胸ぐらを掴むも",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "東京ドーム",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ]
 }
