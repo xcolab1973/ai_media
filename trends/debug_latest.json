@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:06:00+09:00",
+  "generated_at": "2027-01-02T05:33:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -17,33 +17,39 @@
       "x_realtime": 10
     },
     "neg_excluded": 2,
-    "dedup_excluded": 11,
-    "passed_total": 119,
+    "dedup_excluded": 13,
+    "passed_total": 117,
     "b2b_category_counts": {
-      "yahoo_realtime": 40,
       "google_trends": 10,
-      "x_realtime": 7,
-      "news_web": 9,
-      "yahoo_news_ranking": 4
+      "yahoo_realtime": 40,
+      "x_realtime": 5,
+      "yahoo_news_ranking": 4,
+      "news_web": 11
     }
   },
   "note_category_counts": {
-    "social_reaction": 35,
+    "social_reaction": 34,
     "opinion": 10,
-    "personal_story": 1,
-    "medical_science": 4,
-    "policy": 5,
-    "hard_fact": 15
+    "personal_story": 2,
+    "policy": 4,
+    "medical_science": 3,
+    "hard_fact": 17
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 35,
-    "policy": 5,
     "opinion": 10,
-    "hard_fact": 16,
-    "medical_science": 3,
-    "personal_story": 1
+    "social_reaction": 34,
+    "policy": 4,
+    "hard_fact": 19,
+    "personal_story": 2,
+    "medical_science": 1
   },
   "b2b_top10": [
+    {
+      "title": "日本郵便",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
     {
       "title": "日本郵便 はがきの料金を85円から120円に値上げへ 10月にも | NHKニュ",
       "source_category": "yahoo_realtime",
@@ -57,10 +63,34 @@
       "topic_category": "policy"
     },
     {
-      "title": "元ニートが障害者雇用で5年働き「生きるのって簡単。自炊と家事と仕事だけで満足でき",
+      "title": "高2の始業式、肌荒れを隠すためにコンシーラーしていたら、先生にバレて全校生徒がい",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
+    },
+    {
+      "title": "カロリーメイトって何をごちゃごちゃ言ってんの→言われてみれば確かに気になるパッケ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "年越しで日本最北端の「宗谷岬」に行ったら、「本当の変態さん」がいた→驚異の年越し",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "天気予報 雪",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "福岡県議会 海外視察",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     },
     {
       "title": "【1日限定公開】『機動警察パトレイバー EZY File 1』EPISODE ;",
@@ -69,37 +99,7 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "餅 窒息",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "90年代前半、ジャンプに連載された『ボンボン坂高校演劇部』子供の頃はあっさりした",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "須田亜香里",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "棚橋弘至",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "iphone",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "前澤友作",
+      "title": "リーズ u 対 エヴァートン",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -113,7 +113,19 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "元ニートが障害者雇用で5年働き「生きるのって簡単。自炊と家事と仕事だけで満足でき",
+      "title": "高2の始業式、肌荒れを隠すためにコンシーラーしていたら、先生にバレて全校生徒がい",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "カロリーメイトって何をごちゃごちゃ言ってんの→言われてみれば確かに気になるパッケ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "年越しで日本最北端の「宗谷岬」に行ったら、「本当の変態さん」がいた→驚異の年越し",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
@@ -131,40 +143,28 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "都会から移住してきた女性が家の周りを柵で囲って狼犬を3匹飼っていたらしいが、12",
+      "title": "元ニートが障害者雇用で5年働き「生きるのって簡単。自炊と家事と仕事だけで満足でき",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ヒルトンは本当にサービス落ちたよね…特に東京にあるところ全部… だって8,400",
+      "title": "親戚の集まりで中学生の子が突然「この中で一番金額が高いお年玉くれた人にはキャッシ",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "犬の健康寿命を延ばす「手軽にできる簡単温活」に「こんなん出来るかぁ！」お湯を入れ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "2026 全くあてにならない映画ワースト10｜映画感想note",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "うちのばあちゃんって可愛いという理由でちいかわのかまぼこを買う心はあるのに、容赦",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "世界基準で見ると小さすぎる東京ビッグサイト、稼働率もほぼ100%で「次世代展示場",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "コミケでウキウキで買ったNTRエロ本が導入部分のみで「本編は年明けにFANZAで",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
+      "title": "日本郵便",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
     }
   ]
 }
