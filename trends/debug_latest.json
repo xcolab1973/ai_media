@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:16:00+09:00",
+  "generated_at": "2027-01-01T11:06:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -7,43 +7,83 @@
     "x_realtime": "ok",
     "news_web": "ok"
   },
-  "raw_pool_total": 132,
+  "raw_pool_total": 122,
   "filter": {
     "raw_by_category": {
       "google_trends": 10,
       "news_web": 48,
       "yahoo_news_ranking": 24,
-      "yahoo_realtime": 40,
+      "yahoo_realtime": 30,
       "x_realtime": 10
     },
-    "neg_excluded": 8,
-    "dedup_excluded": 11,
-    "passed_total": 113,
+    "neg_excluded": 3,
+    "dedup_excluded": 12,
+    "passed_total": 107,
     "b2b_category_counts": {
-      "yahoo_realtime": 37,
-      "google_trends": 9,
-      "yahoo_news_ranking": 5,
-      "x_realtime": 7,
-      "news_web": 12
+      "google_trends": 10,
+      "yahoo_realtime": 25,
+      "yahoo_news_ranking": 6,
+      "x_realtime": 9,
+      "news_web": 20
     }
   },
   "note_category_counts": {
-    "social_reaction": 33,
-    "personal_story": 3,
+    "social_reaction": 26,
     "opinion": 9,
-    "policy": 6,
-    "medical_science": 3,
-    "hard_fact": 16
+    "hard_fact": 31,
+    "medical_science": 2,
+    "policy": 2
   },
   "b2b_topic_category_counts": {
-    "policy": 7,
     "opinion": 9,
-    "social_reaction": 33,
-    "hard_fact": 16,
-    "medical_science": 2,
-    "personal_story": 3
+    "social_reaction": 26,
+    "hard_fact": 31,
+    "policy": 2,
+    "medical_science": 2
   },
   "b2b_top10": [
+    {
+      "title": "郵便 値上げ",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "【独自】郵便料金１０月にも値上げ、はがき１２０円・封書１４０円…コスト上昇受け",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "スバル「インプレッサ」、日本仕様の生産終了へ　2027年夏ごろに：朝日新聞",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "インプレッサ、販売終了へ　スバル、35年の歴史に幕 | NEWSjp",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "hard_fact"
+    },
+    {
+      "title": "天気、風",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ebidan 新聞",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "人手不足の会社で従業員が1人退職、後任が決まるまでの半年間、残された従業員でどう",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
     {
       "title": "2026年の高市政権、あなたはどう評価しますか？ - みんなの意見 - Yaho",
       "source_category": "yahoo_realtime",
@@ -51,55 +91,13 @@
       "topic_category": "policy"
     },
     {
-      "title": "トランプ氏の「台湾は中国の一部」発言、半導体輸出規制強化法案めぐる対中宥和が狙い",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "policy"
-    },
-    {
-      "title": "ゴルフ",
+      "title": "ニューヨーク",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "紅白の裏では一方、テレ東の美川憲一は君の想像を超える…もうバケモノじゃねぇか「左",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "国内向けインプレッサ 生産終了へ",
-      "source_category": "yahoo_news_ranking",
-      "raw_source_key": "yahoo_news_business",
-      "topic_category": "hard_fact"
-    },
-    {
-      "title": "紅白歌合戦に出場した西川貴教さんを観たみなさんの感想「絢爛豪華なトイレットペーパ",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "ニフティ解約時、たらい回しが酷いので消費生活センターに連絡する日を伝える→解約を",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "第77回NHK紅白の「ちいかわ」ステージがファンの求めるものどころか寄稿されたイ",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "モーニング娘",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "ジュマンジ",
+      "title": "道央道 通行止め",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -107,63 +105,63 @@
   ],
   "note_top10": [
     {
-      "title": "紅白の裏では一方、テレ東の美川憲一は君の想像を超える…もうバケモノじゃねぇか「左",
+      "title": "【独自】郵便料金１０月にも値上げ、はがき１２０円・封書１４０円…コスト上昇受け",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "紅白歌合戦に出場した西川貴教さんを観たみなさんの感想「絢爛豪華なトイレットペーパ",
+      "title": "郵便 値上げ",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "人手不足の会社で従業員が1人退職、後任が決まるまでの半年間、残された従業員でどう",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "ニフティ解約時、たらい回しが酷いので消費生活センターに連絡する日を伝える→解約を",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "第77回NHK紅白の「ちいかわ」ステージがファンの求めるものどころか寄稿されたイ",
+      "title": "「仕事思い出してやめてくれってなった」NHKの「ゆく年くる年」でまさかのサイバー",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "2026年　うつ病で買ってよかったもの9選",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "personal_story"
+      "title": "堺雅人と芦田愛菜はドラマの台詞を完全に覚えるタイプだけに、司会業にも全くミスがな",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "独身でいると決めた方は「周りからの目」「避難所での孤独」「親がいなくなった後の辛",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "天気、風",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "ebidan 新聞",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "契約している駐車場に別の車が停まっていて、警察を呼んでいる間に車の持ち主が戻って",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
+      "topic_category": "social_reaction"
     },
     {
       "title": "「マジで一回大掃除した方がいい」2018年に起きた陸上自衛隊の不祥事が発掘された",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "セブンイレブンのアプリで1万円以上の高級おせちを注文、引き取りに行ったら手違いで",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "夫が玄関で悪質な訪問販売と揉めている「チェーンを外して中にいれろ」と言い張る相手",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "数年前スーパーの自動釣銭機でお札を取り忘れ、気づいた時にはすでになし…咄嗟に「警",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "【紅白歌合戦】阪急の宝塚駅のホームで西川貴教になれます！「完全一致ワロタ」「聖地",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     }
   ]
