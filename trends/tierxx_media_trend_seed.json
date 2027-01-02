@@ -2,16 +2,34 @@
   "metadata": {
     "collection": "tierxx_media_trend",
     "seed_version": "v1",
-    "generated_at": "2027-01-02T18:29:19+0900",
+    "generated_at": "2027-01-02T23:45:37+0900",
     "record_count": 39,
-    "source_total_in_db": 2040,
+    "source_total_in_db": 2041,
     "provenance_breakdown": {
-      "evidence": 1344,
+      "evidence": 1345,
       "pain_seed": 696
     },
     "note": "メディア編集工程への候補入力。RAG直結ではない。メディア側の検証後に trend_fact / rag_layer=context へ変換すること。"
   },
   "items": [
+    {
+      "seed_id": "seed_662e25536719",
+      "trend_term": "エクソソーム再生医療",
+      "raw_title": "骨と全身をつなぐエクソソーム、AIで加速する骨の医療 #エクソソーム #再生医療 #論文紹介 #サイエンス #research - YouTube",
+      "summary": "エクソソームが骨と全身の連携に関与し、AIが骨医療の発展を加速させている。論文紹介による学術情報",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IekNXZWxHRllQa3VLRGRfNlFXMTVLeWJFS1J4bFBGNG1OVzJNelU2ZThUMGU2UEFfMFpJUUFVZXVrSzdIME1JZ19GeHVCejByZ3FEaDVsaUE0dGZ0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IekNXZWxHRllQa3VLRGRfNlFXMTVLeWJFS1J4bFBGNG1OVzJNelU2ZThUMGU2UEFfMFpJUUFVZXVrSzdIME1JZ19GeHVCejByZ3FEaDVsaUE0dGZ0?oc=5",
+      "source_name": "YouTube",
+      "monitor_id": "bm-regen-news",
+      "provenance_kind": "evidence",
+      "claim_type_hint": "hard_fact",
+      "freshness": "fresh",
+      "demand_signal": "",
+      "evidence_card_id": null,
+      "valid_until": "2027-01-07T23:45:22+0900",
+      "status": "candidate",
+      "created_at": "2027-01-02T23:45:22+0900"
+    },
     {
       "seed_id": "seed_36b8ee69bb14",
       "trend_term": "業界コスト構造の最適化",
@@ -695,24 +713,6 @@
       "valid_until": "2027-01-03T03:04:00+0900",
       "status": "candidate",
       "created_at": "2026-12-29T03:04:00+0900"
-    },
-    {
-      "seed_id": "seed_0df33d081a95",
-      "trend_term": "再生医療の産学官連携",
-      "raw_title": "富士山GXホールディングス株式会社、学校法人昭和医科大学、富士吉田市 再生医療分野を軸とした包括連携協定を締結 - PR TIMES",
-      "summary": "富士山GXホールディングス、昭和医科大学、富士吉田市が再生医療分野を軸とした包括連携協定を締結。産学官の連携体制が構築された。",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPSG5IaThZeU5LcTBQVVRQZHIyc1FYcEw5VmJVdlZxblc4bU9oczlsWmZCTEl1UFRIdHJDdWRDUTNlXy0wYjBKaWgzS2dGTlZteGFXU2IxWE1LRC1PZGVjVXhDMFhFLW9pMGdVdzVB?oc=5",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPSG5IaThZeU5LcTBQVVRQZHIyc1FYcEw5VmJVdlZxblc4bU9oczlsWmZCTEl1UFRIdHJDdWRDUTNlXy0wYjBKaWgzS2dGTlZteGFXU2IxWE1LRC1PZGVjVXhDMFhFLW9pMGdVdzVB?oc=5",
-      "source_name": "PR TIMES",
-      "monitor_id": "bm-regen-news",
-      "provenance_kind": "evidence",
-      "claim_type_hint": "hard_fact",
-      "freshness": "fresh",
-      "demand_signal": "",
-      "evidence_card_id": null,
-      "valid_until": "2027-01-02T19:09:47+0900",
-      "status": "candidate",
-      "created_at": "2026-12-28T19:09:47+0900"
     }
   ]
 }
