@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T17:30:00+09:00",
+  "generated_at": "2027-01-02T23:51:00+09:00",
   "fetch_status": {
     "google_trends": "ok",
     "yahoo_news_ranking": "ok",
@@ -16,89 +16,89 @@
       "yahoo_realtime": 40,
       "x_realtime": 10
     },
-    "neg_excluded": 4,
-    "dedup_excluded": 11,
-    "passed_total": 117,
+    "neg_excluded": 6,
+    "dedup_excluded": 10,
+    "passed_total": 116,
     "b2b_category_counts": {
-      "yahoo_realtime": 31,
-      "x_realtime": 7,
+      "yahoo_realtime": 35,
       "google_trends": 10,
-      "news_web": 16,
-      "yahoo_news_ranking": 6
+      "x_realtime": 8,
+      "news_web": 14,
+      "yahoo_news_ranking": 3
     }
   },
   "note_category_counts": {
-    "social_reaction": 33,
+    "social_reaction": 32,
     "opinion": 10,
     "personal_story": 2,
     "hard_fact": 20,
-    "medical_science": 2,
-    "policy": 3
+    "policy": 5,
+    "medical_science": 1
   },
   "b2b_topic_category_counts": {
-    "social_reaction": 28,
+    "hard_fact": 24,
     "opinion": 10,
-    "hard_fact": 27,
-    "policy": 4,
+    "social_reaction": 30,
+    "policy": 5,
     "personal_story": 1
   },
   "b2b_top10": [
     {
-      "title": "帰省して友達と再会、友達の小5の息子に車内のキャリーに入った猫を見せたら「なーん",
+      "title": "小倉唯や井口裕香がご報告？アニメ声優プチ炎上事件反応集12月4週後半【松本梨香・",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "横浜ブルク13ちいかわSCREENXで騒動勃発…外国人の子供がスマホを使用してい",
-      "source_category": "x_realtime",
-      "raw_source_key": "togetter_hot",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "小田ときと",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "錦糸町 子育ての街に激変するまで",
-      "source_category": "news_web",
-      "raw_source_key": "yahoo_news_local",
       "topic_category": "hard_fact"
     },
     {
-      "title": "小2の頃、流行ってた「恋空」が面白くなくて読めず、父にオススメを聞いたら「罪と罰",
+      "title": "メイショウタバル",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "渡辺謙",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "職場のマダムたちに嫌われようと、勧められたお菓子を遠慮なく食べ続けた結果…本人は",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「普通にめっちゃいい写真」「淫夢」の批判を見ると、レイザーラモンHGは許されてた",
+      "title": "『これが仙台初売り』買ったものがこれで、それについてきたおまけがこれ「逆じゃねえ",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "堺 雅人",
+      "title": "klasemen brighton & hove albion f.c. vs ",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "木梨憲武",
+      "title": "サンダーランド 対 ハル",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "比 亜 迪",
+      "title": "ノッティンガム・フォレスト 対 フラム",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
     },
     {
-      "title": "芸能事務所",
+      "title": "arsenal vs ipswich town",
+      "source_category": "google_trends",
+      "raw_source_key": "google_trends",
+      "topic_category": "opinion"
+    },
+    {
+      "title": "mu",
       "source_category": "google_trends",
       "raw_source_key": "google_trends",
       "topic_category": "opinion"
@@ -106,33 +106,39 @@
   ],
   "note_top10": [
     {
-      "title": "帰省して友達と再会、友達の小5の息子に車内のキャリーに入った猫を見せたら「なーん",
+      "title": "職場のマダムたちに嫌われようと、勧められたお菓子を遠慮なく食べ続けた結果…本人は",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "横浜ブルク13ちいかわSCREENXで騒動勃発…外国人の子供がスマホを使用してい",
+      "title": "『これが仙台初売り』買ったものがこれで、それについてきたおまけがこれ「逆じゃねえ",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「痛いだけで簡単に死なない」植物状態、車椅子、顔を失う人、さらに保険は使えない…",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "【MV】「なぜ、インムなの？」",
+      "source_category": "yahoo_realtime",
+      "raw_source_key": "hatena_hotentry",
+      "topic_category": "social_reaction"
+    },
+    {
+      "title": "「三井不動産と三菱地所がCM打たなくなってる」→確かに見ないとの声が集まる一方「",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "小2の頃、流行ってた「恋空」が面白くなくて読めず、父にオススメを聞いたら「罪と罰",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "「普通にめっちゃいい写真」「淫夢」の批判を見ると、レイザーラモンHGは許されてた",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
-      "topic_category": "social_reaction"
-    },
-    {
-      "title": "『紅白』のピンク・レディーを見た息子が「このアイドルおばさんすぎだろ」と言ったの",
-      "source_category": "yahoo_realtime",
-      "raw_source_key": "hatena_hotentry",
+      "title": "お店で「モバイルオーダーならWifi用意しとけ」と怒る客を見て驚いた→言い方は悪",
+      "source_category": "x_realtime",
+      "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
@@ -142,25 +148,19 @@
       "topic_category": "social_reaction"
     },
     {
-      "title": "「東京の大学に行く理由がない」地方の秀才が早慶を目指さなくなった原因",
+      "title": "JAL | 身に覚えのない「ワンタイムパスワード」の受信について",
       "source_category": "yahoo_realtime",
       "raw_source_key": "hatena_hotentry",
       "topic_category": "social_reaction"
     },
     {
-      "title": "「マジでどういうこと」実家に帰った人、22歳年下の妹が誕生していることに困惑、抱",
+      "title": "元日の夜中にコンビニから帰宅すると、自宅に侵入していた3人組と鉢合わせ…いきなり",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
     },
     {
-      "title": "小田ときと",
-      "source_category": "google_trends",
-      "raw_source_key": "google_trends",
-      "topic_category": "opinion"
-    },
-    {
-      "title": "「尻の穴に麻酔を塗って突っ込まれてる」性行為のとき、女性が挿入されている感覚は同",
+      "title": "母の大晦日の調理経路を細かなイラストで可視化→あまりの完成度と合理的な手順に「手",
       "source_category": "x_realtime",
       "raw_source_key": "togetter_hot",
       "topic_category": "social_reaction"
